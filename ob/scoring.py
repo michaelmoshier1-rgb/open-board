@@ -1,10 +1,10 @@
-"""Team scoring ratings for over/unders (NFL, NBA, NCAAF), refreshed once a day.
+"""Team scoring ratings for over/unders (all four sports), refreshed once a day.
 
 Every completed game this season is fit as
     points(team vs opp) = league avg + offense(team) + defense(opp) +/- half the home edge
 by alternating ridge regression. `tshrink` games of league-average play are added to each team
 so early-season numbers aren't taken at face value.
-NCAAB uses Barttorvik's adjusted efficiencies and tempo instead (pulled with the spread ratings).
+NCAAB uses Barttorvik's adjusted efficiencies and tempo when Barttorvik loads, and this fit otherwise.
 """
 import os
 from datetime import datetime, timedelta
@@ -13,7 +13,7 @@ from . import config as C
 from .espn import scoreboard
 from .util import load, now_et, save, to_et, ymd
 
-START = {"nba": (10, 1), "nfl": (9, 1), "ncaaf": (8, 20)}
+START = {"nba": (10, 1), "nfl": (9, 1), "ncaaf": (8, 20), "ncaab": (11, 1)}
 
 
 def path(sport):
@@ -88,10 +88,8 @@ def load_scoring(sport, now):
 def project_total(sport, g, S, R):
     """Projected total points, or None. S = scoring fit; R = spread ratings (Barttorvik for NCAAB)."""
     h, a = g["home"]["id"], g["away"]["id"]
-    if sport == "ncaab":
-        oe, de, tp = (R or {}).get("oe", {}), (R or {}).get("de", {}), (R or {}).get("tempo", {})
-        if not all(t in oe and t in de and t in tp for t in (h, a)):
-            return None
+    oe, de, tp = (R or {}).get("oe", {}), (R or {}).get("de", {}), (R or {}).get("tempo", {})
+    if sport == "ncaab" and all(t in oe and t in de and t in tp for t in (h, a)):
         lg_e = sum(oe.values()) / len(oe)
         lg_t = sum(tp.values()) / len(tp)
         poss = tp[h] * tp[a] / lg_t
