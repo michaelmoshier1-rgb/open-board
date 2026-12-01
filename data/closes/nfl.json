@@ -10,14 +10,14 @@
   "clv_ev": 0.2614
  },
  "nfl|401873103|sp": {
-  "line": -14.5,
-  "price": -113,
-  "other": -106,
+  "line": -15.5,
+  "price": -116,
+  "other": -103,
   "final": false,
-  "q_close": 0.6725,
-  "clv": 0.1487,
-  "line_move": 5.0,
-  "clv_ev": 0.2839
+  "q_close": 0.7045,
+  "clv": 0.1807,
+  "line_move": 6.0,
+  "clv_ev": 0.345
  },
  "nfl|401873104|sp": {
   "line": 4.5,
