@@ -140,14 +140,14 @@
   "clv_ev": 0.2206
  },
  "ncaab|401906870|sp": {
-  "line": 4.5,
-  "price": -103,
-  "other": -118,
+  "line": 5.5,
+  "price": -115,
+  "other": -105,
   "final": false,
-  "q_close": 0.5074,
-  "clv": 0.0024,
-  "line_move": 0.0,
-  "clv_ev": 0.0048
+  "q_close": 0.4969,
+  "clv": -0.008,
+  "line_move": -1.0,
+  "clv_ev": -0.0159
  },
  "ncaab|401909731|sp": {
   "line": 10.5,
