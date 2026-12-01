@@ -28,6 +28,18 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 147.7,
+     "fair": 147.6,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401911819": {
@@ -65,6 +77,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 152.2,
+     "fair": 149.8,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401920683": {
@@ -80,6 +104,18 @@
     "bet": null,
     "opener": true,
     "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 152.5,
+     "model": 156.9,
+     "fair": 154.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401921778": {
@@ -91,6 +127,18 @@
      "model": 8.0,
      "fair": 8.7,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 144.5,
+     "model": 144.5,
+     "fair": 144.5,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -131,6 +179,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 147.0,
+     "fair": 148.6,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401909710": {
@@ -142,6 +202,18 @@
      "model": -6.7,
      "fair": -6.1,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 153.6,
+     "fair": 152.2,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -159,6 +231,18 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 150.5,
+     "model": 156.8,
+     "fair": 152.7,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401926822": {
@@ -172,6 +256,41 @@
      "w": 0.5
     },
     "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 130.5,
+     "model": 138.4,
+     "fair": 133.3,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401926822|tot",
+     "sport": "ncaab",
+     "game": "401926822",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "DREX @ ODU",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "DREX @ ODU",
+     "opp": "DREX",
+     "line": 130.5,
+     "price": -115,
+     "p_model": 0.5731,
+     "edge": 0.0382,
+     "w": 0.35,
+     "model_line": 138.4,
+     "fair_line": 133.3,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
     "opener": true
    }
   },
@@ -187,6 +306,41 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 155.1,
+     "fair": 150.2,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401926784|tot",
+     "sport": "ncaab",
+     "game": "401926784",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "LR @ JXST",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "LR @ JXST",
+     "opp": "LR",
+     "line": 147.5,
+     "price": -115,
+     "p_model": 0.5704,
+     "edge": 0.0355,
+     "w": 0.35,
+     "model_line": 155.1,
+     "fair_line": 150.2,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
    }
   },
   "401926114": {
@@ -201,6 +355,41 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 143.5,
+     "model": 153.4,
+     "fair": 147.0,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401926114|tot",
+     "sport": "ncaab",
+     "game": "401926114",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "FUR @ TROY",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "FUR @ TROY",
+     "opp": "FUR",
+     "line": 143.5,
+     "price": -115,
+     "p_model": 0.5913,
+     "edge": 0.0565,
+     "w": 0.35,
+     "model_line": 153.4,
+     "fair_line": 147.0,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
    }
   },
   "401925814": {
@@ -214,6 +403,41 @@
      "w": 0.5
     },
     "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 161.3,
+     "fair": 156.9,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401925814|tot",
+     "sport": "ncaab",
+     "game": "401925814",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "WOF @ LAS",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "WOF @ LAS",
+     "opp": "WOF",
+     "line": 154.5,
+     "price": -113,
+     "p_model": 0.563,
+     "edge": 0.0325,
+     "w": 0.35,
+     "model_line": 161.3,
+     "fair_line": 156.9,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
     "opener": true
    }
   },
@@ -252,6 +476,41 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 132.5,
+     "model": 142.1,
+     "fair": 135.9,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401921874|tot",
+     "sport": "ncaab",
+     "game": "401921874",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "IOWA @ PUR",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "IOWA @ PUR",
+     "opp": "IOWA",
+     "line": 132.5,
+     "price": -110,
+     "p_model": 0.5886,
+     "edge": 0.0648,
+     "w": 0.35,
+     "model_line": 142.1,
+     "fair_line": 135.9,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
    }
   },
   "401920978": {
@@ -265,6 +524,41 @@
      "w": 0.5
     },
     "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 145.5,
+     "model": 153.4,
+     "fair": 148.3,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401920978|tot",
+     "sport": "ncaab",
+     "game": "401920978",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "AAMU @ UTC",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "AAMU @ UTC",
+     "opp": "AAMU",
+     "line": 145.5,
+     "price": -116,
+     "p_model": 0.5731,
+     "edge": 0.0361,
+     "w": 0.35,
+     "model_line": 153.4,
+     "fair_line": 148.3,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
     "opener": true
    }
   },
@@ -299,6 +593,41 @@
      "fair_line": 17.1,
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 156.9,
+     "fair": 153.4,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401920880|tot",
+     "sport": "ncaab",
+     "game": "401920880",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "JAX @ UCF",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "JAX @ UCF",
+     "opp": "JAX",
+     "line": 151.5,
+     "price": -105,
+     "p_model": 0.5501,
+     "edge": 0.0379,
+     "w": 0.35,
+     "model_line": 156.9,
+     "fair_line": 153.4,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
      "late": false,
      "opener": true
     },
@@ -340,6 +669,41 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 131.5,
+     "model": 139.4,
+     "fair": 134.3,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401919830|tot",
+     "sport": "ncaab",
+     "game": "401919830",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "MERC @ WVU",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "MERC @ WVU",
+     "opp": "MERC",
+     "line": 131.5,
+     "price": -104,
+     "p_model": 0.5731,
+     "edge": 0.0633,
+     "w": 0.35,
+     "model_line": 139.4,
+     "fair_line": 134.3,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
    }
   },
   "401918962": {
@@ -351,6 +715,18 @@
      "model": -9.2,
      "fair": -8.9,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 149.6,
+     "fair": 148.9,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -368,6 +744,18 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 149.9,
+     "fair": 148.3,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401917178": {
@@ -382,6 +770,18 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 147.7,
+     "fair": 148.9,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401911382": {
@@ -393,6 +793,18 @@
      "model": -3.1,
      "fair": -3.8,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 148.6,
+     "fair": 149.2,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -433,6 +845,41 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 137.5,
+     "model": 144.5,
+     "fair": 139.9,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401911313|tot",
+     "sport": "ncaab",
+     "game": "401911313",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "BRWN @ URI",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "BRWN @ URI",
+     "opp": "BRWN",
+     "line": 137.5,
+     "price": -113,
+     "p_model": 0.5649,
+     "edge": 0.0344,
+     "w": 0.35,
+     "model_line": 144.5,
+     "fair_line": 139.9,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
    }
   },
   "401911243": {
@@ -444,6 +891,18 @@
      "model": 2.5,
      "fair": 2.5,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 152.6,
+     "fair": 150.6,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -484,6 +943,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 145.5,
+     "model": 147.5,
+     "fair": 146.2,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401911203": {
@@ -497,6 +968,41 @@
      "w": 0.5
     },
     "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 142.5,
+     "model": 150.6,
+     "fair": 145.3,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401911203|tot",
+     "sport": "ncaab",
+     "game": "401911203",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "BU @ FOR",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "BU @ FOR",
+     "opp": "BU",
+     "line": 142.5,
+     "price": -116,
+     "p_model": 0.575,
+     "edge": 0.0379,
+     "w": 0.35,
+     "model_line": 150.6,
+     "fair_line": 145.3,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
     "opener": true
    }
   },
@@ -535,6 +1041,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 143.5,
+     "model": 142.0,
+     "fair": 143.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401927343": {
@@ -548,6 +1066,41 @@
      "w": 0.5
     },
     "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 129.5,
+     "model": 136.4,
+     "fair": 131.9,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401927343|tot",
+     "sport": "ncaab",
+     "game": "401927343",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:30:00-05:00",
+     "matchup": "NHVN @ DSU",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "NHVN @ DSU",
+     "opp": "NHVN",
+     "line": 129.5,
+     "price": -109,
+     "p_model": 0.564,
+     "edge": 0.0424,
+     "w": 0.35,
+     "model_line": 136.4,
+     "fair_line": 131.9,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
     "opener": true
    }
   },
@@ -586,6 +1139,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 165.5,
+     "model": 165.9,
+     "fair": 165.6,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401920762": {
@@ -623,6 +1188,19 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 141.8,
+     "fair": 150.1,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true,
+    "reason": "flag"
    }
   },
   "401912712": {
@@ -636,6 +1214,41 @@
      "w": 0.5
     },
     "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 152.5,
+     "model": 147.2,
+     "fair": 150.6,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401912712|tot",
+     "sport": "ncaab",
+     "game": "401912712",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:30:00-05:00",
+     "matchup": "ARK @ UNC",
+     "kind": "total",
+     "side": "under",
+     "team": "Under",
+     "team_name": "ARK @ UNC",
+     "opp": "ARK",
+     "line": 152.5,
+     "price": -110,
+     "p_model": 0.5492,
+     "edge": 0.0254,
+     "w": 0.35,
+     "model_line": 147.2,
+     "fair_line": 150.6,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
     "opener": true
    }
   },
@@ -652,6 +1265,18 @@
     "bet": null,
     "opener": true,
     "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 136.5,
+     "model": 134.4,
+     "fair": 135.8,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401909790": {
@@ -667,6 +1292,18 @@
     "bet": null,
     "opener": true,
     "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 158.5,
+     "model": 160.6,
+     "fair": 159.2,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401921873": {
@@ -704,6 +1341,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 159.4,
+     "fair": 156.2,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401925734": {
@@ -719,6 +1368,18 @@
     "bet": null,
     "opener": true,
     "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 162.5,
+     "model": 160.5,
+     "fair": 161.8,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401925689": {
@@ -755,6 +1416,18 @@
      "late": false,
      "opener": true
     },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 150.5,
+     "model": 147.1,
+     "fair": 149.3,
+     "w": 0.35
+    },
+    "bet": null,
     "opener": true
    }
   },
@@ -793,6 +1466,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 150.5,
+     "model": 155.6,
+     "fair": 152.3,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401917969": {
@@ -807,6 +1492,19 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 163.0,
+     "fair": 155.5,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true,
+    "reason": "flag"
    }
   },
   "401909507": {
@@ -843,6 +1541,18 @@
      "late": false,
      "opener": true
     },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 137.5,
+     "model": 138.2,
+     "fair": 137.7,
+     "w": 0.35
+    },
+    "bet": null,
     "opener": true
    }
   },
@@ -881,6 +1591,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 162.5,
+     "model": 159.1,
+     "fair": 161.3,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401909744": {
@@ -892,6 +1614,18 @@
      "model": -33.7,
      "fair": -33.6,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 161.5,
+     "model": 162.9,
+     "fair": 162.0,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -932,6 +1666,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 155.5,
+     "model": 154.0,
+     "fair": 155.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401920383": {
@@ -969,6 +1715,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 150.7,
+     "fair": 151.2,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401929177": {
@@ -980,6 +1738,18 @@
      "model": -12.8,
      "fair": -12.7,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 153.5,
+     "model": 153.9,
+     "fair": 153.6,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -1020,6 +1790,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 137.5,
+     "model": 137.7,
+     "fair": 137.6,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401911525": {
@@ -1031,6 +1813,18 @@
      "model": -2.0,
      "fair": -2.8,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 150.5,
+     "model": 156.1,
+     "fair": 152.5,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -1071,6 +1865,18 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 160.5,
+     "model": 157.8,
+     "fair": 159.6,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401909764": {
@@ -1082,6 +1888,18 @@
      "model": -7.7,
      "fair": -8.6,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 140.5,
+     "model": 139.7,
+     "fair": 140.2,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -1099,6 +1917,18 @@
     },
     "bet": null,
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 148.2,
+     "fair": 147.7,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
    }
   },
   "401906775": {
@@ -1110,6 +1940,18 @@
      "model": -1.2,
      "fair": -2.4,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 155.5,
+     "model": 151.6,
+     "fair": 154.1,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -1146,6 +1988,41 @@
      "fair_line": 5.4,
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 139.5,
+     "model": 146.7,
+     "fair": 142.0,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401917555|tot",
+     "sport": "ncaab",
+     "game": "401917555",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T21:30:00-05:00",
+     "matchup": "HAW @ USD",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "HAW @ USD",
+     "opp": "HAW",
+     "line": 139.5,
+     "price": -106,
+     "p_model": 0.5667,
+     "edge": 0.0521,
+     "w": 0.35,
+     "model_line": 146.7,
+     "fair_line": 142.0,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
      "late": false,
      "opener": true
     },
@@ -1187,6 +2064,41 @@
      "opener": true
     },
     "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 143.5,
+     "model": 153.0,
+     "fair": 146.8,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaab|401917554|tot",
+     "sport": "ncaab",
+     "game": "401917554",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T21:30:00-05:00",
+     "matchup": "HOF @ SMC",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "HOF @ SMC",
+     "opp": "HOF",
+     "line": 143.5,
+     "price": -110,
+     "p_model": 0.5877,
+     "edge": 0.0639,
+     "w": 0.35,
+     "model_line": 153.0,
+     "fair_line": 146.8,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:49:58.822668-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
    }
   },
   "401921875": {
@@ -1198,6 +2110,18 @@
      "model": -10.3,
      "fair": -10.9,
      "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 153.2,
+     "fair": 150.8,
+     "w": 0.35
     },
     "bet": null,
     "opener": true
@@ -1237,6 +2161,18 @@
      "late": false,
      "opener": true
     },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:49-05:00",
+    "late": false,
+    "snap": {
+     "line": 139.5,
+     "model": 142.9,
+     "fair": 140.7,
+     "w": 0.35
+    },
+    "bet": null,
     "opener": true
    }
   }
