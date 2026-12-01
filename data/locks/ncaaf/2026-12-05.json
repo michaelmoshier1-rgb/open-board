@@ -1,0 +1,206 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-05",
+ "games": {
+  "401858318": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.0,
+     "model": -1.5,
+     "fair": -2.3,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 56.5,
+     "model": 64.3,
+     "fair": 59.2,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401858318|tot",
+     "sport": "ncaaf",
+     "game": "401858318",
+     "date": "2026-12-05",
+     "start_et": "2026-12-05T12:00:00-05:00",
+     "matchup": "WAKE @ MIA",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "WAKE @ MIA",
+     "opp": "WAKE",
+     "line": 56.5,
+     "price": -110,
+     "p_model": 0.5677,
+     "edge": 0.0439,
+     "w": 0.35,
+     "model_line": 64.3,
+     "fair_line": 59.2,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:19:04.380459-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   }
+  },
+  "401869536": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 6.0,
+     "model": 6.4,
+     "fair": 6.2,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 49.5,
+     "model": 52.4,
+     "fair": 50.5,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401869545": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -9.5,
+     "model": -4.3,
+     "fair": -7.2,
+     "w": 0.45
+    },
+    "bet": {
+     "id": "ncaaf|401869545|sp",
+     "sport": "ncaaf",
+     "game": "401869545",
+     "date": "2026-12-05",
+     "start_et": "2026-12-05T16:00:00-05:00",
+     "matchup": "TEX @ UGA",
+     "kind": "spread",
+     "side": "away",
+     "team": "TEX",
+     "team_name": "Texas Longhorns",
+     "opp": "UGA",
+     "line": 9.5,
+     "price": -110,
+     "p_model": 0.5622,
+     "edge": 0.0384,
+     "w": 0.45,
+     "model_line": 4.3,
+     "fair_line": 7.2,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:19:04.380459-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 44.5,
+     "model": 49.0,
+     "fair": 46.1,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401869534": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 11.5,
+     "model": 7.9,
+     "fair": 9.9,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 39.5,
+     "model": 42.6,
+     "fair": 40.6,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401869532": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.5,
+     "model": -2.1,
+     "fair": -5.1,
+     "w": 0.45
+    },
+    "bet": {
+     "id": "ncaaf|401869532|sp",
+     "sport": "ncaaf",
+     "game": "401869532",
+     "date": "2026-12-05",
+     "start_et": "2026-12-05T20:00:00-05:00",
+     "matchup": "UNT @ UTSA",
+     "kind": "spread",
+     "side": "away",
+     "team": "UNT",
+     "team_name": "North Texas Mean Green",
+     "opp": "UTSA",
+     "line": 7.5,
+     "price": -110,
+     "p_model": 0.564,
+     "edge": 0.0402,
+     "w": 0.45,
+     "model_line": 2.1,
+     "fair_line": 5.1,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:19:04.380459-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 53.5,
+     "model": 65.9,
+     "fair": 57.8,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true,
+    "reason": "flag"
+   }
+  }
+ }
+}

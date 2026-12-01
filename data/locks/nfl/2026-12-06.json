@@ -1,0 +1,389 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-06",
+ "games": {
+  "401873098": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.5,
+     "model": 6.4,
+     "fair": 4.8,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 47.5,
+     "model": 51.8,
+     "fair": 49.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873100": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -2.5,
+     "model": -0.4,
+     "fair": -1.6,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 47.5,
+     "model": 49.3,
+     "fair": 48.1,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873097": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 4.5,
+     "model": 8.0,
+     "fair": 6.1,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 45.5,
+     "model": 44.1,
+     "fair": 45.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873102": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": 4.0,
+     "fair": 2.6,
+     "w": 0.45
+    },
+    "bet": {
+     "id": "nfl|401873102|sp",
+     "sport": "nfl",
+     "game": "401873102",
+     "date": "2026-12-06",
+     "start_et": "2026-12-06T13:00:00-05:00",
+     "matchup": "WSH @ TEN",
+     "kind": "spread",
+     "side": "away",
+     "team": "WSH",
+     "team_name": "Washington Commanders",
+     "opp": "TEN",
+     "line": -1.5,
+     "price": -102,
+     "p_model": 0.5332,
+     "edge": 0.0283,
+     "w": 0.45,
+     "model_line": -4.0,
+     "fair_line": -2.6,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:19:04.380459-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 46.5,
+     "model": 47.8,
+     "fair": 47.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873099": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 4.5,
+     "model": 2.9,
+     "fair": 3.8,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 45.5,
+     "model": 43.5,
+     "fair": 44.8,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873095": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.0,
+     "model": 3.0,
+     "fair": 3.0,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 47.5,
+     "model": 49.9,
+     "fair": 48.3,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873101": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": -5.5,
+     "fair": -1.6,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true,
+    "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 46.5,
+     "model": 42.0,
+     "fair": 44.9,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873103": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -9.5,
+     "model": -14.2,
+     "fair": -11.6,
+     "w": 0.45
+    },
+    "bet": {
+     "id": "nfl|401873103|sp",
+     "sport": "nfl",
+     "game": "401873103",
+     "date": "2026-12-06",
+     "start_et": "2026-12-06T16:05:00-05:00",
+     "matchup": "MIA @ DEN",
+     "kind": "spread",
+     "side": "home",
+     "team": "DEN",
+     "team_name": "Denver Broncos",
+     "opp": "MIA",
+     "line": -9.5,
+     "price": -110,
+     "p_model": 0.5622,
+     "edge": 0.0384,
+     "w": 0.45,
+     "model_line": -14.2,
+     "fair_line": -11.6,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:19:04.380459-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 42.5,
+     "model": 38.7,
+     "fair": 41.2,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873104": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 8.5,
+     "model": 2.9,
+     "fair": 6.0,
+     "w": 0.45
+    },
+    "bet": {
+     "id": "nfl|401873104|sp",
+     "sport": "nfl",
+     "game": "401873104",
+     "date": "2026-12-06",
+     "start_et": "2026-12-06T16:05:00-05:00",
+     "matchup": "PHI @ ARI",
+     "kind": "spread",
+     "side": "home",
+     "team": "ARI",
+     "team_name": "Arizona Cardinals",
+     "opp": "PHI",
+     "line": 8.5,
+     "price": -110,
+     "p_model": 0.574,
+     "edge": 0.0502,
+     "w": 0.45,
+     "model_line": 2.9,
+     "fair_line": 6.0,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:19:04.380459-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 43.5,
+     "model": 42.9,
+     "fair": 43.3,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873106": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -4.4,
+     "fair": -3.9,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 42.5,
+     "model": 43.2,
+     "fair": 42.7,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873105": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": 6.2,
+     "fair": 2.0,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true,
+    "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 48.5,
+     "model": 49.5,
+     "fair": 48.9,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401873107": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": 2.9,
+     "fair": 2.1,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 41.5,
+     "model": 43.1,
+     "fair": 42.1,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  }
+ }
+}

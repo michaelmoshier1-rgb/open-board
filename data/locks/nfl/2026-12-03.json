@@ -1,0 +1,33 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-03",
+ "games": {
+  "401873096": {
+   "spread": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -2.5,
+     "fair": -3.0,
+     "w": 0.45
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:19-05:00",
+    "late": false,
+    "snap": {
+     "line": 47.5,
+     "model": 40.3,
+     "fair": 45.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true,
+    "reason": "flag"
+   }
+  }
+ }
+}
