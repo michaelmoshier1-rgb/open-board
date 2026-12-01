@@ -1,0 +1,352 @@
+{
+ "sport": "nba",
+ "date": "2026-12-01",
+ "games": {
+  "401910068": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -5.5,
+     "model": -2.6,
+     "fair": -4.0,
+     "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 237.5,
+     "model": 231.9,
+     "fair": 235.5,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "nba|401910068|tot",
+     "sport": "nba",
+     "game": "401910068",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "IND @ CLE",
+     "kind": "total",
+     "side": "under",
+     "team": "Under",
+     "team_name": "IND @ CLE",
+     "opp": "IND",
+     "line": 237.5,
+     "price": -107,
+     "p_model": 0.5434,
+     "edge": 0.0264,
+     "w": 0.35,
+     "model_line": 231.9,
+     "fair_line": 235.5,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   }
+  },
+  "401910069": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -5.5,
+     "model": -1.5,
+     "fair": -3.5,
+     "w": 0.5
+    },
+    "bet": {
+     "id": "nba|401910069|sp",
+     "sport": "nba",
+     "game": "401910069",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:00:00-05:00",
+     "matchup": "MEM @ PHI",
+     "kind": "spread",
+     "side": "away",
+     "team": "MEM",
+     "team_name": "Memphis Grizzlies",
+     "opp": "PHI",
+     "line": 5.5,
+     "price": -110,
+     "p_model": 0.566,
+     "edge": 0.0422,
+     "w": 0.5,
+     "model_line": 1.5,
+     "fair_line": 3.5,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 228.5,
+     "model": 228.5,
+     "fair": 228.5,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401910070": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": 1.5,
+     "fair": -1.0,
+     "w": 0.5
+    },
+    "bet": {
+     "id": "nba|401910070|sp",
+     "sport": "nba",
+     "game": "401910070",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T19:30:00-05:00",
+     "matchup": "ATL @ MIA",
+     "kind": "spread",
+     "side": "away",
+     "team": "ATL",
+     "team_name": "Atlanta Hawks",
+     "opp": "MIA",
+     "line": 3.5,
+     "price": -113,
+     "p_model": 0.5822,
+     "edge": 0.0517,
+     "w": 0.5,
+     "model_line": -1.5,
+     "fair_line": 1.0,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 236.5,
+     "model": 240.8,
+     "fair": 238.0,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401910071": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 9.5,
+     "model": 10.2,
+     "fair": 9.9,
+     "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 219.5,
+     "model": 225.3,
+     "fair": 221.5,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "nba|401910071|tot",
+     "sport": "nba",
+     "game": "401910071",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T20:00:00-05:00",
+     "matchup": "NY @ CHI",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "NY @ CHI",
+     "opp": "NY",
+     "line": 219.5,
+     "price": -106,
+     "p_model": 0.5449,
+     "edge": 0.0303,
+     "w": 0.35,
+     "model_line": 225.3,
+     "fair_line": 221.5,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   }
+  },
+  "401910072": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.5,
+     "model": -5.0,
+     "fair": -6.2,
+     "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 220.5,
+     "model": 228.2,
+     "fair": 223.2,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "nba|401910072|tot",
+     "sport": "nba",
+     "game": "401910072",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T20:30:00-05:00",
+     "matchup": "TOR @ HOU",
+     "kind": "total",
+     "side": "over",
+     "team": "Over",
+     "team_name": "TOR @ HOU",
+     "opp": "TOR",
+     "line": 220.5,
+     "price": -110,
+     "p_model": 0.5595,
+     "edge": 0.0357,
+     "w": 0.35,
+     "model_line": 228.2,
+     "fair_line": 223.2,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   }
+  },
+  "401910073": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -6.5,
+     "model": -6.5,
+     "fair": -6.5,
+     "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 221.5,
+     "model": 226.7,
+     "fair": 223.3,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401910075": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -4.5,
+     "model": -2.4,
+     "fair": -3.5,
+     "w": 0.5
+    },
+    "bet": null,
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 215.5,
+     "model": 216.4,
+     "fair": 215.8,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  },
+  "401910074": {
+   "spread": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": 1.9,
+     "fair": -0.8,
+     "w": 0.5
+    },
+    "bet": {
+     "id": "nba|401910074|sp",
+     "sport": "nba",
+     "game": "401910074",
+     "date": "2026-12-01",
+     "start_et": "2026-12-01T23:00:00-05:00",
+     "matchup": "MIN @ POR",
+     "kind": "spread",
+     "side": "away",
+     "team": "MIN",
+     "team_name": "Minnesota Timberwolves",
+     "opp": "POR",
+     "line": 3.5,
+     "price": -110,
+     "p_model": 0.5887,
+     "edge": 0.0649,
+     "w": 0.5,
+     "model_line": -1.9,
+     "fair_line": 0.8,
+     "units": 1.0,
+     "locked_at": "2026-12-01T11:00:49.194390-05:00",
+     "late": false,
+     "opener": true
+    },
+    "opener": true
+   },
+   "total": {
+    "locked_at": "2026-12-01T11:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 221.5,
+     "model": 220.4,
+     "fair": 221.1,
+     "w": 0.35
+    },
+    "bet": null,
+    "opener": true
+   }
+  }
+ }
+}
