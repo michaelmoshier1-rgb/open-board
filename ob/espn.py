@@ -1,6 +1,7 @@
 """ESPN: schedules, scores, odds (open/current/close), injuries."""
 import re
 import time
+from datetime import datetime, timedelta
 
 import requests
 
@@ -82,11 +83,27 @@ def parse_odds(comp):
 
 
 def scoreboard(sport, date=None, week=None, date_to=None):
-    """date = YYYY-MM-DD; with date_to, every game from date through date_to."""
+    """date = YYYY-MM-DD; with date_to, every game from date through date_to.
+    ESPN rejects date ranges, so a range is fetched one day at a time (in parallel) and merged."""
+    if date and date_to and date_to != date:
+        from concurrent.futures import ThreadPoolExecutor
+        d0, d1 = datetime.strptime(date, "%Y-%m-%d"), datetime.strptime(date_to, "%Y-%m-%d")
+        days = [(d0 + timedelta(days=i)).strftime("%Y-%m-%d") for i in range((d1 - d0).days + 1)]
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            parts = list(ex.map(lambda d: scoreboard(sport, date=d), days))
+        games, seen = [], set()
+        for p in parts:
+            for g in p["games"]:
+                if g["id"] not in seen:
+                    seen.add(g["id"])
+                    games.append(g)
+        last = parts[-1] if parts else {}
+        return {"games": games, "week": last.get("week"), "season": last.get("season"),
+                "season_type": last.get("season_type")}
     cfg = C.SPORTS[sport]
-    params = {"limit": 1000}
+    params = {"limit": 500}
     if date:
-        params["dates"] = date.replace("-", "") + ("-" + date_to.replace("-", "") if date_to else "")
+        params["dates"] = date.replace("-", "")
     if week:
         params["week"] = week
     if cfg.get("groups"):
