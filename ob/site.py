@@ -131,6 +131,9 @@ def clv_intraday(now, slate, log):
     return {"date": slate, "points": hist}
 
 
+MIN_CONF_GAMES = 15
+
+
 def _clustered(rows, key):
     """Mean of rows[key] and its standard error, clustered by game (a game's spread and total move together)."""
     x = [r for r in rows if r.get(key) is not None]
@@ -142,7 +145,7 @@ def _clustered(rows, key):
     for r in x:
         groups.setdefault((r["sport"], str(r["game"])), []).append(r[key] - m)
     G = len(groups)
-    if G < 2:
+    if G < MIN_CONF_GAMES:   # with only a handful of games the error estimate itself is unreliable
         return None
     var = sum(sum(g) ** 2 for g in groups.values()) / n ** 2 * G / (G - 1)
     return m, math.sqrt(var), n, G
