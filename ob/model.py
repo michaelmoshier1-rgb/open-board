@@ -95,5 +95,5 @@ def value(sport, g, pred, w, tw):
         res["tsides"] = {"over": _side(t, o.get("tot_over_price") or -110, p_over),
                          "under": _side(t, o.get("tot_under_price") or -110, 1 - p_over)}
         res["tbest"], ok = _pick(res["tsides"])
-        res["tgold"] = ok and not res["tflag"]
+        res["tgold"] = ok and not res["tflag"] and C.BET_TOTALS
     return res
