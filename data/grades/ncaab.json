@@ -196,5 +196,17 @@
   "profit": 0.9091,
   "final": "HOF 71 - SMC 81",
   "graded_at": "2026-12-01T23:30-05:00"
+ },
+ "ncaab|401917555|sp": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "HAW 68 - USD 69",
+  "graded_at": "2026-12-01T23:45-05:00"
+ },
+ "ncaab|401917555|tot": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HAW 68 - USD 69",
+  "graded_at": "2026-12-01T23:45-05:00"
  }
 }
