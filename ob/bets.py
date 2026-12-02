@@ -129,6 +129,23 @@ def clv(bet, close):
             "clv_ev": round(q * (am_to_dec(bet["price"]) - 1) - (1 - q), 4), "nv": 1}
 
 
+def regrade_clv(sport, bets):
+    """One-time fix for closes saved before CLV was no-vig: redo their CLV from the stored line and both prices."""
+    path = os.path.join(CLOSES, f"{sport}.json")
+    closes = load(path, {})
+    changed = False
+    for b in bets:
+        cur = closes.get(b["id"])
+        if not cur or cur.get("nv") or cur.get("price") is None or cur.get("other") is None:
+            continue
+        c = clv(b, cur)
+        if c:
+            closes[b["id"]] = dict(cur, **c)
+            changed = True
+    if changed:
+        save(path, closes)
+
+
 def update_closes(sport, bets, games_by_id):
     path = os.path.join(CLOSES, f"{sport}.json")
     closes = load(path, {})
