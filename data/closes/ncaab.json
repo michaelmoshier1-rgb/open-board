@@ -390,14 +390,14 @@
   "clv_ev": 0.0546
  },
  "ncaab|401921877|tot": {
-  "line": 139.5,
-  "price": -108,
-  "other": -112,
+  "line": 138.5,
+  "price": -107,
+  "other": -113,
   "final": false,
-  "q_close": 0.5192,
-  "clv": 0.0,
-  "line_move": 0.0,
-  "clv_ev": 0.0
+  "q_close": 0.4903,
+  "clv": -0.0289,
+  "line_move": -1.0,
+  "clv_ev": -0.0557
  },
  "ncaab|401925842|sp": {
   "line": 19.5,
@@ -421,13 +421,13 @@
  },
  "ncaab|401919205|sp": {
   "line": 3.5,
-  "price": -106,
-  "other": -114,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.5146,
-  "clv": 0.0,
+  "q_close": 0.5238,
+  "clv": 0.0092,
   "line_move": 0.0,
-  "clv_ev": 0.0
+  "clv_ev": 0.018
  },
  "ncaab|401926146|sp": {
   "line": -4.5,
@@ -551,23 +551,23 @@
  },
  "ncaab|401918997|tot": {
   "line": 155.5,
-  "price": -104,
-  "other": -116,
+  "price": -109,
+  "other": -111,
   "final": false,
-  "q_close": 0.5098,
-  "clv": 0.0,
+  "q_close": 0.5215,
+  "clv": 0.0117,
   "line_move": 0.0,
-  "clv_ev": 0.0
+  "clv_ev": 0.023
  },
  "ncaab|401912216|sp": {
   "line": 18.5,
-  "price": -115,
-  "other": -105,
+  "price": -109,
+  "other": -111,
   "final": false,
-  "q_close": 0.5725,
-  "clv": 0.042,
+  "q_close": 0.5593,
+  "clv": 0.0288,
   "line_move": 1.0,
-  "clv_ev": 0.0792
+  "clv_ev": 0.0543
  },
  "ncaab|401911038|tot": {
   "line": 159.5,
@@ -581,13 +581,13 @@
  },
  "ncaab|401911034|sp": {
   "line": 13.5,
-  "price": -110,
-  "other": -110,
+  "price": -116,
+  "other": -104,
   "final": false,
-  "q_close": 0.5238,
-  "clv": 0.0,
+  "q_close": 0.537,
+  "clv": 0.0132,
   "line_move": 0.0,
-  "clv_ev": 0.0
+  "clv_ev": 0.0253
  },
  "ncaab|401911033|sp": {
   "line": 12.5,
@@ -660,13 +660,13 @@
   "clv_ev": 0.0286
  },
  "ncaab|401921066|sp": {
-  "line": 2.5,
-  "price": -118,
-  "other": -103,
+  "line": 1.5,
+  "price": -106,
+  "other": -114,
   "final": false,
-  "q_close": 0.5034,
-  "clv": -0.0135,
-  "line_move": -1.0,
-  "clv_ev": -0.0262
+  "q_close": 0.5146,
+  "clv": -0.0023,
+  "line_move": 0.0,
+  "clv_ev": -0.0045
  }
 }
