@@ -14,7 +14,7 @@ body{background:var(--bg);color:var(--text);font:14px/1.35 -apple-system,BlinkMa
   padding:env(safe-area-inset-top) 0 40px;-webkit-font-smoothing:antialiased}
 header{padding:16px 16px 8px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 h1{font-size:24px;font-weight:800;letter-spacing:-.5px;line-height:1}.logo img{display:block;height:56px;width:auto;aspect-ratio:1;border-radius:18%}.logo{display:flex;align-items:center;gap:0;margin:0;line-height:0;font-family:'Exo 2',system-ui,sans-serif;font-style:italic;font-weight:900}.logo .plus{width:14px;height:12px;margin-right:1px;align-self:flex-start;margin-top:5px;flex:0 0 auto;overflow:visible;filter:drop-shadow(0 0 3px rgba(255,200,40,.85)) drop-shadow(0 0 10px rgba(255,170,0,.45))}.logo .word{font-size:31px;letter-spacing:.5px;line-height:1;padding-right:4px;color:#ff3fd2;text-shadow:0 -1px 0 #ffc2f3,0 0 3px rgba(255,120,230,.95),0 0 10px rgba(255,30,195,.85),0 0 22px rgba(255,20,185,.55),0 0 40px rgba(255,20,180,.3)}
-.meta{color:var(--muted);font-size:11.5px;text-align:right;line-height:1.5}.meta .locks{display:grid;grid-template-columns:auto auto;justify-content:end;column-gap:14px;font-size:11.5px;line-height:1.68}.meta .locks span{text-align:right}.meta .locks b{color:var(--text);font-weight:600}
+.meta{color:var(--muted);font-size:11.5px;text-align:right;line-height:1.5}.meta .locks{display:grid;grid-template-columns:auto auto;justify-content:end;column-gap:14px;font-size:11.5px;line-height:1.68}.meta .locks span{text-align:right}.ctv{float:right;text-align:right;line-height:1.2}.ctv .ev{display:block;font-size:9.5px;font-weight:600;margin-top:2px;opacity:.9}.meta .locks b{color:var(--text);font-weight:600}
 nav{display:flex;gap:6px;overflow-x:auto;padding:8px 16px 12px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;border-bottom:1px solid var(--line)}
 nav::-webkit-scrollbar{display:none}
 nav button{flex:0 0 auto;background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font:600 13px inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
@@ -312,7 +312,7 @@ function renderResults(m) {
     <div class="legend"><span><i style="background:var(--s1)"></i>Beat close</span><span><i style="background:var(--neg)"></i>Lost to close</span><span id="cvs"></span></div>
     <div id="c2"></div><div class="tip" id="t2"></div>
     <div class="rng sm" id="rng2">${RANGES.map(r => `<button data-r="${r[0]}" class="${r[0] === CRNG ? 'on' : ''}">${r[0]}</button>`).join('')}</div></div>`;
-  const clvToday = `<div class="panel" id="p3"><h3>Today's CLV <span id="ctv" style="float:right"></span></h3>
+  const clvToday = `<div class="panel" id="p3"><h3>Today's CLV <span id="ctv" class="ctv"></span></h3>
     <div class="sub" id="cts">Average CLV of today's bets, recorded every run. Before tip-off it uses the live line; after tip-off, the final close.</div>
     <div id="c3"></div></div>`;
   h += clvToday + clvBet + market + daily;
@@ -372,7 +372,8 @@ function drawClvToday() {
   const tv = document.getElementById('ctv'), ts = document.getElementById('cts');
   if (!P.length || C.date !== D.slate) { el.innerHTML = `<div style="color:var(--muted);font-size:12.5px;padding:18px 0;text-align:center">Starts once today's locked bets have a line to compare against.</div>`; tv.textContent = ''; return; }
   const last = P[P.length - 1], col = last.avg >= 0 ? 'var(--green)' : 'var(--red)';
-  const setV = p => { tv.innerHTML = `<span style="color:${p.avg >= 0 ? 'var(--green)' : 'var(--red)'}">${sgn(p.avg * 100, 2)}%</span>`;
+  const setV = p => { tv.innerHTML = `<span style="color:${p.avg >= 0 ? 'var(--green)' : 'var(--red)'}">${sgn(p.avg * 100, 2)}%</span>` +
+      (p.ev == null ? '' : `<span class="ev" title="Expected ROI today" style="color:${p.ev >= 0 ? 'var(--green)' : 'var(--red)'}">${sgn(p.ev * 100, 1)}%</span>`);
     ts.innerHTML = `<span style="color:${p.avg >= 0 ? 'var(--green)' : 'var(--red)'}">${new Date(p.t).toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'})} · ${p.n} bets · ${p.final} closed</span>`; };
   const W = el.clientWidth || 600, H = 140, L = 40, R = 10, T = 10, B = 22;
   const vals = P.map(p => p.avg * 100), m = Math.max(0.5, ...vals.map(Math.abs)) * 1.15;
