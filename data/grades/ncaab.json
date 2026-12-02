@@ -208,5 +208,11 @@
   "profit": -1.0,
   "final": "HAW 68 - USD 69",
   "graded_at": "2026-12-01T23:45-05:00"
+ },
+ "ncaab|401917553|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NORF 38 - SEA 89",
+  "graded_at": "2026-12-02T00:00-05:00"
  }
 }
