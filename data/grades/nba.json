@@ -10,5 +10,11 @@
   "profit": -1.0,
   "final": "MEM 97 - PHI 103",
   "graded_at": "2026-12-01T21:30-05:00"
+ },
+ "nba|401910070|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ATL 100 - MIA 105",
+  "graded_at": "2026-12-01T22:15-05:00"
  }
 }
