@@ -142,5 +142,17 @@
   "profit": -1.0,
   "final": "ALCN 50 - ISU 96",
   "graded_at": "2026-12-01T22:15-05:00"
+ },
+ "ncaab|401918973|sp": {
+  "result": "win",
+  "profit": 0.9709,
+  "final": "SFA 92 - SMU 98",
+  "graded_at": "2026-12-01T22:30-05:00"
+ },
+ "ncaab|401909507|sp": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "UNA 75 - DEP 102",
+  "graded_at": "2026-12-01T22:30-05:00"
  }
 }
