@@ -361,23 +361,23 @@
  },
  "ncaab|401912233|sp": {
   "line": -2.5,
-  "price": -108,
-  "other": -112,
+  "price": -104,
+  "other": -116,
   "final": false,
-  "q_close": 0.4813,
-  "clv": -0.0333,
+  "q_close": 0.4718,
+  "clv": -0.0427,
   "line_move": -1.0,
-  "clv_ev": -0.0647
+  "clv_ev": -0.083
  },
  "ncaab|401918989|sp": {
-  "line": 27.5,
-  "price": -113,
-  "other": -107,
+  "line": 25.5,
+  "price": -106,
+  "other": -114,
   "final": false,
-  "q_close": 0.5305,
-  "clv": 0.0067,
-  "line_move": 0.0,
-  "clv_ev": 0.0128
+  "q_close": 0.5898,
+  "clv": 0.066,
+  "line_move": 2.0,
+  "clv_ev": 0.126
  },
  "ncaab|401920359|sp": {
   "line": 5.5,
@@ -400,24 +400,24 @@
   "clv_ev": -0.0468
  },
  "ncaab|401925842|sp": {
-  "line": 18.5,
-  "price": -110,
-  "other": -110,
+  "line": 17.5,
+  "price": -107,
+  "other": -112,
   "final": false,
-  "q_close": 0.5616,
-  "clv": 0.0447,
-  "line_move": 1.0,
-  "clv_ev": 0.0864
+  "q_close": 0.5921,
+  "clv": 0.0752,
+  "line_move": 2.0,
+  "clv_ev": 0.1454
  },
  "ncaab|401925842|tot": {
-  "line": 129.5,
-  "price": -116,
-  "other": -104,
+  "line": 130.5,
+  "price": -107,
+  "other": -113,
   "final": false,
-  "q_close": 0.5105,
-  "clv": -0.0133,
-  "line_move": -1.0,
-  "clv_ev": -0.0254
+  "q_close": 0.5169,
+  "clv": -0.0069,
+  "line_move": 0.0,
+  "clv_ev": -0.0132
  },
  "ncaab|401919205|sp": {
   "line": 2.5,
@@ -500,24 +500,24 @@
   "clv_ev": -0.045
  },
  "ncaab|401920748|sp": {
-  "line": 15.5,
-  "price": -115,
-  "other": -106,
+  "line": 14.5,
+  "price": -105,
+  "other": -115,
   "final": false,
-  "q_close": 0.5725,
-  "clv": 0.0487,
-  "line_move": 1.0,
-  "clv_ev": 0.093
+  "q_close": 0.5875,
+  "clv": 0.0637,
+  "line_move": 2.0,
+  "clv_ev": 0.1215
  },
  "ncaab|401920743|sp": {
   "line": -1.5,
-  "price": 101,
-  "other": -122,
+  "price": -104,
+  "other": -117,
   "final": false,
-  "q_close": 0.6101,
-  "clv": 0.0752,
+  "q_close": 0.6218,
+  "clv": 0.0869,
   "line_move": 3.0,
-  "clv_ev": 0.1405
+  "clv_ev": 0.1626
  },
  "ncaab|401920078|tot": {
   "line": 145.5,
