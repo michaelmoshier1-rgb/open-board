@@ -75,7 +75,7 @@ main{padding:12px 12px 0;max-width:900px;margin:0 auto}
 .sp .r.tday{border-top:1px solid var(--line);padding-top:6px;margin-top:7px}
 tr.sph td{background:rgba(255,255,255,.04);font-weight:700;font-size:12px;letter-spacing:.4px;padding-top:8px;padding-bottom:8px}
 tr.sph td .u{margin-left:10px;font-weight:700}
-td.edg{color:var(--gold);font-weight:600}td.cls{color:#3ff2d6;white-space:nowrap}td.bet{white-space:nowrap;font-weight:600}
+td.edg{color:#ffd60a;font-weight:600}td.cls{color:#3ff2d6;white-space:nowrap}td.bet{white-space:nowrap;font-weight:600}
 .keynote{margin:0 14px 11px;padding:8px 11px;border-radius:10px;background:rgba(63,242,214,.07);border:1px solid rgba(63,242,214,.35);font-size:12px;line-height:1.5}
 .panel .sub{color:var(--muted);font-size:12px;margin:2px 0 10px}
 .legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-bottom:6px;flex-wrap:wrap}
@@ -111,6 +111,7 @@ details.day .scroll{padding:0 8px 8px}
 .tag.grey{background:var(--card2);color:var(--muted);border:1px solid var(--line)}
 .cal td,.cal th{text-align:right}.cal td:first-child,.cal th:first-child{text-align:left}
 .foot{color:var(--muted);font-size:11px;text-align:center;margin-top:18px;line-height:1.6}
+th.wo,td.wo{text-align:left}td.wo{color:#ff4fd8;font-size:11px}
 </style>
 </head>
 <body>
@@ -155,6 +156,15 @@ function render() {
 
 /* ---------- sport boards ---------- */
 const MK = {spread: {sides: 'sides', best: 'best', gold: 'gold', flag: 'flag'}, total: {sides: 'tsides', best: 'tbest', gold: 'tgold', flag: 'tflag'}};
+// Worst price still worth taking at the placed line: break-even <= win prob - edge cutoff, capped at -150.
+const minOdds = be => be >= 0.5 ? Math.ceil(-100 * be / (1 - be)) : Math.ceil(100 * (1 - be) / be);
+const worstOk = b => {
+  if (b.p_model == null) return '—';
+  const be = b.p_model - D.threshold; if (be <= 0.01) return '—';
+  const o = Math.max(minOdds(be), D.min_odds ?? -150);
+  if (o > 300) return '—';
+  return b.kind === 'total' ? `${b.side === 'over' ? 'O' : 'U'} ${b.line} (${fmtOdds(o)})` : `${b.team} ${fmtLine(b.line)} (${fmtOdds(o)})`;
+};
 const betTxt = b => b.kind === 'total' ? `${b.matchup} ${b.side === 'over' ? 'O' : 'U'} ${b.line} (${fmtOdds(b.price)})` : `${b.team} ${fmtLine(b.line)} (${fmtOdds(b.price)})`;
 function boxCls(r, market, side) {
   const L = (r.locked || {})[market];
@@ -528,15 +538,17 @@ function renderLog(m) {
     const groups = [];
     bs.forEach(b => { const g = groups[groups.length - 1]; if (g && g.k === b.sport) g.bs.push(b); else groups.push({k: b.sport, bs: [b]}); });
     h += `<details class="day" ${d === D.slate ? 'open' : ''}><summary><span>${dday(d)}</span><span class="${r.graded ? cls(r.u) : ''}">${r.txt}</span></summary><div class="scroll"><table>
-      <tr><th>Time</th><th>Bet</th><th>Edge</th><th>Close</th><th>CLV</th><th>Final</th><th>Result</th></tr>
-      ${groups.map(g => { const gr = rec(g.bs); return `<tr class="sph"><td colspan="7">${lab(g.k)}<span class="u ${gr.graded ? cls(gr.u) : ''}">${gr.txt}</span></td></tr>` +
+      <tr><th>Time</th><th>Bet</th><th class="wo">Worst OK</th><th>Edge</th><th>Close</th><th>CLV</th><th>Final</th><th>Result</th></tr>
+      ${groups.map(g => { const gr = rec(g.bs); return `<tr class="sph"><td colspan="8">${lab(g.k)}<span class="u ${gr.graded ? cls(gr.u) : ''}">${gr.txt}</span></td></tr>` +
       g.bs.map(b => `<tr><td>${tm(b.start_et)}</td><td class="bet">${betTxt(b)}${b.opener ? ' <span style="color:var(--muted);font-weight:500">opener</span>' : b.late ? ' <span style="color:var(--muted);font-weight:500">late</span>' : ''}</td>
+        <td class="wo">${worstOk(b)}</td>
         <td class="edg">${sgn(b.edge * 100, 1)}%</td>
         <td class="cls">${b.close_price == null ? '—' : (b.kind === 'total' ? b.close_line : fmtLine(b.close_line)) + ' (' + fmtOdds(b.close_price) + ')'}</td>
         <td class="${cls(b.clv)}">${b.clv == null ? '—' : sgn(b.clv * 100, 1) + '%'}</td><td>${b.final || '—'}</td>
         <td><span class="res ${b.result}">${b.result.toUpperCase()}</span></tr>`).join(''); }).join('')}
     </table></div></details>`;
   });
+  h += `<div class="foot">Worst OK = the worst price you can still take at the placed line and keep a ≥ ${pct(D.threshold, 0)} edge (never worse than −150). That price or better is fine.</div>`;
   m.innerHTML = h;
 }
 load().catch(e => { document.getElementById('main').innerHTML = `<div class="empty">Couldn't load data.json (${e.message}).</div>`; });
