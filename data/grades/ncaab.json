@@ -4,5 +4,41 @@
   "profit": 0.9524,
   "final": "UNCG 80 - VMI 83",
   "graded_at": "2026-12-01T20:20-05:00"
+ },
+ "ncaab|401921874|sp": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "IOWA 67 - PUR 66",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401921874|tot": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "IOWA 67 - PUR 66",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401920978|tot": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "AAMU 85 - UTC 74",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401920880|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JAX 72 - UCF 97",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401920880|tot": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "JAX 72 - UCF 97",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401911213|sp": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "SELA 61 - GW 78",
+  "graded_at": "2026-12-01T21:00-05:00"
  }
 }
