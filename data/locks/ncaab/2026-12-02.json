@@ -84,7 +84,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -132,7 +132,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -229,7 +229,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -302,7 +302,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -642,7 +642,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -714,7 +714,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -885,7 +885,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -1274,7 +1274,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -1567,7 +1567,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -1615,7 +1615,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -2198,7 +2198,7 @@
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 3
     }
    },
    "total": {
@@ -2286,5 +2286,5 @@
    }
   }
  },
- "rules": 2
+ "rules": 3
 }

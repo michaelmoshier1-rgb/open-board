@@ -75,7 +75,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -178,7 +178,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -687,7 +687,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -968,7 +968,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1069,7 +1069,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1378,7 +1378,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1455,7 +1455,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1505,7 +1505,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1582,7 +1582,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1632,7 +1632,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -1708,7 +1708,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -2117,7 +2117,7 @@
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
      "opener": true,
-     "rescored": 2
+     "rescored": 3
     },
     "opener": true
    },
@@ -2237,5 +2237,5 @@
    }
   }
  },
- "rules": 2
+ "rules": 3
 }

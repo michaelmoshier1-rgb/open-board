@@ -253,7 +253,8 @@
      "fair": 3.2,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "nba|401910077|sp",
      "sport": "nba",
      "game": "401910077",
@@ -276,7 +277,8 @@
      "locked_at": "2026-12-02T00:15:21.864241-05:00",
      "late": false,
      "opener": false,
-     "rescored": 2
+     "rescored": 2,
+     "dropped_reason": "rules v3"
     }
    },
    "total": {
@@ -316,5 +318,5 @@
    }
   }
  },
- "rules": 2
+ "rules": 3
 }
