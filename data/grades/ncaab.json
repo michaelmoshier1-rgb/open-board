@@ -124,5 +124,17 @@
   "profit": -1.0,
   "final": "ARK 83 - UNC 82",
   "graded_at": "2026-12-01T21:45-05:00"
+ },
+ "ncaab|401927343|tot": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "NHVN 68 - DSU 72",
+  "graded_at": "2026-12-01T22:00-05:00"
+ },
+ "ncaab|401921873|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RUTG 61 - IU 77",
+  "graded_at": "2026-12-01T22:00-05:00"
  }
 }
