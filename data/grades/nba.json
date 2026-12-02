@@ -16,5 +16,11 @@
   "profit": -1.0,
   "final": "ATL 100 - MIA 105",
   "graded_at": "2026-12-01T22:15-05:00"
+ },
+ "nba|401910071|tot": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "NY 117 - CHI 123",
+  "graded_at": "2026-12-01T22:45-05:00"
  }
 }
