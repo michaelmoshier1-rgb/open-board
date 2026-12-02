@@ -3,7 +3,7 @@
   "line": 234.5,
   "price": -108,
   "other": -112,
-  "final": false,
+  "final": true,
   "q_close": 0.5851,
   "clv": 0.0682,
   "line_move": 3.0,
@@ -13,7 +13,7 @@
   "line": 3.5,
   "price": -106,
   "other": -114,
-  "final": false,
+  "final": true,
   "q_close": 0.5805,
   "clv": 0.0567,
   "line_move": 2.0,
@@ -51,12 +51,12 @@
  },
  "nba|401910074|sp": {
   "line": 2.5,
-  "price": -115,
-  "other": -105,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.5678,
-  "clv": 0.044,
+  "q_close": 0.5569,
+  "clv": 0.0331,
   "line_move": 1.0,
-  "clv_ev": 0.0841
+  "clv_ev": 0.0631
  }
 }
