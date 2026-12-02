@@ -21,12 +21,12 @@
  },
  "nfl|401873104|sp": {
   "line": 4.5,
-  "price": -106,
-  "other": -114,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.6304,
-  "clv": 0.1066,
+  "q_close": 0.6391,
+  "clv": 0.1153,
   "line_move": 4.0,
-  "clv_ev": 0.2034
+  "clv_ev": 0.2201
  }
 }

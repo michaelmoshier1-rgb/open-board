@@ -154,5 +154,11 @@
   "profit": 0.9091,
   "final": "UNA 75 - DEP 102",
   "graded_at": "2026-12-01T22:30-05:00"
+ },
+ "ncaab|401921876|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WIS 82 - NU 73",
+  "graded_at": "2026-12-01T23:00-05:00"
  }
 }

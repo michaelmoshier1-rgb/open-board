@@ -1,0 +1,101 @@
+{
+ "sport": "nba",
+ "date": "2026-12-02",
+ "games": {
+  "401910078": {
+   "spread": {
+    "locked_at": "2026-12-01T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -13.5,
+     "model": -13.5,
+     "fair": -13.5,
+     "w": 0.5
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-01T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 205.5,
+     "model": 206.0,
+     "fair": 205.7,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910079": {
+   "spread": {
+    "locked_at": "2026-12-01T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -1.9,
+     "fair": -1.7,
+     "w": 0.5
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-01T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 219.5,
+     "model": 222.6,
+     "fair": 220.6,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910082": {
+   "spread": {
+    "locked_at": "2026-12-01T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -11.5,
+     "model": -15.2,
+     "fair": -13.3,
+     "w": 0.5
+    },
+    "bet": {
+     "id": "nba|401910082|sp",
+     "sport": "nba",
+     "game": "401910082",
+     "date": "2026-12-02",
+     "start_et": "2026-12-02T20:00:00-05:00",
+     "matchup": "BKN @ OKC",
+     "kind": "spread",
+     "side": "home",
+     "team": "OKC",
+     "team_name": "Oklahoma City Thunder",
+     "opp": "BKN",
+     "line": -11.5,
+     "price": -110,
+     "p_model": 0.5609,
+     "edge": 0.037,
+     "w": 0.5,
+     "model_line": -15.2,
+     "fair_line": -13.3,
+     "units": 1.0,
+     "locked_at": "2026-12-01T23:00:36.093951-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-01T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 222.5,
+     "model": 226.8,
+     "fair": 224.0,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ }
+}
