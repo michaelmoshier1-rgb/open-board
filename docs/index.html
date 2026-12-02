@@ -308,7 +308,7 @@ function renderResults(m) {
       <td>${pct(wv, 0)} <span style="color:var(--muted)">${ws}</span></td></tr>`; }).join('')}
     </table></div></div>`;
   const clvBet = `<div class="panel" id="p2"><h3>CLV per bet</h3>
-    <div class="sub">Closing win probability of our side minus the break-even of our locked price. Bars above zero beat the close.</div>
+    <div class="sub">No-vig closing win probability of our side minus the break-even of our locked price. Bars above zero beat the close after the vig, so they're +EV.</div>
     <div class="legend"><span><i style="background:var(--s1)"></i>Beat close</span><span><i style="background:var(--neg)"></i>Lost to close</span><span id="cvs"></span></div>
     <div id="c2"></div><div class="tip" id="t2"></div>
     <div class="rng sm" id="rng2">${RANGES.map(r => `<button data-r="${r[0]}" class="${r[0] === CRNG ? 'on' : ''}">${r[0]}</button>`).join('')}</div></div>`;
@@ -316,7 +316,7 @@ function renderResults(m) {
     <div class="sub" id="cts">Average CLV of today's bets, recorded every run. Before tip-off it uses the live line; after tip-off, the final close.</div>
     <div id="c3"></div></div>`;
   h += clvToday + clvBet + market + daily;
-  h += `<div class="foot">Flat 1u per bet at the opening line we locked. CLV = closing price's win probability for our side (moved to our number if the line moved) minus our locked price's break-even. Positive = we beat the close.</div>`;
+  h += `<div class="foot">Flat 1u per bet at the opening line we locked. CLV = no-vig closing win probability for our side (both sides' prices with the book's cut removed, moved to our number if the line moved) minus our locked price's break-even. Positive = we beat the close.</div>`;
   m.innerHTML = h;
   m.querySelectorAll('.rng button').forEach(b => b.onclick = () => { RNG = b.dataset.r; try { localStorage.setItem('ob_rng', RNG); } catch (e) {} renderResults(m); });
   m.querySelectorAll('#rng2 button').forEach(b => b.onclick = () => { CRNG = b.dataset.r; try { localStorage.setItem('ob_crng', CRNG); } catch (e) {}
