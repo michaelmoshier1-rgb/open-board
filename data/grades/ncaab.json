@@ -40,5 +40,65 @@
   "profit": 0.9524,
   "final": "SELA 61 - GW 78",
   "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401926822|tot": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DREX 55 - ODU 65",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401926784|tot": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LR 59 - JXST 73",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401926114|tot": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "FUR 70 - TROY 76",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401925814|tot": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "WOF 86 - LAS 93",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401919830|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MERC 46 - WVU 87",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401919830|tot": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "MERC 46 - WVU 87",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401911313|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BRWN 63 - URI 78",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401911313|tot": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "BRWN 63 - URI 78",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401911203|tot": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BU 55 - FOR 65",
+  "graded_at": "2026-12-01T21:15-05:00"
+ },
+ "ncaab|401909537|sp": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "STO 52 - PROV 61",
+  "graded_at": "2026-12-01T21:15-05:00"
  }
 }
