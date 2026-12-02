@@ -23,7 +23,7 @@
     "open": 9.5,
     "model": 10.2,
     "close": 8.5,
-    "final": false
+    "final": true
    },
    "401910072": {
     "open": -7.5,
@@ -73,12 +73,12 @@
     "open": 219.5,
     "model": 225.3,
     "close": 220.5,
-    "final": false
+    "final": true
    },
    "401910072": {
     "open": 220.5,
     "model": 228.2,
-    "close": 215.5,
+    "close": 214.5,
     "final": false
    },
    "401910073": {
@@ -287,13 +287,13 @@
     "open": -33.5,
     "model": -25.2,
     "close": -28.5,
-    "final": false
+    "final": true
    },
    "401921873": {
     "open": -11.5,
     "model": -8.0,
     "close": -11.5,
-    "final": false
+    "final": true
    },
    "401925734": {
     "open": -44.5,
@@ -305,25 +305,25 @@
     "open": -42.5,
     "model": -36.5,
     "close": -43.5,
-    "final": false
+    "final": true
    },
    "401918973": {
     "open": -12.5,
     "model": -8.5,
     "close": -11.5,
-    "final": false
+    "final": true
    },
    "401917969": {
     "open": 5.5,
     "model": 3.9,
     "close": 4.5,
-    "final": false
+    "final": true
    },
    "401909507": {
     "open": -27.5,
     "model": -23.1,
     "close": -24.5,
-    "final": false
+    "final": true
    },
    "401906870": {
     "open": -4.5,
@@ -595,13 +595,13 @@
     "open": 158.5,
     "model": 160.6,
     "close": 157.5,
-    "final": false
+    "final": true
    },
    "401921873": {
     "open": 154.5,
     "model": 159.4,
     "close": 157.5,
-    "final": false
+    "final": true
    },
    "401925734": {
     "open": 162.5,
@@ -613,25 +613,25 @@
     "open": 150.5,
     "model": 147.1,
     "close": 152.5,
-    "final": false
+    "final": true
    },
    "401918973": {
     "open": 150.5,
     "model": 155.6,
     "close": 149.5,
-    "final": false
+    "final": true
    },
    "401917969": {
     "open": 151.5,
     "model": 163.0,
     "close": 151.5,
-    "final": false
+    "final": true
    },
    "401909507": {
     "open": 137.5,
     "model": 138.2,
     "close": 135.5,
-    "final": false
+    "final": true
    },
    "401906870": {
     "open": 162.5,
