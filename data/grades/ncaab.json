@@ -214,5 +214,11 @@
   "profit": -1.0,
   "final": "NORF 38 - SEA 89",
   "graded_at": "2026-12-02T00:00-05:00"
+ },
+ "ncaab|401912233|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UMBC 72 - ARMY 58",
+  "graded_at": "2026-12-02T13:00-05:00"
  }
 }
