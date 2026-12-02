@@ -160,5 +160,11 @@
   "profit": -1.0,
   "final": "WIS 82 - NU 73",
   "graded_at": "2026-12-01T23:00-05:00"
+ },
+ "ncaab|401911339|sp": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "DEN 87 - AF 75",
+  "graded_at": "2026-12-01T23:15-05:00"
  }
 }

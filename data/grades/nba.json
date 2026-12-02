@@ -22,5 +22,11 @@
   "profit": 0.9434,
   "final": "NY 117 - CHI 123",
   "graded_at": "2026-12-01T22:45-05:00"
+ },
+ "nba|401910072|tot": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "TOR 114 - HOU 119",
+  "graded_at": "2026-12-01T23:15-05:00"
  }
 }
