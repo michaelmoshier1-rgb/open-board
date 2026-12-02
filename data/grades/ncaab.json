@@ -166,5 +166,35 @@
   "profit": 0.9091,
   "final": "DEN 87 - AF 75",
   "graded_at": "2026-12-01T23:15-05:00"
+ },
+ "ncaab|401906870|sp": {
+  "result": "win",
+  "profit": 0.9804,
+  "final": "TEX 77 - LOU 64",
+  "graded_at": "2026-12-01T23:30-05:00"
+ },
+ "ncaab|401909731|sp": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "WAKE 80 - LSU 84",
+  "graded_at": "2026-12-01T23:30-05:00"
+ },
+ "ncaab|401920383|sp": {
+  "result": "win",
+  "profit": 1.0,
+  "final": "MISS 72 - VT 66",
+  "graded_at": "2026-12-01T23:30-05:00"
+ },
+ "ncaab|401917554|sp": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "HOF 71 - SMC 81",
+  "graded_at": "2026-12-01T23:30-05:00"
+ },
+ "ncaab|401917554|tot": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "HOF 71 - SMC 81",
+  "graded_at": "2026-12-01T23:30-05:00"
  }
 }
