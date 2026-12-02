@@ -37,7 +37,7 @@ def lock_market(sport, r, market, now, late, opener=False):
     """Freeze one market (spread or total) of one game at its opener. Never rewritten."""
     date = ymd(to_et(r["start_et"]))
     path = lock_path(sport, date)
-    doc = load(path, {"sport": sport, "date": date, "games": {}})
+    doc = load(path, {"sport": sport, "date": date, "games": {}, "rules": C.RULES_VERSION})
     g = doc["games"].setdefault(r["id"], {})
     if market in g:
         return g[market]
@@ -209,3 +209,45 @@ def grade(sport, bets, games_by_id):
     if changed:
         save(path, grades)
     return grades
+
+
+def rescore_locks(weights):
+    """When the bet rules change (RULES_VERSION), re-score every placed bet once: spreads with the new
+    trust weight and cutoff at the line and price they were placed at; totals dropped while BET_TOTALS
+    is off. Dropped bets move to "dropped_bet" (kept for the record, out of results). Returns changed files."""
+    changed = []
+    for path in sorted(glob.glob(os.path.join(LOCKS, "*", "*.json"))):
+        doc = load(path) or {}
+        if doc.get("rules", 1) >= C.RULES_VERSION:
+            continue
+        sport = doc.get("sport") or os.path.basename(os.path.dirname(path))
+        cfg = C.SPORTS[sport]
+        for g in (doc.get("games") or {}).values():
+            for market in C.MARKETS:
+                rec = g.get(market) or {}
+                b = rec.get("bet")
+                if not b:
+                    continue
+                keep = False
+                if market == "spread" and b.get("price") is not None:
+                    s = rec.get("snap") or {}
+                    if s.get("line") is not None and s.get("model") is not None:
+                        w = weights.get(sport, cfg["w"])
+                        fair = s["line"] + w * (s["model"] - s["line"])       # home line
+                        p_home = norm_cdf((s["line"] - fair) / cfg["sigma"])
+                        p = p_home if b["side"] == "home" else 1 - p_home
+                        edge = p - am_to_prob(b["price"])
+                        keep = edge >= C.EDGE_THRESHOLD and C.MIN_ODDS <= b["price"] <= C.MAX_ODDS
+                        if keep:
+                            b.update(p_model=round(p, 4), edge=round(edge, 4), w=w,
+                                     fair_line=round(fair if b["side"] == "home" else -fair, 1),
+                                     rescored=C.RULES_VERSION)
+                elif market == "total" and C.BET_TOTALS:
+                    keep = True
+                if not keep:
+                    rec["dropped_bet"] = dict(b, dropped_reason="rules v%d" % C.RULES_VERSION)
+                    rec["bet"] = None
+        doc["rules"] = C.RULES_VERSION
+        save(path, doc)
+        changed.append(path)
+    return changed
