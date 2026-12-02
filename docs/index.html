@@ -258,7 +258,7 @@ function renderSport(m, key) {
     h += `</div>`;
   }
   h += `<div class="foot">Spread model = ratings + home edge + rest${key === 'nba' ? ' + injured/questionable players weighted by their chance to sit' : ''}. Total model = ${key === 'ncaab' ? 'Barttorvik offense/defense × tempo when it loads, otherwise opponent-adjusted scoring this season' : 'opponent-adjusted scoring this season'}.
-    Fair = the market moved ${pct(sp.w, 0)} (spread) / ${pct(sp.tw, 0)} (total) of the way to the model. Pink = fair edge ≥ ${pct(D.threshold, 1)} and no flag.<br>
+    Fair = the market moved ${pct(sp.w, 0)} (spread) / ${pct(sp.tw, 0)} (total) of the way to the model. Pink = fair edge ≥ ${pct(D.threshold, 1)}, spreads only (totals tracked, not bet), price −150 or better, no flag.<br>
     Before a game locks, pink is a preview at the current line. At the lock each market is frozen, bet or no bet.</div>`;
   m.innerHTML = h;
   document.getElementById('vA').onclick = () => { VO = false; try { localStorage.setItem('ob_vo', '0'); } catch (e) {} render(); };
@@ -329,7 +329,7 @@ function renderResults(m) {
 function drawConfidence() {
   const el = document.getElementById('c4'), P = (D.results.confidence || []).map(p => ({...p, ms: new Date(p.t).getTime()}));
   const tv = document.getElementById('cfv'), ts = document.getElementById('cfs');
-  if (!P.length) { el.innerHTML = `<div style="color:var(--muted);font-size:12.5px;padding:18px 0;text-align:center">Starts once bets have closed.</div>`; return; }
+  if (!P.length) { el.innerHTML = `<div style="color:var(--muted);font-size:12.5px;padding:18px 0;text-align:center">Starts once bets from 15+ games have closed.</div>`; return; }
   const tone = p => p >= 0.95 ? 'var(--gold)' : p >= 0.5 ? 'var(--green)' : 'var(--red)';
   const last = P[P.length - 1];
   const setV = p => { tv.innerHTML = `<span style="color:${tone(p.p)}">${(p.p * 100).toFixed(0)}%</span><span class="ev" style="color:var(--muted)">${p.n} bets · ${p.games} games · CLV ${sgn(p.m * 100, 2)}%</span>`; };
