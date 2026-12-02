@@ -106,5 +106,23 @@
   "profit": 0.9346,
   "final": "FSU 75 - TENN 87",
   "graded_at": "2026-12-01T21:30-05:00"
+ },
+ "ncaab|401926219|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TNTC 81 - MTSU 73",
+  "graded_at": "2026-12-01T21:45-05:00"
+ },
+ "ncaab|401920762|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BEL 62 - WKU 74",
+  "graded_at": "2026-12-01T21:45-05:00"
+ },
+ "ncaab|401912712|tot": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ARK 83 - UNC 82",
+  "graded_at": "2026-12-01T21:45-05:00"
  }
 }
