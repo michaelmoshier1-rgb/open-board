@@ -28,5 +28,11 @@
   "profit": 0.9091,
   "final": "TOR 114 - HOU 119",
   "graded_at": "2026-12-01T23:15-05:00"
+ },
+ "nba|401910074|sp": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "MIN 113 - POR 104",
+  "graded_at": "2026-12-02T01:45-05:00"
  }
 }
