@@ -124,6 +124,7 @@ def main():
             log(f"{sport}: locked {n_locked} markets")
 
         # closing lines + grading
+        bets.regrade_clv(sport, [b for b in bets.all_bets() if b["sport"] == sport])
         grades = load(os.path.join(bets.GRADES, f"{sport}.json"), {})
         open_bets = [b for b in bets.all_bets() if b["sport"] == sport and b["id"] not in grades]
         lookup = dict(by_id)
