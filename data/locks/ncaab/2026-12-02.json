@@ -12,7 +12,8 @@
      "fair": -4.5,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401912233|sp",
      "sport": "ncaab",
      "game": "401912233",
@@ -34,7 +35,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -73,15 +75,16 @@
      "opp": "MEM",
      "line": 27.5,
      "price": -110,
-     "p_model": 0.5802,
-     "edge": 0.0564,
-     "w": 0.5,
+     "p_model": 0.5557,
+     "edge": 0.0319,
+     "w": 0.35,
      "model_line": 23.3,
-     "fair_line": 25.4,
+     "fair_line": 26.0,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -120,15 +123,16 @@
      "opp": "HARV",
      "line": 4.5,
      "price": -110,
-     "p_model": 0.5912,
-     "edge": 0.0674,
-     "w": 0.5,
+     "p_model": 0.5636,
+     "edge": 0.0397,
+     "w": 0.35,
      "model_line": -0.3,
-     "fair_line": 2.1,
+     "fair_line": 2.8,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -164,7 +168,8 @@
      "fair": 141.2,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401921877|tot",
      "sport": "ncaab",
      "game": "401921877",
@@ -186,7 +191,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -214,15 +220,16 @@
      "opp": "STBK",
      "line": 19.5,
      "price": -107,
-     "p_model": 0.5713,
-     "edge": 0.0544,
-     "w": 0.5,
+     "p_model": 0.5504,
+     "edge": 0.0335,
+     "w": 0.35,
      "model_line": 15.7,
-     "fair_line": 17.6,
+     "fair_line": 18.2,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -234,7 +241,8 @@
      "fair": 132.7,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401925842|tot",
      "sport": "ncaab",
      "game": "401925842",
@@ -256,7 +264,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -284,15 +293,16 @@
      "opp": "IUIN",
      "line": 3.5,
      "price": -106,
-     "p_model": 0.5829,
-     "edge": 0.0684,
-     "w": 0.5,
+     "p_model": 0.5583,
+     "edge": 0.0437,
+     "w": 0.35,
      "model_line": -0.9,
-     "fair_line": 1.3,
+     "fair_line": 2.0,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -391,7 +401,8 @@
      "fair": -6.3,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401926146|sp",
      "sport": "ncaab",
      "game": "401926146",
@@ -413,7 +424,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -558,7 +570,8 @@
      "fair": -23.0,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401921749|sp",
      "sport": "ncaab",
      "game": "401921749",
@@ -580,7 +593,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -619,15 +633,16 @@
      "opp": "DAY",
      "line": 23.5,
      "price": -110,
-     "p_model": 0.5838,
-     "edge": 0.06,
-     "w": 0.5,
+     "p_model": 0.5583,
+     "edge": 0.0345,
+     "w": 0.35,
      "model_line": 19.1,
-     "fair_line": 21.3,
+     "fair_line": 22.0,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -690,15 +705,16 @@
      "opp": "BUCK",
      "line": -6.5,
      "price": -110,
-     "p_model": 0.5925,
-     "edge": 0.0687,
-     "w": 0.5,
+     "p_model": 0.5649,
+     "edge": 0.0411,
+     "w": 0.35,
      "model_line": -11.4,
-     "fair_line": -9.0,
+     "fair_line": -8.2,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -710,7 +726,8 @@
      "fair": 141.8,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401920907|tot",
      "sport": "ncaab",
      "game": "401920907",
@@ -732,7 +749,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -757,7 +775,8 @@
      "fair": 133.3,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401920870|tot",
      "sport": "ncaab",
      "game": "401920870",
@@ -779,7 +798,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -793,7 +813,8 @@
      "fair": 1.0,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401920860|sp",
      "sport": "ncaab",
      "game": "401920860",
@@ -815,7 +836,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -854,15 +876,16 @@
      "opp": "NE",
      "line": 16.5,
      "price": -110,
-     "p_model": 0.5982,
-     "edge": 0.0744,
-     "w": 0.5,
+     "p_model": 0.5688,
+     "edge": 0.045,
+     "w": 0.35,
      "model_line": 11.3,
-     "fair_line": 13.9,
+     "fair_line": 14.7,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -887,7 +910,8 @@
      "fair": -0.6,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401920743|sp",
      "sport": "ncaab",
      "game": "401920743",
@@ -909,7 +933,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -969,7 +994,8 @@
      "fair": 142.5,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401920078|tot",
      "sport": "ncaab",
      "game": "401920078",
@@ -991,7 +1017,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -1016,7 +1043,8 @@
      "fair": 157.2,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401919810|tot",
      "sport": "ncaab",
      "game": "401919810",
@@ -1038,7 +1066,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -1100,7 +1129,8 @@
      "fair": -5.1,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401919202|sp",
      "sport": "ncaab",
      "game": "401919202",
@@ -1122,7 +1152,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -1158,7 +1189,8 @@
      "fair": 157.0,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401918997|tot",
      "sport": "ncaab",
      "game": "401918997",
@@ -1180,7 +1212,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -1232,15 +1265,16 @@
      "opp": "MD",
      "line": 19.5,
      "price": -113,
-     "p_model": 0.5985,
-     "edge": 0.068,
-     "w": 0.5,
+     "p_model": 0.5688,
+     "edge": 0.0383,
+     "w": 0.35,
      "model_line": 14.3,
-     "fair_line": 16.9,
+     "fair_line": 17.7,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -1276,7 +1310,8 @@
      "fair": 155.5,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401911038|tot",
      "sport": "ncaab",
      "game": "401911038",
@@ -1298,7 +1333,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -1360,7 +1396,8 @@
      "fair": -12.1,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401911034|sp",
      "sport": "ncaab",
      "game": "401911034",
@@ -1382,7 +1419,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -1407,7 +1445,8 @@
      "fair": -11.5,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401911033|sp",
      "sport": "ncaab",
      "game": "401911033",
@@ -1429,7 +1468,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    },
    "total": {
@@ -1466,7 +1506,8 @@
      "fair": 156.4,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401909546|tot",
      "sport": "ncaab",
      "game": "401909546",
@@ -1488,7 +1529,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -1516,15 +1558,16 @@
      "opp": "BTLR",
      "line": 20.5,
      "price": -116,
-     "p_model": 0.597,
-     "edge": 0.06,
-     "w": 0.5,
+     "p_model": 0.5688,
+     "edge": 0.0318,
+     "w": 0.35,
      "model_line": 15.3,
-     "fair_line": 17.9,
+     "fair_line": 18.7,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -1563,15 +1606,16 @@
      "opp": "UVA",
      "line": 14.5,
      "price": -117,
-     "p_model": 0.5992,
-     "edge": 0.06,
-     "w": 0.5,
+     "p_model": 0.5701,
+     "edge": 0.0309,
+     "w": 0.35,
      "model_line": 9.2,
-     "fair_line": 11.9,
+     "fair_line": 12.6,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -1655,7 +1699,8 @@
      "fair": 146.5,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401920966|tot",
      "sport": "ncaab",
      "game": "401920966",
@@ -1677,7 +1722,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -1703,7 +1749,8 @@
      "fair": 146.7,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401917921|tot",
      "sport": "ncaab",
      "game": "401917921",
@@ -1725,7 +1772,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -2041,7 +2089,8 @@
      "fair": 167.8,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "dropped_bet": {
      "id": "ncaab|401906763|tot",
      "sport": "ncaab",
      "game": "401906763",
@@ -2063,7 +2112,8 @@
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "dropped_reason": "rules v2"
     }
    }
   },
@@ -2139,15 +2189,16 @@
      "opp": "SF",
      "line": 1.5,
      "price": -107,
-     "p_model": 0.5785,
-     "edge": 0.0616,
-     "w": 0.5,
+     "p_model": 0.5557,
+     "edge": 0.0388,
+     "w": 0.35,
      "model_line": -2.7,
-     "fair_line": -0.6,
+     "fair_line": 0.0,
      "units": 1.0,
      "locked_at": "2026-12-01T23:00:36.093951-05:00",
      "late": false,
-     "opener": false
+     "opener": false,
+     "rescored": 2
     }
    },
    "total": {
@@ -2234,5 +2285,6 @@
     "bet": null
    }
   }
- }
+ },
+ "rules": 2
 }

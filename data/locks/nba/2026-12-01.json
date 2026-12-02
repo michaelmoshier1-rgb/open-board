@@ -24,7 +24,9 @@
      "fair": 235.5,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "nba|401910068|tot",
      "sport": "nba",
      "game": "401910068",
@@ -46,9 +48,9 @@
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
-     "opener": true
-    },
-    "opener": true
+     "opener": true,
+     "dropped_reason": "rules v2"
+    }
    }
   },
   "401910069": {
@@ -61,7 +63,9 @@
      "fair": -3.5,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "nba|401910069|sp",
      "sport": "nba",
      "game": "401910069",
@@ -83,9 +87,9 @@
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
-     "opener": true
-    },
-    "opener": true
+     "opener": true,
+     "dropped_reason": "rules v2"
+    }
    },
    "total": {
     "locked_at": "2026-12-01T11:00-05:00",
@@ -110,7 +114,9 @@
      "fair": -1.0,
      "w": 0.5
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "nba|401910070|sp",
      "sport": "nba",
      "game": "401910070",
@@ -132,9 +138,9 @@
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
-     "opener": true
-    },
-    "opener": true
+     "opener": true,
+     "dropped_reason": "rules v2"
+    }
    },
    "total": {
     "locked_at": "2026-12-01T11:00-05:00",
@@ -171,7 +177,9 @@
      "fair": 221.5,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "nba|401910071|tot",
      "sport": "nba",
      "game": "401910071",
@@ -193,9 +201,9 @@
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
-     "opener": true
-    },
-    "opener": true
+     "opener": true,
+     "dropped_reason": "rules v2"
+    }
    }
   },
   "401910072": {
@@ -220,7 +228,9 @@
      "fair": 223.2,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "nba|401910072|tot",
      "sport": "nba",
      "game": "401910072",
@@ -242,9 +252,9 @@
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
-     "opener": true
-    },
-    "opener": true
+     "opener": true,
+     "dropped_reason": "rules v2"
+    }
    }
   },
   "401910073": {
@@ -323,15 +333,16 @@
      "opp": "POR",
      "line": 3.5,
      "price": -110,
-     "p_model": 0.5887,
-     "edge": 0.0649,
-     "w": 0.5,
+     "p_model": 0.5626,
+     "edge": 0.0388,
+     "w": 0.35,
      "model_line": -1.9,
-     "fair_line": 0.8,
+     "fair_line": 1.6,
      "units": 1.0,
      "locked_at": "2026-12-01T11:00:49.194390-05:00",
      "late": false,
-     "opener": true
+     "opener": true,
+     "rescored": 2
     },
     "opener": true
    },
@@ -348,5 +359,6 @@
     "opener": true
    }
   }
- }
+ },
+ "rules": 2
 }

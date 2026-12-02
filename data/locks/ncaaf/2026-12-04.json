@@ -76,7 +76,9 @@
      "fair": 58.8,
      "w": 0.35
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "ncaaf|401869533|tot",
      "sport": "ncaaf",
      "game": "401869533",
@@ -98,9 +100,9 @@
      "units": 1.0,
      "locked_at": "2026-12-01T11:19:04.380459-05:00",
      "late": false,
-     "opener": true
-    },
-    "opener": true
+     "opener": true,
+     "dropped_reason": "rules v2"
+    }
    }
   },
   "401869542": {
@@ -155,5 +157,6 @@
     "opener": true
    }
   }
- }
+ },
+ "rules": 2
 }
