@@ -1,10 +1,12 @@
 """Open Board settings - every number the model uses lives here."""
 import os
 
-EDGE_THRESHOLD = 0.025     # gold = blended cover/win probability minus price break-even >= 2.5%
+EDGE_THRESHOLD = 0.03      # gold = blended cover/win probability minus price break-even >= 3%
+BET_TOTALS = False         # totals are still locked and tracked (market agreement) but not bet until they prove out
+RULES_VERSION = 2          # bump when the bet rules change: placed bets are re-scored once; ones that no longer qualify are dropped
 SLATE_ROLLOVER_HOUR = 6    # before 6am ET the board still shows last night's games as "today"
 RATINGS_REFRESH_HOUR = 7   # ratings re-pulled once a day at the first run after 7am ET
-MIN_ODDS, MAX_ODDS = -300, 300
+MIN_ODDS, MAX_ODDS = -150, 300
 UNIT = 1.0
 
 # ---- When each game locks (ET) ----
@@ -27,21 +29,21 @@ UNIT = 1.0
 #   players   NBA only: adjust for injured / questionable players using their box-score value
 SPORTS = {
     "nfl":   {"label": "NFL", "path": "football/nfl", "hfa": 1.5, "hfa_team": {},
-              "sigma": 13.5, "w": 0.45, "flag": 6.0, "groups": None, "source": "nfelo",
+              "sigma": 13.5, "w": 0.35, "flag": 6.0, "groups": None, "source": "nfelo",
               "lock": "sunday", "lock_hour": 21, "window_days": 9,
               "rest": {"bye": 0.6, "short": -0.5, "west_early": -0.8},
               "tsigma": 13.0, "tw": 0.35, "tflag": 7.0, "tshrink": 3},
     "nba":   {"label": "NBA", "path": "basketball/nba", "hfa": 2.0,
-              "hfa_team": {"DEN": 1.0, "UTAH": 0.5}, "sigma": 12.0, "w": 0.5, "flag": 7.0, "groups": None,
+              "hfa_team": {"DEN": 1.0, "UTAH": 0.5}, "sigma": 12.0, "w": 0.35, "flag": 7.0, "groups": None,
               "source": "ESPN BPI", "lock": "night", "lock_hour": 23, "window_days": 2,
               "rest": {"b2b": -1.5, "rested": 0.3}, "players": True,
               "tsigma": 18.0, "tw": 0.35, "tflag": 10.0, "tshrink": 5},
     "ncaaf": {"label": "NCAAF", "path": "football/college-football", "hfa": 2.5,
-              "hfa_team": {}, "sigma": 15.0, "w": 0.45, "flag": 12.0, "groups": 80, "source": "Sagarin",
+              "hfa_team": {}, "sigma": 15.0, "w": 0.35, "flag": 12.0, "groups": 80, "source": "Sagarin",
               "lock": "sunday", "lock_hour": 15, "window_days": 9, "rest": {},
               "tsigma": 16.0, "tw": 0.35, "tflag": 12.0, "tshrink": 3},
     "ncaab": {"label": "NCAAB", "path": "basketball/mens-college-basketball",
-              "hfa": 3.0, "hfa_team": {}, "sigma": 10.5, "w": 0.5, "flag": 8.0, "groups": 50,
+              "hfa": 3.0, "hfa_team": {}, "sigma": 10.5, "w": 0.35, "flag": 8.0, "groups": 50,
               "source": "Barttorvik", "lock": "night", "lock_hour": 23, "window_days": 2, "rest": {},
               "tsigma": 15.0, "tw": 0.35, "tflag": 10.0, "tshrink": 5},
 }
