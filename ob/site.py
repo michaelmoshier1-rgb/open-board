@@ -116,14 +116,14 @@ def clv_intraday(now, slate, log):
     """Average CLV of today's locked bets (live closes before tip, final closes after), one point per run.
     Kept in data/clv_intraday/<date>.json so the page can draw how it moved through the day."""
     path = os.path.join(C.DATA, "clv_intraday", f"{slate}.json")
-    hist = load(path, [])
+    hist = [p for p in load(path, []) if p.get("nv")]   # drop points saved before CLV was no-vig
     today = [r for r in log if r["date"] == slate and r.get("clv") is not None]
     if today:
         pt = {"t": now.isoformat(timespec="minutes"), "avg": round(sum(r["clv"] for r in today) / len(today), 4),
-              "n": len(today), "final": sum(1 for r in today if r.get("close_final"))}
+              "n": len(today), "final": sum(1 for r in today if r.get("close_final")), "nv": 1}
         if not hist or hist[-1]["t"] != pt["t"]:
             hist.append(pt)
-            save(path, hist, compact=True)
+        save(path, hist, compact=True)
     return {"date": slate, "points": hist}
 
 
