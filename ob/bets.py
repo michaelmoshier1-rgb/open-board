@@ -18,6 +18,8 @@ def lock_time(sport, start_et):
     day = datetime(st.year, st.month, st.day, tzinfo=ET)
     if cfg["lock"] == "night":
         back = 1
+    elif cfg["lock"] == "day":
+        back = 0
     else:  # the Sunday before this game's week (Tue..Mon weeks): Mon 8, Tue 2, ... Sat 6, Sun 7
         since_sun = (st.weekday() + 1) % 7
         back = since_sun if since_sun >= 2 else since_sun + 7
@@ -231,7 +233,8 @@ def rescore_locks(weights):
                 keep = False
                 if market == "spread" and b.get("price") is not None:
                     s = rec.get("snap") or {}
-                    if s.get("line") is not None and s.get("model") is not None:
+                    if s.get("line") is not None and s.get("model") is not None \
+                            and abs(s["model"] - s["line"]) <= cfg["flag"]:   # bigger gaps = likely news: no bet
                         w = weights.get(sport, cfg["w"])
                         fair = s["line"] + w * (s["model"] - s["line"])       # home line
                         p_home = norm_cdf((s["line"] - fair) / cfg["sigma"])
