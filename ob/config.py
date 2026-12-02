@@ -3,14 +3,15 @@ import os
 
 EDGE_THRESHOLD = 0.03      # gold = blended cover/win probability minus price break-even >= 3%
 BET_TOTALS = False         # totals are still locked and tracked (market agreement) but not bet until they prove out
-RULES_VERSION = 2          # bump when the bet rules change: placed bets are re-scored once; ones that no longer qualify are dropped
+RULES_VERSION = 3          # bump when the bet rules change: placed bets are re-scored once; ones that no longer qualify are dropped
 SLATE_ROLLOVER_HOUR = 6    # before 6am ET the board still shows last night's games as "today"
 RATINGS_REFRESH_HOUR = 7   # ratings re-pulled once a day at the first run after 7am ET
 MIN_ODDS, MAX_ODDS = -150, 300
 UNIT = 1.0
 
 # ---- When each game locks (ET) ----
-#   "night"  = the night before game day at lock_hour (NBA/NCAAB openers post the evening before)
+#   "night"  = the night before game day at lock_hour (NCAAB openers post the evening before)
+#   "day"    = game day at lock_hour (NBA: after the morning injury news, lines still near the opener)
 #   "sunday" = the Sunday before that game's week at lock_hour (Mon games -> 8 days before, Sat -> 6)
 # A game locks at the first run at/after its lock time that has a line. If no line exists yet,
 # it locks at the first run that has one (and is marked "late"). Locks never change afterwards.
@@ -34,8 +35,8 @@ SPORTS = {
               "rest": {"bye": 0.6, "short": -0.5, "west_early": -0.8},
               "tsigma": 13.0, "tw": 0.35, "tflag": 7.0, "tshrink": 3},
     "nba":   {"label": "NBA", "path": "basketball/nba", "hfa": 2.0,
-              "hfa_team": {"DEN": 1.0, "UTAH": 0.5}, "sigma": 12.0, "w": 0.35, "flag": 7.0, "groups": None,
-              "source": "ESPN BPI", "lock": "night", "lock_hour": 23, "window_days": 2,
+              "hfa_team": {"DEN": 1.0, "UTAH": 0.5}, "sigma": 12.0, "w": 0.35, "flag": 4.0, "groups": None,
+              "source": "ESPN BPI", "lock": "day", "lock_hour": 10, "window_days": 2,
               "rest": {"b2b": -1.5, "rested": 0.3}, "players": True,
               "tsigma": 18.0, "tw": 0.35, "tflag": 10.0, "tshrink": 5},
     "ncaaf": {"label": "NCAAF", "path": "football/college-football", "hfa": 2.5,
