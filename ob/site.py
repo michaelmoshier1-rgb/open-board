@@ -1,6 +1,7 @@
 """Writes docs/data.json."""
+import math
 import os
-from datetime import timedelta
+from datetime import datetime, timedelta
 
 from . import config as C
 from .bets import CLOSES, GRADES, all_bets
@@ -130,6 +131,68 @@ def clv_intraday(now, slate, log):
     return {"date": slate, "points": hist}
 
 
+def _clustered(rows, key):
+    """Mean of rows[key] and its standard error, clustered by game (a game's spread and total move together)."""
+    x = [r for r in rows if r.get(key) is not None]
+    n = len(x)
+    if n < 2:
+        return None
+    m = sum(r[key] for r in x) / n
+    groups = {}
+    for r in x:
+        groups.setdefault((r["sport"], str(r["game"])), []).append(r[key] - m)
+    G = len(groups)
+    if G < 2:
+        return None
+    var = sum(sum(g) ** 2 for g in groups.values()) / n ** 2 * G / (G - 1)
+    return m, math.sqrt(var), n, G
+
+
+def edge_confidence(rows):
+    """P(true long-term no-vig CLV > 0) from closed bets, plus expected ROI at the close."""
+    closed = [r for r in rows if r.get("clv") is not None and r.get("close_final")]
+    c = _clustered(closed, "clv")
+    if not c or c[1] <= 0:
+        return None
+    m, se, n, G = c
+    out = {"p": round(0.5 * (1 + math.erf(m / se / math.sqrt(2))), 4), "n": n, "games": G, "m": round(m, 4)}
+    e = _clustered(closed, "clv_ev")
+    if e:
+        out.update(roi=round(e[0], 4), roi_se=round(e[1], 4))
+    return out
+
+
+def confidence_series(rows, now):
+    """One point per run (when it changes), backfilled by day the first time."""
+    path = os.path.join(C.DATA, "confidence.json")
+    hist = load(path, None)
+    if hist is None:
+        hist = []
+        today = now.strftime("%Y-%m-%d")
+        for d in sorted({r["date"] for r in rows if r.get("clv") is not None and r.get("close_final") and r["date"] < today}):
+            pt = edge_confidence([r for r in rows if r["date"] <= d])
+            if pt:
+                hist.append(dict(pt, t=f"{d}T23:59"))
+    pt = edge_confidence(rows)
+    if pt and (not hist or (hist[-1]["p"], hist[-1]["n"]) != (pt["p"], pt["n"])):
+        hist.append(dict(pt, t=now.isoformat(timespec="minutes")))
+    save(path, hist, compact=True)
+    return hist
+
+
+def projection(rows, slate, days=30):
+    """Expected units over the next `days`: expected ROI x bets per day over the last week x 1u."""
+    pt = edge_confidence(rows)
+    if not pt or "roi" not in pt:
+        return None
+    end = datetime.strptime(slate, "%Y-%m-%d")
+    start = (end - timedelta(days=6)).strftime("%Y-%m-%d")
+    first = min(r["date"] for r in rows)
+    span = (end - datetime.strptime(max(start, first), "%Y-%m-%d")).days + 1
+    bpd = sum(1 for r in rows if start <= r["date"] <= slate) / span
+    return {"roi": pt["roi"], "roi_se": pt["roi_se"], "bets_per_day": round(bpd, 1), "days": days, "unit": C.UNIT}
+
+
 def build(now, slate, boards, meta):
     out = {"updated": now.isoformat(), "slate": slate, "threshold": C.EDGE_THRESHOLD,
            "calib_min": C.CALIB_MIN,
@@ -137,4 +200,6 @@ def build(now, slate, boards, meta):
                        **meta.get(s, {})} for s in C.ORDER],
            "boards": boards, "results": results(slate)}
     out["results"]["clv_today"] = clv_intraday(now, slate, out["results"]["log"])
+    out["results"]["confidence"] = confidence_series(out["results"]["log"], now)
+    out["results"]["projection"] = projection(out["results"]["log"], slate)
     save(os.path.join(C.DOCS, "data.json"), out, compact=True)
