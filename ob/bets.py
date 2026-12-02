@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timedelta
 
 from . import config as C
-from .util import ET, am_to_dec, am_to_prob, load, norm_cdf, norm_ppf, now_et, save, to_et, ymd
+from .util import ET, am_to_dec, am_to_prob, devig, load, norm_cdf, norm_ppf, now_et, save, to_et, ymd
 
 LOCKS = os.path.join(C.DATA, "locks")
 CLOSES = os.path.join(C.DATA, "closes")
@@ -114,7 +114,9 @@ def clv(bet, close):
         return None
     if line_c is None:
         return None
-    q = am_to_prob(pc)
+    q, _ = devig(am_to_prob(pc), am_to_prob(po))   # no-vig closing probability of our side (book's cut removed)
+    if q is None:
+        return None
     if bet["kind"] == "spread":
         sig = C.SPORTS[bet["sport"]]["sigma"]
         move = bet["line"] - line_c                     # + = we got a better number than the close
@@ -124,7 +126,7 @@ def clv(bet, close):
     q = norm_cdf(norm_ppf(q) + move / sig)         # closing probability moved onto our number
     be = am_to_prob(bet["price"])
     return {"q_close": round(q, 4), "clv": round(q - be, 4), "line_move": move,
-            "clv_ev": round(q * (am_to_dec(bet["price"]) - 1) - (1 - q), 4)}
+            "clv_ev": round(q * (am_to_dec(bet["price"]) - 1) - (1 - q), 4), "nv": 1}
 
 
 def update_closes(sport, bets, games_by_id):
@@ -134,6 +136,11 @@ def update_closes(sport, bets, games_by_id):
     for b in bets:
         cur = closes.get(b["id"])
         if cur and cur.get("final"):
+            if not cur.get("nv") and cur.get("price") is not None:   # one-time re-grade of old with-vig CLV
+                c = clv(b, cur)
+                if c:
+                    closes[b["id"]] = dict(cur, **c)
+                    changed = True
             continue
         g = games_by_id.get(str(b["game"]))
         if not g:
