@@ -72,6 +72,13 @@ def main():
     first_run = to_et(state["first_run"])
     boards, meta = {}, {}
 
+    rescored = bets.rescore_locks({sp: calib.weight(sp, "spread")[0] for sp in C.ORDER})
+    if rescored:   # results charts restart from the re-scored bets
+        for f in [os.path.join(C.DATA, "confidence.json"), os.path.join(C.DATA, "clv_intraday", f"{slate}.json")]:
+            if os.path.exists(f):
+                os.remove(f)
+        log(f"re-scored placed bets under rules v{C.RULES_VERSION}: {len(rescored)} lock files")
+
     for sport in C.ORDER:
         cfg = C.SPORTS[sport]
         R = ratings.refresh(sport, now) if ratings.needs_refresh(sport, now) else load(ratings.path(sport))
