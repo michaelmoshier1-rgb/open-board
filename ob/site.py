@@ -23,6 +23,7 @@ def results(slate):
             "close_line": closes[b["sport"]][b["id"]].get("line"),
             "close_price": closes[b["sport"]][b["id"]].get("price"),
             "clv": closes[b["sport"]][b["id"]].get("clv"),
+            "clv_ev": closes[b["sport"]][b["id"]].get("clv_ev"),
             "line_move": closes[b["sport"]][b["id"]].get("line_move"),
             "close_final": closes[b["sport"]][b["id"]].get("final")})
         gr = grades[b["sport"]].get(b["id"])
@@ -121,6 +122,8 @@ def clv_intraday(now, slate, log):
     if today:
         pt = {"t": now.isoformat(timespec="minutes"), "avg": round(sum(r["clv"] for r in today) / len(today), 4),
               "n": len(today), "final": sum(1 for r in today if r.get("close_final")), "nv": 1}
+        evs = [r["clv_ev"] for r in today if r.get("clv_ev") is not None]
+        pt["ev"] = round(sum(evs) / len(evs), 4) if evs else None   # expected ROI per 1u at today's no-vig closes
         if not hist or hist[-1]["t"] != pt["t"]:
             hist.append(pt)
         save(path, hist, compact=True)
