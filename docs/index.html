@@ -131,7 +131,7 @@ try { TAB = localStorage.getItem('ob_tab') || 'results'; VO = localStorage.getIt
 
 async function load() {
   D = await (await fetch('data.json?t=' + Date.now())).json();
-  const lk = sp => `<b>${sp.label || sp.key.toUpperCase()}</b> ${sp.lock === 'night' ? hr(sp.lock_hour) + ' night before' : 'Sun ' + hr(sp.lock_hour) + ' weekly'}`;
+  const lk = sp => `<b>${sp.label || sp.key.toUpperCase()}</b> ${sp.lock === 'night' ? hr(sp.lock_hour) + ' night before' : sp.lock === 'day' ? hr(sp.lock_hour) + ' game day' : 'Sun ' + hr(sp.lock_hour) + ' weekly'}`;
   document.getElementById('meta').innerHTML = `Updated ${tm(D.updated)}<div class="locks">${(D.sports || []).filter(sp => sp.lock).map(sp => `<span>${lk(sp)}</span>`).join('')}</div>`;
   renderTabs(); render();
 }
@@ -216,7 +216,7 @@ function renderSport(m, key) {
   let rows = (D.boards[key] || []).slice();
   const hasBet = r => Object.values(r.locked || {}).some(L => L.side);
   if (VO) rows = rows.filter(r => r.gold || r.tgold || hasBet(r) || r.flag || r.tflag);
-  const lockTxt = sp.lock === 'night' ? `night before at ${hr(sp.lock_hour)} ET` : `Sunday ${hr(sp.lock_hour)} ET before the week`;
+  const lockTxt = sp.lock === 'night' ? `night before at ${hr(sp.lock_hour)} ET` : sp.lock === 'day' ? `game day at ${hr(sp.lock_hour)} ET` : `Sunday ${hr(sp.lock_hour)} ET before the week`;
   let h = `<div class="bar"><div class="toggle"><button id="vA" class="${VO ? '' : 'on'}">All games</button><button id="vV" class="${VO ? 'on' : ''}">Value only</button></div>
     <span>Locks ${lockTxt} · trust ${pct(sp.w, 0)} spread / ${pct(sp.tw, 0)} total · ${sp.ratings_source || 'no ratings yet'}</span></div>`;
   if (!rows.length) h += `<div class="empty">${VO ? 'No value spots or locked bets right now.' : 'No games on the board.'}</div>`;
