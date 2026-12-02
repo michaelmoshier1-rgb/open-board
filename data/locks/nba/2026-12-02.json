@@ -240,6 +240,53 @@
     },
     "bet": null
    }
+  },
+  "401910077": {
+   "spread": {
+    "locked_at": "2026-12-02T00:15-05:00",
+    "late": false,
+    "snap": {
+     "line": 5.5,
+     "model": 0.8,
+     "fair": 3.2,
+     "w": 0.5
+    },
+    "bet": {
+     "id": "nba|401910077|sp",
+     "sport": "nba",
+     "game": "401910077",
+     "date": "2026-12-02",
+     "start_et": "2026-12-02T19:00:00-05:00",
+     "matchup": "DEN @ PHI",
+     "kind": "spread",
+     "side": "home",
+     "team": "PHI",
+     "team_name": "Philadelphia 76ers",
+     "opp": "DEN",
+     "line": 5.5,
+     "price": -106,
+     "p_model": 0.5772,
+     "edge": 0.0627,
+     "w": 0.5,
+     "model_line": 0.8,
+     "fair_line": 3.2,
+     "units": 1.0,
+     "locked_at": "2026-12-02T00:15:21.864241-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-02T00:15-05:00",
+    "late": false,
+    "snap": {
+     "line": 224.5,
+     "model": 228.2,
+     "fair": 225.8,
+     "w": 0.35
+    },
+    "bet": null
+   }
   }
  }
 }
