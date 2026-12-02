@@ -14,7 +14,7 @@ body{background:var(--bg);color:var(--text);font:14px/1.35 -apple-system,BlinkMa
   padding:env(safe-area-inset-top) 0 40px;-webkit-font-smoothing:antialiased}
 header{padding:16px 16px 8px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 h1{font-size:24px;font-weight:800;letter-spacing:-.5px;line-height:1}.logo img{display:block;height:56px;width:auto;aspect-ratio:1;border-radius:18%}.logo{display:flex;align-items:center;gap:0;margin:0;line-height:0;font-family:'Exo 2',system-ui,sans-serif;font-style:italic;font-weight:900}.logo .plus{width:14px;height:12px;margin-right:1px;align-self:flex-start;margin-top:5px;flex:0 0 auto;overflow:visible;filter:drop-shadow(0 0 3px rgba(255,200,40,.85)) drop-shadow(0 0 10px rgba(255,170,0,.45))}.logo .word{font-size:31px;letter-spacing:.5px;line-height:1;padding-right:4px;color:#ff3fd2;text-shadow:0 -1px 0 #ffc2f3,0 0 3px rgba(255,120,230,.95),0 0 10px rgba(255,30,195,.85),0 0 22px rgba(255,20,185,.55),0 0 40px rgba(255,20,180,.3)}
-.meta{color:var(--muted);font-size:11.5px;text-align:right;line-height:1.5}.meta .locks{display:grid;grid-template-columns:auto auto;justify-content:end;column-gap:14px;font-size:11.5px;line-height:1.68}.meta .locks span{text-align:right}.ctv{float:right;text-align:right;line-height:1.2}.ctv .ev{display:block;font-size:9.5px;font-weight:600;margin-top:2px;opacity:.9}.meta .locks b{color:var(--text);font-weight:600}
+.meta{color:var(--muted);font-size:11.5px;text-align:right;line-height:1.5}.meta .locks{display:grid;grid-template-columns:auto auto;justify-content:end;column-gap:14px;font-size:11.5px;line-height:1.68}.meta .locks span{text-align:right}.aglegend{color:var(--muted);font-size:11px;margin-top:8px;line-height:1.5}.ctv{float:right;text-align:right;line-height:1.2}.ctv .ev{display:block;font-size:9.5px;font-weight:600;margin-top:2px;opacity:.9}.meta .locks b{color:var(--text);font-weight:600}
 nav{display:flex;gap:6px;overflow-x:auto;padding:8px 16px 12px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;border-bottom:1px solid var(--line)}
 nav::-webkit-scrollbar{display:none}
 nav button{flex:0 0 auto;background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font:600 13px inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
@@ -315,13 +315,60 @@ function renderResults(m) {
   const clvToday = `<div class="panel" id="p3"><h3>Today's CLV <span id="ctv" class="ctv"></span></h3>
     <div class="sub" id="cts">Average CLV of today's bets, recorded every run. Before tip-off it uses the live line; after tip-off, the final close.</div>
     <div id="c3"></div></div>`;
-  h += clvToday + clvBet + market + daily;
+  const conf = `<div class="panel" id="p4"><h3>Model confidence <span id="cfv" class="ctv"></span></h3>
+    <div class="sub" id="cfs">Chance the model's true long-term edge is real (no-vig CLV above 0), from closed bets. A game's spread and total count as one cluster. 95%+ = proven edge.</div>
+    <div id="c4"></div><div class="aglegend" id="cfp"></div></div>`;
+  h += clvToday + clvBet + market + conf + daily;
   h += `<div class="foot">Flat 1u per bet at the opening line we locked. CLV = no-vig closing win probability for our side (both sides' prices with the book's cut removed, moved to our number if the line moved) minus our locked price's break-even. Positive = we beat the close.</div>`;
   m.innerHTML = h;
   m.querySelectorAll('.rng button').forEach(b => b.onclick = () => { RNG = b.dataset.r; try { localStorage.setItem('ob_rng', RNG); } catch (e) {} renderResults(m); });
   m.querySelectorAll('#rng2 button').forEach(b => b.onclick = () => { CRNG = b.dataset.r; try { localStorage.setItem('ob_crng', CRNG); } catch (e) {}
     m.querySelectorAll('#rng2 button').forEach(x => x.classList.toggle('on', x.dataset.r === CRNG)); drawClv(); });
-  drawPL(); drawClv(); drawClvToday();
+  drawPL(); drawClv(); drawClvToday(); drawConfidence();
+}
+function drawConfidence() {
+  const el = document.getElementById('c4'), P = (D.results.confidence || []).map(p => ({...p, ms: new Date(p.t).getTime()}));
+  const tv = document.getElementById('cfv'), ts = document.getElementById('cfs');
+  if (!P.length) { el.innerHTML = `<div style="color:var(--muted);font-size:12.5px;padding:18px 0;text-align:center">Starts once bets have closed.</div>`; return; }
+  const tone = p => p >= 0.95 ? 'var(--gold)' : p >= 0.5 ? 'var(--green)' : 'var(--red)';
+  const last = P[P.length - 1];
+  const setV = p => { tv.innerHTML = `<span style="color:${tone(p.p)}">${(p.p * 100).toFixed(0)}%</span><span class="ev" style="color:var(--muted)">${p.n} bets · ${p.games} games · CLV ${sgn(p.m * 100, 2)}%</span>`; };
+  const PJ = D.results.projection, now = Date.now();
+  const W = el.clientWidth || 600, H = 170, L = 40, R = PJ ? 44 : 10, T = 10, B = 22;
+  const t0 = P[0].ms, t1 = PJ ? now + PJ.days * 864e5 : Math.max(last.ms, t0 + 864e5);
+  const x = t => L + (W - L - R) * (t - t0) / (t1 - t0), y = v => T + (H - T - B) * (1 - v);
+  let g = [0, 0.25, 0.75, 1].map(v => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(v) + 3.5}" text-anchor="end">${v * 100}%</text>`).join('');
+  g += `<line x1="${L}" x2="${W - R}" y1="${y(0.5)}" y2="${y(0.5)}" stroke="#8a8a8a" stroke-width="1.4" stroke-dasharray="1.5 6" stroke-linecap="round"/><text x="${L - 6}" y="${y(0.5) + 3.5}" text-anchor="end">50%</text>`;
+  g += `<line x1="${L}" x2="${W - R}" y1="${y(0.95)}" y2="${y(0.95)}" stroke="var(--gold)" stroke-opacity=".45" stroke-dasharray="4 4"/><text x="${W - R}" y="${y(0.95) - 4}" text-anchor="end" style="fill:var(--gold)">proven 95%</text>`;
+  if (P.length > 1) g += `<path d="${P.map((p, i) => `${i ? 'L' : 'M'}${x(p.ms).toFixed(1)},${y(p.p).toFixed(1)}`).join('')}" fill="none" stroke="${tone(last.p)}" stroke-width="2.2" stroke-linejoin="round"/>`;
+  g += `<circle cx="${x(last.ms).toFixed(1)}" cy="${y(last.p).toFixed(1)}" r="4.5" fill="${tone(last.p)}"/>`;
+  if (PJ) {   // projected units: expected ROI x usual bets/day, with an 80% range (ROI uncertainty + bet-to-bet luck)
+    const nAt = d => PJ.bets_per_day * d, exp = d => PJ.roi * nAt(d) * PJ.unit,
+      sd = d => Math.sqrt((PJ.roi_se * nAt(d)) ** 2 + nAt(d)) * PJ.unit, steps = [...Array(PJ.days + 1).keys()];
+    const M = Math.max(1, ...steps.map(d => Math.abs(exp(d)) + 1.28 * sd(d))) * 1.1;
+    const yu = v => T + (H - T - B) * (1 - (v + M) / (2 * M)), xd = d => x(now + d * 864e5);
+    const ut = niceTicks(-M, M, 3);
+    g += ut.map(v => `<text x="${W - R + 6}" y="${yu(v) + 3.5}" style="fill:#60a5fa">${v > 0 ? '+' : ''}${v}u</text>`).join('');
+    g += `<path d="${steps.map((d, i) => `${i ? 'L' : 'M'}${xd(d).toFixed(1)},${yu(exp(d) + 1.28 * sd(d)).toFixed(1)}`).join('')}${steps.slice().reverse().map(d => `L${xd(d).toFixed(1)},${yu(exp(d) - 1.28 * sd(d)).toFixed(1)}`).join('')}Z" fill="#60a5fa" fill-opacity=".10"/>`;
+    g += `<path d="${steps.map((d, i) => `${i ? 'L' : 'M'}${xd(d).toFixed(1)},${yu(exp(d)).toFixed(1)}`).join('')}" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/>`;
+    g += `<line x1="${xd(0)}" x2="${xd(0)}" y1="${T}" y2="${H - B}" stroke="#555" stroke-dasharray="2 3"/><text x="${xd(0) + 4}" y="${T + 9}">now</text>`;
+    const end = exp(PJ.days);
+    document.getElementById('cfp').innerHTML = `<span style="color:#60a5fa">Dotted blue</span> = projected units over the next ${PJ.days} days: ${PJ.bets_per_day} bets/day × expected ROI ${sgn(PJ.roi * 100, 2)}% → <b style="color:${end >= 0 ? 'var(--green)' : 'var(--red)'}">${sgn(end, 1)}u</b>. Shaded = 80% range (${sgn(end - 1.28 * sd(PJ.days), 0)}u to ${sgn(end + 1.28 * sd(PJ.days), 0)}u).`;
+  }
+  const dl = ms => new Date(ms).toLocaleDateString([], {month: 'short', day: 'numeric'});
+  g += `<text x="${L}" y="${H - 6}">${dl(t0)}</text><text x="${W - R}" y="${H - 6}" text-anchor="end">${dl(t1)}</text>`;
+  g += `<line id="fxh" y1="${T}" y2="${H - B}" stroke="#777" opacity="0"/><circle id="fdd" r="4.5" stroke="#000" stroke-width="2" opacity="0"/><rect id="fhit" x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent"/>`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" width="100%" role="img" aria-label="Model confidence over time">${g}</svg>`;
+  setV(last);
+  const svg = el.querySelector('svg'), xh = svg.querySelector('#fxh'), dd = svg.querySelector('#fdd');
+  const mv = e => { const r = svg.getBoundingClientRect(), px = ((e.touches ? e.touches[0].clientX : e.clientX) - r.left) * W / r.width;
+    let best = P[0]; P.forEach(p => { if (Math.abs(x(p.ms) - px) < Math.abs(x(best.ms) - px)) best = p; });
+    xh.setAttribute('x1', x(best.ms)); xh.setAttribute('x2', x(best.ms)); xh.setAttribute('opacity', 1);
+    dd.setAttribute('cx', x(best.ms)); dd.setAttribute('cy', y(best.p)); dd.setAttribute('fill', tone(best.p)); dd.setAttribute('opacity', 1); setV(best); };
+  const out = () => { xh.setAttribute('opacity', 0); dd.setAttribute('opacity', 0); setV(last); };
+  const hit = svg.querySelector('#fhit');
+  hit.addEventListener('mousemove', mv); hit.addEventListener('touchstart', mv, {passive: true}); hit.addEventListener('touchmove', mv, {passive: true});
+  hit.addEventListener('mouseleave', out); hit.addEventListener('touchend', out);
 }
 let CRNG = (() => { try { return localStorage.getItem('ob_crng') || 'ALL'; } catch (e) { return 'ALL'; } })();
 function drawClv() {
