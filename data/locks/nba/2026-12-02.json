@@ -287,6 +287,30 @@
     },
     "bet": null
    }
+  },
+  "401910085": {
+   "spread": {
+    "locked_at": "2026-12-02T00:30-05:00",
+    "late": false,
+    "snap": {
+     "line": -6.5,
+     "model": -5.4,
+     "fair": -5.9,
+     "w": 0.5
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-02T00:30-05:00",
+    "late": false,
+    "snap": {
+     "line": 230.5,
+     "model": 229.4,
+     "fair": 230.1,
+     "w": 0.35
+    },
+    "bet": null
+   }
   }
  }
 }
