@@ -271,7 +271,9 @@
      "fair": 6.0,
      "w": 0.45
     },
-    "bet": {
+    "bet": null,
+    "opener": true,
+    "dropped_bet": {
      "id": "nfl|401873104|sp",
      "sport": "nfl",
      "game": "401873104",
@@ -294,9 +296,9 @@
      "locked_at": "2026-12-01T11:19:04.380459-05:00",
      "late": false,
      "opener": true,
-     "rescored": 3
-    },
-    "opener": true
+     "rescored": 3,
+     "dropped_reason": "manual: bad opening line (8.5 listed, real opener ~4.5)"
+    }
    },
    "total": {
     "locked_at": "2026-12-01T11:19-05:00",
