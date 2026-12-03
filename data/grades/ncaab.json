@@ -262,5 +262,17 @@
   "profit": -1.0,
   "final": "HC 54 - NE 89",
   "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401912216|sp": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "AMER 81 - MD 89",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401902283|sp": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "PRES 70 - BTLR 74",
+  "graded_at": "2026-12-02T21:15-05:00"
  }
 }
