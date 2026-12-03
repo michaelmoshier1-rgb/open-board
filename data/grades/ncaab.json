@@ -280,5 +280,11 @@
   "profit": 0.8547,
   "final": "UK 76 - UVA 73",
   "graded_at": "2026-12-02T21:30-05:00"
+ },
+ "ncaab|401921066|sp": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "UNLV 75 - SF 58",
+  "graded_at": "2026-12-03T00:15-05:00"
  }
 }
