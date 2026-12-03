@@ -232,5 +232,17 @@
   "profit": 0.9091,
   "final": "HARV 48 - UNH 55",
   "graded_at": "2026-12-02T20:00-05:00"
+ },
+ "ncaab|401925842|sp": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "UMES 47 - STBK 62",
+  "graded_at": "2026-12-02T20:40-05:00"
+ },
+ "ncaab|401919205|sp": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "RMU 67 - IUIN 69",
+  "graded_at": "2026-12-02T20:40-05:00"
  }
 }
