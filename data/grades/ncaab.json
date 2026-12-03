@@ -244,5 +244,11 @@
   "profit": 0.9434,
   "final": "RMU 67 - IUIN 69",
   "graded_at": "2026-12-02T20:40-05:00"
+ },
+ "ncaab|401920907|sp": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "BUCK 54 - DEL 79",
+  "graded_at": "2026-12-02T20:45-05:00"
  }
 }
