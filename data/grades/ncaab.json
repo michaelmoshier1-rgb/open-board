@@ -292,5 +292,11 @@
   "profit": 0.8772,
   "final": "WIU 57 - IU 88",
   "graded_at": "2026-12-03T20:01-05:00"
+ },
+ "ncaab|401913420|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WEB 77 - UTU 82",
+  "graded_at": "2026-12-03T23:00-05:00"
  }
 }
