@@ -286,5 +286,11 @@
   "profit": 0.9346,
   "final": "UNLV 75 - SF 58",
   "graded_at": "2026-12-03T00:15-05:00"
+ },
+ "ncaab|401916292|sp": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "WIU 57 - IU 88",
+  "graded_at": "2026-12-03T20:01-05:00"
  }
 }
