@@ -770,14 +770,14 @@
   "nv": 1
  },
  "ncaab|401920416|sp": {
-  "line": 27.5,
-  "price": -113,
-  "other": -107,
+  "line": 26.5,
+  "price": -106,
+  "other": -114,
   "final": false,
-  "q_close": 0.5065,
-  "clv": -0.024,
-  "line_move": 0.0,
-  "clv_ev": -0.0453,
+  "q_close": 0.5293,
+  "clv": -0.0012,
+  "line_move": 1.0,
+  "clv_ev": -0.0023,
   "nv": 1
  }
 }
