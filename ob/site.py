@@ -15,6 +15,7 @@ def results(slate):
     bets = all_bets()
     closes = {s: load(os.path.join(CLOSES, f"{s}.json"), {}) for s in C.ORDER}
     grades = {s: load(os.path.join(GRADES, f"{s}.json"), {}) for s in C.ORDER}
+    tvmap = load(os.path.join(C.DATA, "tv.json"), {})
     log = []
     for b in bets:
         if b["id"] in C.VOID_BETS:
@@ -27,6 +28,9 @@ def results(slate):
             "clv_ev": closes[b["sport"]][b["id"]].get("clv_ev"),
             "line_move": closes[b["sport"]][b["id"]].get("line_move"),
             "close_final": closes[b["sport"]][b["id"]].get("final")})
+        tv = tvmap.get(f"{b['sport']}|{b.get('game')}")
+        if tv:
+            row["tv"] = tv.get("tv")
         gr = grades[b["sport"]].get(b["id"])
         row["result"] = gr["result"] if gr else "pending"
         row["profit"] = gr["profit"] if gr else 0.0
