@@ -87,6 +87,12 @@ def main():
         end = plus(slate, cfg["window_days"] - 1)
         allg = espn.scoreboard(sport, date=plus(slate, -back), date_to=end)["games"]
         by_id = {g["id"]: g for g in allg}
+        tvmap = load(os.path.join(C.DATA, "tv.json"), {})          # game -> TV networks, for the bet log
+        for g in allg:
+            if g.get("tv"):
+                tvmap[f"{sport}|{g['id']}"] = {"tv": g["tv"], "d": (g.get("start_et") or "")[:10]}
+        cut = plus(slate, -45)
+        save(os.path.join(C.DATA, "tv.json"), {k: v for k, v in tvmap.items() if (v.get("d") or "9999") >= cut})
         games = [g for g in allg if g.get("start_et") and ymd(to_et(g["start_et"])) >= slate]
         inj = espn.injuries(sport)
         P = players.load_players(now) if cfg.get("players") else None
