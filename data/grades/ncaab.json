@@ -310,5 +310,11 @@
   "profit": -1.0,
   "final": "WAG 46 - HPU 79",
   "graded_at": "2026-12-04T21:00-05:00"
+ },
+ "ncaab|401929041|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "OMA 84 - LIN 71",
+  "graded_at": "2026-12-05T16:15-05:00"
  }
 }
