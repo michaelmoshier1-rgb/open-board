@@ -793,13 +793,13 @@
  },
  "ncaab|401909557|sp": {
   "line": 16.5,
-  "price": -106,
-  "other": -114,
+  "price": -115,
+  "other": -105,
   "final": false,
-  "q_close": 0.5293,
-  "clv": 0.0219,
+  "q_close": 0.5487,
+  "clv": 0.0413,
   "line_move": 1.0,
-  "clv_ev": 0.0432,
+  "clv_ev": 0.0814,
   "nv": 1
  }
 }
