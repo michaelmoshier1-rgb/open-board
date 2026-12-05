@@ -304,5 +304,11 @@
   "profit": -1.0,
   "final": "GRAM 56 - TNST 64",
   "graded_at": "2026-12-04T20:15-05:00"
+ },
+ "ncaab|401920416|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WAG 46 - HPU 79",
+  "graded_at": "2026-12-04T21:00-05:00"
  }
 }
