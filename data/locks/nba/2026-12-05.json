@@ -1,0 +1,55 @@
+{
+ "sport": "nba",
+ "date": "2026-12-05",
+ "games": {
+  "401909452": {
+   "spread": {
+    "locked_at": "2026-12-05T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 5.5,
+     "model": 3.0,
+     "fair": 4.6,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-05T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 207.5,
+     "model": 211.7,
+     "fair": 209.0,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401909453": {
+   "spread": {
+    "locked_at": "2026-12-05T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -4.5,
+     "model": -1.0,
+     "fair": -3.3,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-05T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 224.5,
+     "model": 224.6,
+     "fair": 224.5,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
