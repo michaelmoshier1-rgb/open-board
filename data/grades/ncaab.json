@@ -298,5 +298,11 @@
   "profit": -1.0,
   "final": "WEB 77 - UTU 82",
   "graded_at": "2026-12-03T23:00-05:00"
+ },
+ "ncaab|401911708|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GRAM 56 - TNST 64",
+  "graded_at": "2026-12-04T20:15-05:00"
  }
 }
