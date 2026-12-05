@@ -82,6 +82,25 @@ def parse_odds(comp):
     return out
 
 
+def tv_names(comp):
+    """TV networks for a game, national first (e.g. "ESPN2", "ESPN+"). Radio is skipped."""
+    nat, other = [], []
+    for g in comp.get("geoBroadcasts") or []:
+        if ((g.get("type") or {}).get("shortName") or "TV").lower() not in ("tv", "streaming", "web"):
+            continue
+        name = (g.get("media") or {}).get("shortName")
+        if name:
+            (nat if ((g.get("market") or {}).get("type") or "").lower() == "national" else other).append(name)
+    for b in comp.get("broadcasts") or []:
+        for name in b.get("names") or []:
+            (nat if (b.get("market") or "").lower() == "national" else other).append(name)
+    out = []
+    for n in nat + other:
+        if n and n not in out:
+            out.append(n)
+    return out[:3]
+
+
 def scoreboard(sport, date=None, week=None, date_to=None):
     """date = YYYY-MM-DD; with date_to, every game from date through date_to.
     ESPN rejects date ranges, so a range is fetched one day at a time (in parallel) and merged."""
@@ -135,6 +154,7 @@ def scoreboard(sport, date=None, week=None, date_to=None):
             "state": st.get("state"), "completed": bool(st.get("completed")),
             "detail": st.get("shortDetail"), "neutral": bool(comp.get("neutralSite")),
             "home": teams["home"], "away": teams["away"], "odds": parse_odds(comp),
+            "tv": tv_names(comp),
         })
     return {"games": games, "week": wk.get("number"), "season": season.get("year"),
             "season_type": season.get("type")}
