@@ -790,5 +790,16 @@
   "line_move": 0.0,
   "clv_ev": -0.0457,
   "nv": 1
+ },
+ "ncaab|401909557|sp": {
+  "line": 17.5,
+  "price": -103,
+  "other": -117,
+  "final": false,
+  "q_close": 0.4848,
+  "clv": -0.0226,
+  "line_move": 0.0,
+  "clv_ev": -0.0445,
+  "nv": 1
  }
 }

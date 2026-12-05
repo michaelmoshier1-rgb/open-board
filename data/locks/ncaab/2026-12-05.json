@@ -2720,6 +2720,53 @@
     },
     "bet": null
    }
+  },
+  "401909557": {
+   "spread": {
+    "locked_at": "2026-12-04T23:15-05:00",
+    "late": false,
+    "snap": {
+     "line": -17.5,
+     "model": -10.5,
+     "fair": -16.1,
+     "w": 0.196
+    },
+    "bet": {
+     "id": "ncaab|401909557|sp",
+     "sport": "ncaab",
+     "game": "401909557",
+     "date": "2026-12-05",
+     "start_et": "2026-12-05T19:00:00-05:00",
+     "matchup": "UML @ BC",
+     "kind": "spread",
+     "side": "away",
+     "team": "UML",
+     "team_name": "UMass Lowell River Hawks",
+     "opp": "BC",
+     "line": 17.5,
+     "price": -103,
+     "p_model": 0.552,
+     "edge": 0.0446,
+     "w": 0.196,
+     "model_line": 10.5,
+     "fair_line": 16.1,
+     "units": 1.0,
+     "locked_at": "2026-12-04T23:15:15.869257-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-04T23:15-05:00",
+    "late": false,
+    "snap": {
+     "line": 133.5,
+     "model": 139.5,
+     "fair": 134.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
   }
  },
  "rules": 3
