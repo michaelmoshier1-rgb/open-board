@@ -316,5 +316,11 @@
   "profit": -1.0,
   "final": "OMA 84 - LIN 71",
   "graded_at": "2026-12-05T16:15-05:00"
+ },
+ "ncaab|401909557|sp": {
+  "result": "win",
+  "profit": 0.9709,
+  "final": "UML 59 - BC 75",
+  "graded_at": "2026-12-05T21:15-05:00"
  }
 }
