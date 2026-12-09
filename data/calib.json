@@ -233,7 +233,7 @@
     "open": 8.5,
     "model": 7.9,
     "close": 9.5,
-    "final": false
+    "final": true
    }
   },
   "total": {
@@ -469,7 +469,7 @@
     "open": 219.5,
     "model": 223.8,
     "close": 218.5,
-    "final": false
+    "final": true
    }
   }
  },
@@ -2632,7 +2632,7 @@
    "401921736": {
     "open": -19.5,
     "model": -14.5,
-    "close": -19.5,
+    "close": -20.5,
     "final": false
    },
    "401911475": {
