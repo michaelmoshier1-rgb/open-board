@@ -2849,12 +2849,12 @@
     "open": -16.5,
     "model": -14.3,
     "close": -19.5,
-    "final": false
+    "final": true
    },
    "401921743": {
     "open": -5.5,
     "model": -4.0,
-    "close": -3.5,
+    "close": -4.5,
     "final": false
    },
    "401917564": {
@@ -5239,12 +5239,12 @@
     "open": 143.5,
     "model": 151.4,
     "close": 144.5,
-    "final": false
+    "final": true
    },
    "401921743": {
     "open": 164.5,
     "model": 164.8,
-    "close": 163.5,
+    "close": 164.5,
     "final": false
    },
    "401917564": {
