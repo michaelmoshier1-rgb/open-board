@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "players": {
   "3945274": {
    "name": "Luka Doncic",
@@ -2170,14 +2170,6 @@
    "gs": 2.1,
    "value": 0.0
   },
-  "4432185": {
-   "name": "Micah Peavy",
-   "team": "25",
-   "gp": 17,
-   "mpg": 17.9,
-   "gs": 2.5,
-   "value": 0.0
-  },
   "4702384": {
    "name": "Nique Clifford",
    "team": "25",
@@ -2440,7 +2432,7 @@
    "gp": 15,
    "mpg": 22.3,
    "gs": 7.5,
-   "value": 0.59
+   "value": 0.61
   },
   "4870562": {
    "name": "Dominick Barlow",
@@ -2503,8 +2495,8 @@
    "team": "29",
    "gp": 17,
    "mpg": 18.6,
-   "gs": 7.0,
-   "value": 0.39
+   "gs": 6.9,
+   "value": 0.38
   },
   "4066218": {
    "name": "Grant Williams",
@@ -2984,6 +2976,14 @@
    "gp": 13,
    "mpg": 11.3,
    "gs": 2.7,
+   "value": 0.0
+  },
+  "4432185": {
+   "name": "Micah Peavy",
+   "team": "25",
+   "gp": 17,
+   "mpg": 17.9,
+   "gs": 2.5,
    "value": 0.0
   },
   "4703889": {
