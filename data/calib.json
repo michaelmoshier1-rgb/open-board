@@ -3210,6 +3210,552 @@
     "model": -8.6,
     "close": -13.5,
     "final": true
+   },
+   "401920313": {
+    "open": -23.5,
+    "model": -21.4,
+    "close": -23.5,
+    "final": false
+   },
+   "401916293": {
+    "open": -13.5,
+    "model": -12.3,
+    "close": -13.5,
+    "final": false
+   },
+   "401920897": {
+    "open": 3.5,
+    "model": 0.5,
+    "close": 3.5,
+    "final": false
+   },
+   "401909559": {
+    "open": -2.5,
+    "model": -2.9,
+    "close": -2.5,
+    "final": false
+   },
+   "401909520": {
+    "open": -1.5,
+    "model": 2.1,
+    "close": -1.5,
+    "final": false
+   },
+   "401920080": {
+    "open": -11.5,
+    "model": -10.1,
+    "close": -11.5,
+    "final": false
+   },
+   "401928627": {
+    "open": -7.5,
+    "model": -6.9,
+    "close": -7.5,
+    "final": false
+   },
+   "401923309": {
+    "open": 6.5,
+    "model": 2.3,
+    "close": 6.5,
+    "final": false
+   },
+   "401921091": {
+    "open": 1.5,
+    "model": -4.0,
+    "close": 1.5,
+    "final": false
+   },
+   "401920241": {
+    "open": 2.5,
+    "model": -1.6,
+    "close": 2.5,
+    "final": false
+   },
+   "401919813": {
+    "open": 5.5,
+    "model": 7.3,
+    "close": 5.5,
+    "final": false
+   },
+   "401911398": {
+    "open": 8.5,
+    "model": 6.0,
+    "close": 8.5,
+    "final": false
+   },
+   "401911052": {
+    "open": -9.5,
+    "model": -8.9,
+    "close": -9.5,
+    "final": false
+   },
+   "401916309": {
+    "open": 1.5,
+    "model": 0.9,
+    "close": 1.5,
+    "final": false
+   },
+   "401921888": {
+    "open": -30.5,
+    "model": -24.7,
+    "close": -30.5,
+    "final": false
+   },
+   "401924813": {
+    "open": -27.5,
+    "model": -24.3,
+    "close": -27.5,
+    "final": false
+   },
+   "401917908": {
+    "open": -42.5,
+    "model": -33.5,
+    "close": -42.5,
+    "final": false
+   },
+   "401917986": {
+    "open": -30.5,
+    "model": -28.0,
+    "close": -30.5,
+    "final": false
+   },
+   "401925860": {
+    "open": 2.5,
+    "model": 0.5,
+    "close": 2.5,
+    "final": false
+   },
+   "401925816": {
+    "open": -3.5,
+    "model": -4.7,
+    "close": -3.5,
+    "final": false
+   },
+   "401924861": {
+    "open": 2.5,
+    "model": 1.5,
+    "close": 2.5,
+    "final": false
+   },
+   "401922227": {
+    "open": -8.5,
+    "model": -6.6,
+    "close": -8.5,
+    "final": false
+   },
+   "401922051": {
+    "open": 5.5,
+    "model": 5.6,
+    "close": 5.5,
+    "final": false
+   },
+   "401920918": {
+    "open": 5.5,
+    "model": 0.9,
+    "close": 5.5,
+    "final": false
+   },
+   "401920465": {
+    "open": -7.5,
+    "model": -5.9,
+    "close": -7.5,
+    "final": false
+   },
+   "401919853": {
+    "open": -9.5,
+    "model": -12.6,
+    "close": -9.5,
+    "final": false
+   },
+   "401919011": {
+    "open": 3.5,
+    "model": 3.0,
+    "close": 3.5,
+    "final": false
+   },
+   "401911050": {
+    "open": -3.5,
+    "model": -4.4,
+    "close": -3.5,
+    "final": false
+   },
+   "401911049": {
+    "open": -6.5,
+    "model": -6.8,
+    "close": -6.5,
+    "final": false
+   },
+   "401911048": {
+    "open": -6.5,
+    "model": -5.6,
+    "close": -6.5,
+    "final": false
+   },
+   "401909746": {
+    "open": -24.5,
+    "model": -20.6,
+    "close": -24.5,
+    "final": false
+   },
+   "401925101": {
+    "open": -16.5,
+    "model": -10.8,
+    "close": -16.5,
+    "final": false
+   },
+   "401920205": {
+    "open": 10.5,
+    "model": 13.6,
+    "close": 10.5,
+    "final": false
+   },
+   "401916321": {
+    "open": 1.5,
+    "model": 0.5,
+    "close": 1.5,
+    "final": false
+   },
+   "401906811": {
+    "open": 6.5,
+    "model": 6.5,
+    "close": 6.5,
+    "final": false
+   },
+   "401929415": {
+    "open": -13.5,
+    "model": -12.4,
+    "close": -13.5,
+    "final": false
+   },
+   "401929401": {
+    "open": -5.5,
+    "model": -5.8,
+    "close": -5.5,
+    "final": false
+   },
+   "401926871": {
+    "open": 5.5,
+    "model": 4.8,
+    "close": 5.5,
+    "final": false
+   },
+   "401926071": {
+    "open": -12.5,
+    "model": -11.0,
+    "close": -12.5,
+    "final": false
+   },
+   "401925869": {
+    "open": -31.5,
+    "model": -28.2,
+    "close": -31.5,
+    "final": false
+   },
+   "401920853": {
+    "open": -2.5,
+    "model": -4.8,
+    "close": -2.5,
+    "final": false
+   },
+   "401919740": {
+    "open": -15.5,
+    "model": -13.6,
+    "close": -15.5,
+    "final": false
+   },
+   "401918061": {
+    "open": -16.5,
+    "model": -12.1,
+    "close": -16.5,
+    "final": false
+   },
+   "401909701": {
+    "open": -5.5,
+    "model": -5.6,
+    "close": -5.5,
+    "final": false
+   },
+   "401906765": {
+    "open": 4.5,
+    "model": 3.2,
+    "close": 4.5,
+    "final": false
+   },
+   "401924915": {
+    "open": -5.5,
+    "model": -5.9,
+    "close": -5.5,
+    "final": false
+   },
+   "401918952": {
+    "open": 2.5,
+    "model": 0.7,
+    "close": 2.5,
+    "final": false
+   },
+   "401926074": {
+    "open": -20.5,
+    "model": -14.3,
+    "close": -20.5,
+    "final": false
+   },
+   "401925901": {
+    "open": -6.5,
+    "model": -4.0,
+    "close": -6.5,
+    "final": false
+   },
+   "401925091": {
+    "open": -1.5,
+    "model": 1.0,
+    "close": -1.5,
+    "final": false
+   },
+   "401922287": {
+    "open": -22.5,
+    "model": -20.1,
+    "close": -22.5,
+    "final": false
+   },
+   "401921162": {
+    "open": -11.5,
+    "model": -12.1,
+    "close": -11.5,
+    "final": false
+   },
+   "401920757": {
+    "open": -17.5,
+    "model": -15.8,
+    "close": -17.5,
+    "final": false
+   },
+   "401920162": {
+    "open": -22.5,
+    "model": -20.4,
+    "close": -22.5,
+    "final": false
+   },
+   "401921889": {
+    "open": -17.5,
+    "model": -13.1,
+    "close": -17.5,
+    "final": false
+   },
+   "401921068": {
+    "open": -2.5,
+    "model": 0.5,
+    "close": -2.5,
+    "final": false
+   },
+   "401921014": {
+    "open": -1.5,
+    "model": -0.5,
+    "close": -1.5,
+    "final": false
+   },
+   "401920891": {
+    "open": -2.5,
+    "model": -2.7,
+    "close": -2.5,
+    "final": false
+   },
+   "401918079": {
+    "open": -10.5,
+    "model": -9.6,
+    "close": -10.5,
+    "final": false
+   },
+   "401926109": {
+    "open": 1.5,
+    "model": -0.3,
+    "close": 1.5,
+    "final": false
+   },
+   "401921035": {
+    "open": 7.5,
+    "model": 5.3,
+    "close": 7.5,
+    "final": false
+   },
+   "401917569": {
+    "open": -3.5,
+    "model": -2.2,
+    "close": -3.5,
+    "final": false
+   },
+   "401909722": {
+    "open": -24.5,
+    "model": -20.9,
+    "close": -24.5,
+    "final": false
+   },
+   "401906872": {
+    "open": -1.5,
+    "model": 0.5,
+    "close": -1.5,
+    "final": false
+   },
+   "401922266": {
+    "open": -4.5,
+    "model": -5.0,
+    "close": -4.5,
+    "final": false
+   },
+   "401920126": {
+    "open": -4.5,
+    "model": -3.1,
+    "close": -4.5,
+    "final": false
+   },
+   "401911245": {
+    "open": -7.5,
+    "model": -8.6,
+    "close": -7.5,
+    "final": false
+   },
+   "401909549": {
+    "open": -23.5,
+    "model": -17.7,
+    "close": -23.5,
+    "final": false
+   },
+   "401917568": {
+    "open": -5.5,
+    "model": -1.9,
+    "close": -5.5,
+    "final": false
+   },
+   "401909510": {
+    "open": -2.5,
+    "model": -4.6,
+    "close": -2.5,
+    "final": false
+   },
+   "401906797": {
+    "open": -8.5,
+    "model": -10.7,
+    "close": -8.5,
+    "final": false
+   },
+   "401921690": {
+    "open": -4.5,
+    "model": -4.8,
+    "close": -4.5,
+    "final": false
+   },
+   "401926118": {
+    "open": 3.5,
+    "model": 0.3,
+    "close": 3.5,
+    "final": false
+   },
+   "401923319": {
+    "open": 10.5,
+    "model": 6.7,
+    "close": 10.5,
+    "final": false
+   },
+   "401920778": {
+    "open": 1.5,
+    "model": 3.2,
+    "close": 1.5,
+    "final": false
+   },
+   "401919025": {
+    "open": -7.5,
+    "model": -6.1,
+    "close": -7.5,
+    "final": false
+   },
+   "401911191": {
+    "open": -2.5,
+    "model": -1.9,
+    "close": -2.5,
+    "final": false
+   },
+   "401911051": {
+    "open": -5.5,
+    "model": -5.8,
+    "close": -5.5,
+    "final": false
+   },
+   "401920283": {
+    "open": -21.5,
+    "model": -16.7,
+    "close": -21.5,
+    "final": false
+   },
+   "401909792": {
+    "open": -3.5,
+    "model": -2.4,
+    "close": -3.5,
+    "final": false
+   },
+   "401924747": {
+    "open": -7.5,
+    "model": -5.7,
+    "close": -7.5,
+    "final": false
+   },
+   "401921178": {
+    "open": -13.5,
+    "model": -13.3,
+    "close": -13.5,
+    "final": false
+   },
+   "401920957": {
+    "open": 3.5,
+    "model": 2.9,
+    "close": 3.5,
+    "final": false
+   },
+   "401911476": {
+    "open": -14.5,
+    "model": -7.0,
+    "close": -14.5,
+    "final": false
+   },
+   "401909766": {
+    "open": -11.5,
+    "model": -10.1,
+    "close": -11.5,
+    "final": false
+   },
+   "401925714": {
+    "open": -31.5,
+    "model": -26.0,
+    "close": -31.5,
+    "final": false
+   },
+   "401920301": {
+    "open": -9.5,
+    "model": -7.3,
+    "close": -9.5,
+    "final": false
+   },
+   "401911462": {
+    "open": -13.5,
+    "model": -10.3,
+    "close": -13.5,
+    "final": false
+   },
+   "401909498": {
+    "open": 1.5,
+    "model": 0.7,
+    "close": 1.5,
+    "final": false
+   },
+   "401929007": {
+    "open": -11.5,
+    "model": -8.5,
+    "close": -11.5,
+    "final": false
+   },
+   "401917570": {
+    "open": -3.5,
+    "model": -0.2,
+    "close": -3.5,
+    "final": false
    }
   },
   "total": {
@@ -5774,6 +6320,552 @@
     "model": 150.1,
     "close": 146.5,
     "final": true
+   },
+   "401920313": {
+    "open": 155.5,
+    "model": 155.9,
+    "close": 155.5,
+    "final": false
+   },
+   "401916293": {
+    "open": 157.5,
+    "model": 159.2,
+    "close": 157.5,
+    "final": false
+   },
+   "401920897": {
+    "open": 144.5,
+    "model": 142.8,
+    "close": 144.5,
+    "final": false
+   },
+   "401909559": {
+    "open": 136.5,
+    "model": 139.8,
+    "close": 136.5,
+    "final": false
+   },
+   "401909520": {
+    "open": 158.5,
+    "model": 160.6,
+    "close": 158.5,
+    "final": false
+   },
+   "401920080": {
+    "open": 126.5,
+    "model": 132.3,
+    "close": 126.5,
+    "final": false
+   },
+   "401928627": {
+    "open": 135.5,
+    "model": 142.9,
+    "close": 135.5,
+    "final": false
+   },
+   "401923309": {
+    "open": 138.5,
+    "model": 146.1,
+    "close": 138.5,
+    "final": false
+   },
+   "401921091": {
+    "open": 134.5,
+    "model": 134.7,
+    "close": 134.5,
+    "final": false
+   },
+   "401920241": {
+    "open": 140.5,
+    "model": 144.7,
+    "close": 140.5,
+    "final": false
+   },
+   "401919813": {
+    "open": 144.5,
+    "model": 143.3,
+    "close": 144.5,
+    "final": false
+   },
+   "401911398": {
+    "open": 145.5,
+    "model": 151.6,
+    "close": 145.5,
+    "final": false
+   },
+   "401911052": {
+    "open": 156.5,
+    "model": 151.6,
+    "close": 156.5,
+    "final": false
+   },
+   "401916309": {
+    "open": 146.5,
+    "model": 149.9,
+    "close": 146.5,
+    "final": false
+   },
+   "401921888": {
+    "open": 175.5,
+    "model": 171.7,
+    "close": 175.5,
+    "final": false
+   },
+   "401924813": {
+    "open": 133.5,
+    "model": 137.4,
+    "close": 133.5,
+    "final": false
+   },
+   "401917908": {
+    "open": 157.5,
+    "model": 151.8,
+    "close": 157.5,
+    "final": false
+   },
+   "401917986": {
+    "open": 150.5,
+    "model": 150.9,
+    "close": 150.5,
+    "final": false
+   },
+   "401925860": {
+    "open": 143.5,
+    "model": 152.1,
+    "close": 143.5,
+    "final": false
+   },
+   "401925816": {
+    "open": 141.5,
+    "model": 144.7,
+    "close": 141.5,
+    "final": false
+   },
+   "401924861": {
+    "open": 133.5,
+    "model": 140.6,
+    "close": 133.5,
+    "final": false
+   },
+   "401922227": {
+    "open": 157.5,
+    "model": 154.9,
+    "close": 157.5,
+    "final": false
+   },
+   "401922051": {
+    "open": 146.5,
+    "model": 153.6,
+    "close": 146.5,
+    "final": false
+   },
+   "401920918": {
+    "open": 143.5,
+    "model": 150.3,
+    "close": 143.5,
+    "final": false
+   },
+   "401920465": {
+    "open": 150.5,
+    "model": 145.8,
+    "close": 150.5,
+    "final": false
+   },
+   "401919853": {
+    "open": 137.5,
+    "model": 141.4,
+    "close": 137.5,
+    "final": false
+   },
+   "401919011": {
+    "open": 147.5,
+    "model": 152.0,
+    "close": 147.5,
+    "final": false
+   },
+   "401911050": {
+    "open": 149.5,
+    "model": 145.4,
+    "close": 149.5,
+    "final": false
+   },
+   "401911049": {
+    "open": 144.5,
+    "model": 151.7,
+    "close": 144.5,
+    "final": false
+   },
+   "401911048": {
+    "open": 145.5,
+    "model": 150.2,
+    "close": 145.5,
+    "final": false
+   },
+   "401909746": {
+    "open": 174.5,
+    "model": 173.6,
+    "close": 174.5,
+    "final": false
+   },
+   "401925101": {
+    "open": 156.5,
+    "model": 158.2,
+    "close": 156.5,
+    "final": false
+   },
+   "401920205": {
+    "open": 154.5,
+    "model": 159.6,
+    "close": 154.5,
+    "final": false
+   },
+   "401916321": {
+    "open": 150.5,
+    "model": 155.1,
+    "close": 150.5,
+    "final": false
+   },
+   "401906811": {
+    "open": 149.5,
+    "model": 146.2,
+    "close": 149.5,
+    "final": false
+   },
+   "401929415": {
+    "open": 151.5,
+    "model": 156.5,
+    "close": 151.5,
+    "final": false
+   },
+   "401929401": {
+    "open": 134.5,
+    "model": 131.3,
+    "close": 134.5,
+    "final": false
+   },
+   "401926871": {
+    "open": 142.5,
+    "model": 146.8,
+    "close": 142.5,
+    "final": false
+   },
+   "401926071": {
+    "open": 144.5,
+    "model": 152.0,
+    "close": 144.5,
+    "final": false
+   },
+   "401925869": {
+    "open": 142.5,
+    "model": 144.0,
+    "close": 142.5,
+    "final": false
+   },
+   "401920853": {
+    "open": 167.5,
+    "model": 170.7,
+    "close": 167.5,
+    "final": false
+   },
+   "401919740": {
+    "open": 138.5,
+    "model": 147.3,
+    "close": 138.5,
+    "final": false
+   },
+   "401918061": {
+    "open": 151.5,
+    "model": 149.0,
+    "close": 151.5,
+    "final": false
+   },
+   "401909701": {
+    "open": 171.5,
+    "model": 169.3,
+    "close": 171.5,
+    "final": false
+   },
+   "401906765": {
+    "open": 173.5,
+    "model": 168.4,
+    "close": 173.5,
+    "final": false
+   },
+   "401924915": {
+    "open": 155.5,
+    "model": 157.5,
+    "close": 155.5,
+    "final": false
+   },
+   "401918952": {
+    "open": 152.5,
+    "model": 154.5,
+    "close": 152.5,
+    "final": false
+   },
+   "401926074": {
+    "open": 146.5,
+    "model": 150.2,
+    "close": 146.5,
+    "final": false
+   },
+   "401925901": {
+    "open": 132.5,
+    "model": 133.9,
+    "close": 132.5,
+    "final": false
+   },
+   "401925091": {
+    "open": 139.5,
+    "model": 143.2,
+    "close": 139.5,
+    "final": false
+   },
+   "401922287": {
+    "open": 138.5,
+    "model": 138.3,
+    "close": 138.5,
+    "final": false
+   },
+   "401921162": {
+    "open": 147.5,
+    "model": 150.6,
+    "close": 147.5,
+    "final": false
+   },
+   "401920757": {
+    "open": 143.5,
+    "model": 143.1,
+    "close": 143.5,
+    "final": false
+   },
+   "401920162": {
+    "open": 171.5,
+    "model": 169.7,
+    "close": 171.5,
+    "final": false
+   },
+   "401921889": {
+    "open": 150.5,
+    "model": 151.6,
+    "close": 150.5,
+    "final": false
+   },
+   "401921068": {
+    "open": 145.5,
+    "model": 151.9,
+    "close": 145.5,
+    "final": false
+   },
+   "401921014": {
+    "open": 149.5,
+    "model": 156.4,
+    "close": 149.5,
+    "final": false
+   },
+   "401920891": {
+    "open": 139.5,
+    "model": 145.7,
+    "close": 139.5,
+    "final": false
+   },
+   "401918079": {
+    "open": 145.5,
+    "model": 152.4,
+    "close": 145.5,
+    "final": false
+   },
+   "401926109": {
+    "open": 134.5,
+    "model": 144.3,
+    "close": 134.5,
+    "final": false
+   },
+   "401921035": {
+    "open": 162.5,
+    "model": 167.8,
+    "close": 162.5,
+    "final": false
+   },
+   "401917569": {
+    "open": 139.5,
+    "model": 144.5,
+    "close": 139.5,
+    "final": false
+   },
+   "401909722": {
+    "open": 135.5,
+    "model": 144.2,
+    "close": 135.5,
+    "final": false
+   },
+   "401906872": {
+    "open": 152.5,
+    "model": 151.0,
+    "close": 152.5,
+    "final": false
+   },
+   "401922266": {
+    "open": 145.5,
+    "model": 150.7,
+    "close": 145.5,
+    "final": false
+   },
+   "401920126": {
+    "open": 152.5,
+    "model": 146.2,
+    "close": 152.5,
+    "final": false
+   },
+   "401911245": {
+    "open": 146.5,
+    "model": 153.7,
+    "close": 146.5,
+    "final": false
+   },
+   "401909549": {
+    "open": 167.5,
+    "model": 158.9,
+    "close": 167.5,
+    "final": false
+   },
+   "401917568": {
+    "open": 156.5,
+    "model": 162.3,
+    "close": 156.5,
+    "final": false
+   },
+   "401909510": {
+    "open": 147.5,
+    "model": 149.0,
+    "close": 147.5,
+    "final": false
+   },
+   "401906797": {
+    "open": 143.5,
+    "model": 141.3,
+    "close": 143.5,
+    "final": false
+   },
+   "401921690": {
+    "open": 150.5,
+    "model": 153.7,
+    "close": 150.5,
+    "final": false
+   },
+   "401926118": {
+    "open": 152.5,
+    "model": 160.2,
+    "close": 152.5,
+    "final": false
+   },
+   "401923319": {
+    "open": 170.5,
+    "model": 168.1,
+    "close": 170.5,
+    "final": false
+   },
+   "401920778": {
+    "open": 129.5,
+    "model": 135.4,
+    "close": 129.5,
+    "final": false
+   },
+   "401919025": {
+    "open": 157.5,
+    "model": 152.4,
+    "close": 157.5,
+    "final": false
+   },
+   "401911191": {
+    "open": 154.5,
+    "model": 156.4,
+    "close": 154.5,
+    "final": false
+   },
+   "401911051": {
+    "open": 146.5,
+    "model": 141.4,
+    "close": 146.5,
+    "final": false
+   },
+   "401920283": {
+    "open": 136.5,
+    "model": 139.8,
+    "close": 136.5,
+    "final": false
+   },
+   "401909792": {
+    "open": 148.5,
+    "model": 150.0,
+    "close": 148.5,
+    "final": false
+   },
+   "401924747": {
+    "open": 134.5,
+    "model": 138.4,
+    "close": 134.5,
+    "final": false
+   },
+   "401921178": {
+    "open": 152.5,
+    "model": 149.6,
+    "close": 152.5,
+    "final": false
+   },
+   "401920957": {
+    "open": 153.5,
+    "model": 153.8,
+    "close": 153.5,
+    "final": false
+   },
+   "401911476": {
+    "open": 151.5,
+    "model": 158.4,
+    "close": 151.5,
+    "final": false
+   },
+   "401909766": {
+    "open": 147.5,
+    "model": 148.3,
+    "close": 147.5,
+    "final": false
+   },
+   "401925714": {
+    "open": 171.5,
+    "model": 174.1,
+    "close": 171.5,
+    "final": false
+   },
+   "401920301": {
+    "open": 165.5,
+    "model": 165.8,
+    "close": 165.5,
+    "final": false
+   },
+   "401911462": {
+    "open": 152.5,
+    "model": 151.3,
+    "close": 152.5,
+    "final": false
+   },
+   "401909498": {
+    "open": 159.5,
+    "model": 161.6,
+    "close": 159.5,
+    "final": false
+   },
+   "401929007": {
+    "open": 136.5,
+    "model": 142.7,
+    "close": 136.5,
+    "final": false
+   },
+   "401917570": {
+    "open": 166.5,
+    "model": 161.8,
+    "close": 166.5,
+    "final": false
    }
   }
  },
