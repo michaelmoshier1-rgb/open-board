@@ -1,0 +1,78 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-15",
+ "games": {
+  "401874403": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -6.5,
+     "model": -13.6,
+     "fair": -9.0,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874403|sp",
+     "sport": "ncaaf",
+     "game": "401874403",
+     "date": "2026-12-15",
+     "start_et": "2026-12-15T17:30:00-05:00",
+     "matchup": "KENN @ TLSA",
+     "kind": "spread",
+     "side": "home",
+     "team": "TLSA",
+     "team_name": "Tulsa Golden Hurricane",
+     "opp": "KENN",
+     "line": -6.5,
+     "price": -108,
+     "p_model": 0.5661,
+     "edge": 0.0468,
+     "w": 0.35,
+     "model_line": -13.6,
+     "fair_line": -9.0,
+     "units": 1.0,
+     "locked_at": "2026-12-13T15:00:22.376369-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 53.5,
+     "model": 53.1,
+     "fair": 53.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874404": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -11.5,
+     "model": -12.1,
+     "fair": -11.7,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 58.5,
+     "model": 61.2,
+     "fair": 59.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

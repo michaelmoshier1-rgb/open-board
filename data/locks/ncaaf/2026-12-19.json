@@ -1,0 +1,102 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-19",
+ "games": {
+  "401874296": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -4.0,
+     "model": -4.3,
+     "fair": -4.1,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 36.5,
+     "model": 37.9,
+     "fair": 37.0,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874297": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -18.5,
+     "model": -25.8,
+     "fair": -21.1,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874297|sp",
+     "sport": "ncaaf",
+     "game": "401874297",
+     "date": "2026-12-19",
+     "start_et": "2026-12-19T15:30:00-05:00",
+     "matchup": "BOIS @ TEX",
+     "kind": "spread",
+     "side": "home",
+     "team": "TEX",
+     "team_name": "Texas Longhorns",
+     "opp": "BOIS",
+     "line": -18.5,
+     "price": -112,
+     "p_model": 0.5681,
+     "edge": 0.0398,
+     "w": 0.35,
+     "model_line": -25.8,
+     "fair_line": -21.1,
+     "units": 1.0,
+     "locked_at": "2026-12-13T15:00:22.376369-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 51.5,
+     "model": 53.0,
+     "fair": 52.0,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874298": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.0,
+     "model": -8.4,
+     "fair": -7.5,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 64.5,
+     "model": 67.3,
+     "fair": 65.5,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

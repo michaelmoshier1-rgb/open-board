@@ -1,0 +1,31 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-16",
+ "games": {
+  "401932016": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -4.0,
+     "model": -7.4,
+     "fair": -5.2,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 55.5,
+     "model": 57.8,
+     "fair": 56.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

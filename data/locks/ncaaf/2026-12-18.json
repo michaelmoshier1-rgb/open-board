@@ -1,0 +1,102 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-18",
+ "games": {
+  "401874405": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.0,
+     "model": -2.5,
+     "fair": 1.1,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 65.5,
+     "model": 69.8,
+     "fair": 67.0,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874406": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -14.0,
+     "model": -25.3,
+     "fair": -18.0,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874406|sp",
+     "sport": "ncaaf",
+     "game": "401874406",
+     "date": "2026-12-18",
+     "start_et": "2026-12-18T14:30:00-05:00",
+     "matchup": "CIN @ ALA",
+     "kind": "spread",
+     "side": "home",
+     "team": "ALA",
+     "team_name": "Alabama Crimson Tide",
+     "opp": "CIN",
+     "line": -14.0,
+     "price": -108,
+     "p_model": 0.6041,
+     "edge": 0.0848,
+     "w": 0.35,
+     "model_line": -25.3,
+     "fair_line": -18.0,
+     "units": 1.0,
+     "locked_at": "2026-12-13T15:00:22.376369-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 54.5,
+     "model": 59.9,
+     "fair": 56.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874295": {
+   "spread": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": 1.3,
+     "fair": -0.5,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 44.5,
+     "model": 42.6,
+     "fair": 43.8,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
