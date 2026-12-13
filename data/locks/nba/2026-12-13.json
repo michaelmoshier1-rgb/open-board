@@ -1,0 +1,174 @@
+{
+ "sport": "nba",
+ "date": "2026-12-13",
+ "games": {
+  "401910098": {
+   "spread": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 8.5,
+     "model": 10.0,
+     "fair": 9.0,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 212.5,
+     "model": 221.6,
+     "fair": 215.7,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910099": {
+   "spread": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -5.5,
+     "model": -8.7,
+     "fair": -6.6,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "nba|401910099|sp",
+     "sport": "nba",
+     "game": "401910099",
+     "date": "2026-12-13",
+     "start_et": "2026-12-13T15:30:00-05:00",
+     "matchup": "TOR @ OKC",
+     "kind": "spread",
+     "side": "home",
+     "team": "OKC",
+     "team_name": "Oklahoma City Thunder",
+     "opp": "TOR",
+     "line": -5.5,
+     "price": -102,
+     "p_model": 0.5366,
+     "edge": 0.0317,
+     "w": 0.35,
+     "model_line": -8.7,
+     "fair_line": -6.6,
+     "units": 1.0,
+     "locked_at": "2026-12-13T10:00:22.147303-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 222.5,
+     "model": 225.1,
+     "fair": 223.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910100": {
+   "spread": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -2.9,
+     "fair": -2.0,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 218.5,
+     "model": 218.2,
+     "fair": 218.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910101": {
+   "spread": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 10.5,
+     "model": 12.2,
+     "fair": 11.1,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 226.5,
+     "model": 234.5,
+     "fair": 229.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910102": {
+   "spread": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.5,
+     "model": -10.0,
+     "fair": -8.4,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 220.5,
+     "model": 218.9,
+     "fair": 219.9,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401910103": {
+   "spread": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 4.5,
+     "model": 2.5,
+     "fair": 3.8,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-13T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 231.5,
+     "model": 230.3,
+     "fair": 231.1,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
