@@ -88,14 +88,14 @@
   "nv": 1
  },
  "nba|401910099|sp": {
-  "line": -4.5,
-  "price": -103,
-  "other": -118,
+  "line": -3.5,
+  "price": -115,
+  "other": -105,
   "final": false,
-  "q_close": 0.4507,
-  "clv": -0.0542,
-  "line_move": -1.0,
-  "clv_ev": -0.1074,
+  "q_close": 0.4445,
+  "clv": -0.0604,
+  "line_move": -2.0,
+  "clv_ev": -0.1197,
   "nv": 1
  }
 }
