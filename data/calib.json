@@ -5016,6 +5016,18 @@
     "model": -19.5,
     "close": -21.5,
     "final": false
+   },
+   "401921163": {
+    "open": -6.5,
+    "model": -5.8,
+    "close": -6.5,
+    "final": false
+   },
+   "401911528": {
+    "open": -4.5,
+    "model": -5.7,
+    "close": -4.5,
+    "final": false
    }
   },
   "total": {

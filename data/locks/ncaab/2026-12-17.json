@@ -206,6 +206,17 @@
      "w": 0.15
     },
     "bet": null
+   },
+   "spread": {
+    "locked_at": "2026-12-17T07:00-05:00",
+    "late": true,
+    "snap": {
+     "line": -6.5,
+     "model": -5.8,
+     "fair": -6.4,
+     "w": 0.15
+    },
+    "bet": null
    }
   },
   "401924957": {
@@ -264,6 +275,17 @@
      "line": 146.5,
      "model": 146.7,
      "fair": 146.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "spread": {
+    "locked_at": "2026-12-17T07:00-05:00",
+    "late": true,
+    "snap": {
+     "line": -4.5,
+     "model": -5.7,
+     "fair": -4.7,
      "w": 0.15
     },
     "bet": null
