@@ -6833,7 +6833,8 @@
  },
  "nba|401910135": {
   "tv": [
-   "MNMT"
+   "MNMT",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -6853,7 +6854,8 @@
  },
  "nba|401910137": {
   "tv": [
-   "DAZN (YES)"
+   "DAZN (YES)",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -6866,7 +6868,8 @@
  },
  "nba|401910140": {
   "tv": [
-   "DAZN MEM"
+   "DAZN MEM",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -6896,7 +6899,8 @@
  },
  "nba|401910144": {
   "tv": [
-   "DAZN SAS"
+   "DAZN SAS",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -7163,14 +7167,16 @@
  "nba|401910145": {
   "tv": [
    "KUNP 16",
-   "BlazerVision"
+   "BlazerVision",
+   "NBA League Pass"
   ],
   "d": "2026-12-19"
  },
  "nba|401910147": {
   "tv": [
    "KFAA-TV",
-   "MavsTV"
+   "MavsTV",
+   "NBA League Pass"
   ],
   "d": "2026-12-19"
  },
@@ -7720,5 +7726,11 @@
    "NBA League Pass"
   ],
   "d": "2026-12-18"
+ },
+ "nba|401910146": {
+  "tv": [
+   "NBA League Pass"
+  ],
+  "d": "2026-12-19"
  }
 }
