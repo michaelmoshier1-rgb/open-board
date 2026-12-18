@@ -6826,7 +6826,8 @@
  "nba|401910133": {
   "tv": [
    "KSBI",
-   "Thunder App"
+   "Thunder App",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -6845,7 +6846,8 @@
  "nba|401910136": {
   "tv": [
    "KJZZ-TV",
-   "Jazz+"
+   "Jazz+",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -6857,7 +6859,8 @@
  },
  "nba|401910134": {
   "tv": [
-   "ClipperVision"
+   "ClipperVision",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -6878,14 +6881,16 @@
  "nba|401910142": {
   "tv": [
    "Spectrum Sports Net",
-   "Spectrum Sports Net +"
+   "Spectrum Sports Net +",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
  "nba|401910143": {
   "tv": [
    "GCSEN",
-   "Pelicans.com"
+   "Pelicans.com",
+   "NBA League Pass"
   ],
   "d": "2026-12-18"
  },
@@ -7709,5 +7714,11 @@
    "ESPN+"
   ],
   "d": "2026-12-19"
+ },
+ "nba|401910138": {
+  "tv": [
+   "NBA League Pass"
+  ],
+  "d": "2026-12-18"
  }
 }
