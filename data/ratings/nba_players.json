@@ -338,13 +338,21 @@
    "gs": 13.0,
    "value": 2.82
   },
-  "4395651": {
-   "name": "Coby White",
-   "team": "30",
-   "gp": 18,
-   "mpg": 25.7,
-   "gs": 11.4,
-   "value": 2.16
+  "4397002": {
+   "name": "Ayo Dosunmu",
+   "team": "16",
+   "gp": 29,
+   "mpg": 33.3,
+   "gs": 13.7,
+   "value": 3.07
+  },
+  "4251": {
+   "name": "Paul George",
+   "team": "2",
+   "gp": 22,
+   "mpg": 29.9,
+   "gs": 13.0,
+   "value": 2.82
   },
   "4845367": {
    "name": "Stephon Castle",
@@ -2802,6 +2810,14 @@
    "gs": 4.6,
    "value": 0.0
   },
+  "2583632": {
+   "name": "Royce O'Neale",
+   "team": "30",
+   "gp": 18,
+   "mpg": 19.4,
+   "gs": 3.5,
+   "value": 0.0
+  },
   "2528426": {
    "name": "Jordan Clarkson",
    "team": "18",
@@ -2848,6 +2864,30 @@
    "gp": 9,
    "mpg": 13.3,
    "gs": 2.7,
+   "value": 0.0
+  },
+  "3137259": {
+   "name": "Gabe Vincent",
+   "team": "23",
+   "gp": 9,
+   "mpg": 13.1,
+   "gs": 1.1,
+   "value": 0.0
+  },
+  "4684793": {
+   "name": "Kyle Filipowski",
+   "team": "26",
+   "gp": 20,
+   "mpg": 10.2,
+   "gs": 2.9,
+   "value": 0.0
+  },
+  "5239561": {
+   "name": "Jase Richardson",
+   "team": "19",
+   "gp": 18,
+   "mpg": 14.8,
+   "gs": 3.1,
    "value": 0.0
   },
   "3137259": {
