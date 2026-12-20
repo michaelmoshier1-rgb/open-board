@@ -10,5 +10,11 @@
   "profit": -1.0,
   "final": "CIN 27 - ALA 37",
   "graded_at": "2026-12-18T18:04-05:00"
+ },
+ "ncaaf|401874297|sp": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "BOIS 18 - TEX 44",
+  "graded_at": "2026-12-19T19:30-05:00"
  }
 }
