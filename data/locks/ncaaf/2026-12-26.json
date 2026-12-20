@@ -1,0 +1,150 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-26",
+ "games": {
+  "401874417": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -2.5,
+     "model": -6.7,
+     "fair": -4.0,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 43.5,
+     "model": 46.8,
+     "fair": 44.7,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874418": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 5.5,
+     "model": 3.5,
+     "fair": 4.8,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 51.5,
+     "model": 56.7,
+     "fair": 53.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874419": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -6.5,
+     "model": -1.7,
+     "fair": -4.8,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 47.5,
+     "model": 50.0,
+     "fair": 48.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874420": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.5,
+     "model": -3.1,
+     "fair": 1.2,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874420|sp",
+     "sport": "ncaaf",
+     "game": "401874420",
+     "date": "2026-12-26",
+     "start_et": "2026-12-26T17:30:00-05:00",
+     "matchup": "MRSH @ CMU",
+     "kind": "spread",
+     "side": "home",
+     "team": "CMU",
+     "team_name": "Central Michigan Chippewas",
+     "opp": "MRSH",
+     "line": 3.5,
+     "price": -105,
+     "p_model": 0.5615,
+     "edge": 0.0493,
+     "w": 0.35,
+     "model_line": -3.1,
+     "fair_line": 1.2,
+     "units": 1.0,
+     "locked_at": "2026-12-20T15:00:25.575184-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 47.5,
+     "model": 44.2,
+     "fair": 46.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874422": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.0,
+     "model": -2.8,
+     "fair": -2.9,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 41.5,
+     "model": 51.5,
+     "fair": 45.0,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

@@ -1,0 +1,55 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-28",
+ "games": {
+  "401874423": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -2.5,
+     "model": -3.6,
+     "fair": -2.9,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 49.5,
+     "model": 55.2,
+     "fair": 51.5,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401915453": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -5.5,
+     "model": -2.5,
+     "fair": -4.4,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 51.5,
+     "model": 49.7,
+     "fair": 50.9,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

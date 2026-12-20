@@ -1,0 +1,149 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-23",
+ "games": {
+  "401874412": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.0,
+     "model": 0.4,
+     "fair": 2.1,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 48.5,
+     "model": 50.5,
+     "fair": 49.2,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874413": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -10.0,
+     "model": 0.5,
+     "fair": -6.3,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874413|sp",
+     "sport": "ncaaf",
+     "game": "401874413",
+     "date": "2026-12-23",
+     "start_et": "2026-12-23T17:30:00-05:00",
+     "matchup": "UTSA @ AFA",
+     "kind": "spread",
+     "side": "away",
+     "team": "UTSA",
+     "team_name": "UTSA Roadrunners",
+     "opp": "AFA",
+     "line": 10.0,
+     "price": -112,
+     "p_model": 0.5969,
+     "edge": 0.0686,
+     "w": 0.35,
+     "model_line": -0.5,
+     "fair_line": 6.3,
+     "units": 1.0,
+     "locked_at": "2026-12-20T15:00:25.575184-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 54.5,
+     "model": 54.1,
+     "fair": 54.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401915245": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -6.6,
+     "fair": -3.3,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 64.5,
+     "model": 65.7,
+     "fair": 64.9,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874414": {
+   "spread": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.0,
+     "model": -3.5,
+     "fair": 0.7,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874414|sp",
+     "sport": "ncaaf",
+     "game": "401874414",
+     "date": "2026-12-23",
+     "start_et": "2026-12-23T21:00:00-05:00",
+     "matchup": "LIB @ UNM",
+     "kind": "spread",
+     "side": "home",
+     "team": "UNM",
+     "team_name": "New Mexico Lobos",
+     "opp": "LIB",
+     "line": 3.0,
+     "price": -102,
+     "p_model": 0.5605,
+     "edge": 0.0555,
+     "w": 0.35,
+     "model_line": -3.5,
+     "fair_line": 0.7,
+     "units": 1.0,
+     "locked_at": "2026-12-20T15:00:25.575184-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-20T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 44.5,
+     "model": 47.8,
+     "fair": 45.7,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
