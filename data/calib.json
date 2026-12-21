@@ -784,7 +784,7 @@
    "401910167": {
     "open": -9.5,
     "model": -12.3,
-    "close": -10.5,
+    "close": -9.5,
     "final": false
    },
    "401910168": {
@@ -6461,12 +6461,12 @@
     "open": -32.5,
     "model": -27.3,
     "close": -32.5,
-    "final": false
+    "final": true
    },
    "401917583": {
     "open": -5.5,
     "model": -2.0,
-    "close": 3.5,
+    "close": 4.5,
     "final": false
    },
    "401920408": {
@@ -6659,6 +6659,12 @@
     "open": -8.5,
     "model": -5.4,
     "close": -7.5,
+    "final": false
+   },
+   "401932058": {
+    "open": -3.5,
+    "model": -4.7,
+    "close": -3.5,
     "final": false
    }
   },
@@ -11527,12 +11533,12 @@
     "open": 156.5,
     "model": 152.2,
     "close": 153.5,
-    "final": false
+    "final": true
    },
    "401917583": {
     "open": 167.5,
     "model": 171.9,
-    "close": 167.5,
+    "close": 168.5,
     "final": false
    },
    "401920408": {
@@ -11616,7 +11622,7 @@
    "401920420": {
     "open": 149.5,
     "model": 141.2,
-    "close": 148.5,
+    "close": 147.5,
     "final": false
    },
    "401919038": {
@@ -11725,6 +11731,12 @@
     "open": 139.5,
     "model": 138.7,
     "close": 140.5,
+    "final": false
+   },
+   "401932058": {
+    "open": 142.5,
+    "model": 142.2,
+    "close": 142.5,
     "final": false
    }
   }
@@ -12462,7 +12474,7 @@
    "401873155": {
     "open": 49.5,
     "model": 50.3,
-    "close": 49.5,
+    "close": 48.5,
     "final": false
    }
   }
