@@ -1,0 +1,1738 @@
+{
+ "sport": "ncaab",
+ "date": "2026-12-22",
+ "games": {
+  "401919013": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 9.5,
+     "model": 6.5,
+     "fair": 9.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 150.8,
+     "fair": 151.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401918460": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.5,
+     "model": -4.3,
+     "fair": -7.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 158.5,
+     "model": 153.8,
+     "fair": 157.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911387": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -2.0,
+     "fair": -3.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 161.5,
+     "model": 158.8,
+     "fair": 161.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921807": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -29.5,
+     "model": -25.3,
+     "fair": -28.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 155.5,
+     "model": 157.6,
+     "fair": 155.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401923314": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.5,
+     "model": 0.5,
+     "fair": 3.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 136.5,
+     "model": 134.4,
+     "fair": 136.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921759": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -10.5,
+     "model": -9.7,
+     "fair": -10.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 143.5,
+     "model": 146.9,
+     "fair": 144.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401918965": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -28.5,
+     "model": -24.2,
+     "fair": -27.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 149.9,
+     "fair": 147.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401925778": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -8.5,
+     "model": -9.1,
+     "fair": -8.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 137.5,
+     "model": 139.8,
+     "fair": 137.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921103": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -14.5,
+     "model": -13.8,
+     "fair": -14.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 158.6,
+     "fair": 155.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401918082": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -13.5,
+     "model": -10.4,
+     "fair": -13.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 136.5,
+     "model": 136.0,
+     "fair": 136.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401925635": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -18.5,
+     "model": -18.5,
+     "fair": -18.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 138.5,
+     "model": 139.4,
+     "fair": 138.6,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921040": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -13.5,
+     "model": -12.5,
+     "fair": -13.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 135.5,
+     "model": 135.7,
+     "fair": 135.5,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909769": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -20.5,
+     "model": -17.6,
+     "fair": -20.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 151.5,
+     "fair": 149.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401926139": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -29.5,
+     "model": -27.4,
+     "fair": -29.2,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 152.2,
+     "fair": 154.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401929376": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -27.5,
+     "model": -24.1,
+     "fair": -27.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 148.9,
+     "fair": 149.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401925844": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -25.5,
+     "model": -24.1,
+     "fair": -25.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 131.5,
+     "model": 135.6,
+     "fair": 132.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921823": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -26.5,
+     "model": -20.3,
+     "fair": -25.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 135.5,
+     "model": 136.6,
+     "fair": 135.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401917584": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -8.5,
+     "model": -7.3,
+     "fair": -8.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 146.5,
+     "model": 147.7,
+     "fair": 146.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401916323": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -36.5,
+     "model": -30.5,
+     "fair": -35.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 150.8,
+     "fair": 151.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911317": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 5.5,
+     "model": 3.9,
+     "fair": 5.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 137.5,
+     "model": 136.9,
+     "fair": 137.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909736": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -18.5,
+     "model": -15.9,
+     "fair": -18.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 154.7,
+     "fair": 149.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909724": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -29.5,
+     "model": -24.8,
+     "fair": -28.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 141.5,
+     "model": 144.9,
+     "fair": 142.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401917587": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -2.3,
+     "fair": -1.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 146.5,
+     "model": 154.1,
+     "fair": 147.6,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921813": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -27.5,
+     "model": -21.6,
+     "fair": -26.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 139.5,
+     "model": 141.3,
+     "fair": 139.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401925759": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -27.5,
+     "model": -27.1,
+     "fair": -27.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 154.4,
+     "fair": 149.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909794": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -31.5,
+     "model": -26.4,
+     "fair": -30.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 151.6,
+     "fair": 154.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401925903": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -8.5,
+     "model": -10.4,
+     "fair": -8.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 136.5,
+     "model": 141.4,
+     "fair": 137.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921164": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -15.5,
+     "model": -14.3,
+     "fair": -15.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 142.5,
+     "model": 144.1,
+     "fair": 142.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401919814": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -28.5,
+     "model": -23.7,
+     "fair": -27.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 144.5,
+     "model": 150.3,
+     "fair": 145.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401918063": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -16.5,
+     "model": -13.4,
+     "fair": -16.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 153.5,
+     "model": 156.9,
+     "fair": 154.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401917588": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 6.5,
+     "model": 4.7,
+     "fair": 6.2,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 140.5,
+     "model": 143.0,
+     "fair": 140.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401912219": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -4.8,
+     "fair": -3.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 151.5,
+     "fair": 148.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911833": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -0.9,
+     "fair": -1.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 149.5,
+     "model": 153.6,
+     "fair": 150.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911062": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -6.5,
+     "model": -7.2,
+     "fair": -6.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 144.5,
+     "model": 147.7,
+     "fair": 145.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909704": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -22.5,
+     "model": -14.1,
+     "fair": -21.2,
+     "w": 0.15
+    },
+    "bet": null,
+    "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 157.5,
+     "model": 157.9,
+     "fair": 157.6,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920575": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -3.4,
+     "fair": -1.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 146.5,
+     "model": 138.1,
+     "fair": 145.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401928355": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 7.5,
+     "model": 8.6,
+     "fair": 7.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 144.5,
+     "model": 149.6,
+     "fair": 145.3,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401924740": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": -1.5,
+     "fair": -1.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 145.5,
+     "model": 149.3,
+     "fair": 146.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401922519": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -4.0,
+     "fair": -3.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 145.5,
+     "model": 147.4,
+     "fair": 145.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921751": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -30.5,
+     "model": -26.0,
+     "fair": -29.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 132.5,
+     "model": 131.8,
+     "fair": 132.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920314": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -9.5,
+     "model": -6.6,
+     "fair": -9.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 166.5,
+     "model": 165.3,
+     "fair": 166.3,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920208": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -35.5,
+     "model": -30.4,
+     "fair": -34.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 154.5,
+     "model": 149.7,
+     "fair": 153.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920082": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -17.5,
+     "model": -18.2,
+     "fair": -17.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 133.5,
+     "model": 135.9,
+     "fair": 133.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401919000": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": 0.8,
+     "fair": 1.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 172.5,
+     "model": 170.9,
+     "fair": 172.3,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401917179": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": -2.5,
+     "fair": 0.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 147.6,
+     "fair": 148.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911832": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -3.7,
+     "fair": -3.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 150.5,
+     "model": 154.8,
+     "fair": 151.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911830": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -1.5,
+     "model": 1.1,
+     "fair": -1.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 150.7,
+     "fair": 148.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911064": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -1.7,
+     "fair": -3.2,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 157.5,
+     "model": 157.5,
+     "fair": 157.5,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911063": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -28.5,
+     "model": -24.0,
+     "fair": -27.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 155.5,
+     "model": 153.8,
+     "fair": 155.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909561": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -24.5,
+     "model": -19.2,
+     "fair": -23.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 134.5,
+     "model": 138.0,
+     "fair": 135.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911831": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -13.5,
+     "model": -9.4,
+     "fair": -12.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 178.5,
+     "model": 177.3,
+     "fair": 178.3,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911478": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -8.5,
+     "model": -4.5,
+     "fair": -7.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 159.3,
+     "fair": 152.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920898": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -26.5,
+     "model": -20.5,
+     "fair": -25.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 142.5,
+     "model": 143.7,
+     "fair": 142.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920854": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -10.5,
+     "model": -8.0,
+     "fair": -10.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 143.5,
+     "model": 144.5,
+     "fair": 143.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401919742": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -29.5,
+     "model": -25.8,
+     "fair": -29.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 140.5,
+     "model": 146.3,
+     "fair": 141.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401919054": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -24.5,
+     "model": -20.1,
+     "fair": -23.8,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 158.7,
+     "fair": 150.0,
+     "w": 0.15
+    },
+    "bet": null,
+    "reason": "flag"
+   }
+  },
+  "401918990": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -16.5,
+     "model": -17.7,
+     "fair": -16.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 160.5,
+     "model": 163.3,
+     "fair": 160.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911354": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -27.5,
+     "model": -24.5,
+     "fair": -27.0,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 150.5,
+     "model": 149.6,
+     "fair": 150.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909511": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -36.5,
+     "model": -28.5,
+     "fair": -35.3,
+     "w": 0.15
+    },
+    "bet": null,
+    "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 140.5,
+     "model": 139.8,
+     "fair": 140.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920804": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -31.5,
+     "model": -24.6,
+     "fair": -30.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 146.5,
+     "model": 146.7,
+     "fair": 146.5,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920574": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -0.5,
+     "fair": -3.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 159.5,
+     "model": 156.1,
+     "fair": 159.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401906813": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -2.5,
+     "model": -2.1,
+     "fair": -2.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 147.5,
+     "model": 148.9,
+     "fair": 147.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401922520": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -9.5,
+     "model": -9.7,
+     "fair": -9.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 153.7,
+     "fair": 149.3,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921762": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -16.5,
+     "model": -9.2,
+     "fair": -15.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 149.3,
+     "fair": 148.6,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921745": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -27.5,
+     "model": -24.5,
+     "fair": -27.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 160.5,
+     "model": 158.9,
+     "fair": 160.3,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401917585": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -18.5,
+     "model": -17.4,
+     "fair": -18.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 141.5,
+     "model": 147.8,
+     "fair": 142.4,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401926775": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -22.5,
+     "model": -18.5,
+     "fair": -21.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 148.5,
+     "model": 146.1,
+     "fair": 148.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920725": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 4.5,
+     "model": 3.0,
+     "fair": 4.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 151.5,
+     "model": 154.3,
+     "fair": 151.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920303": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -5.5,
+     "model": -5.6,
+     "fair": -5.5,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 166.5,
+     "model": 167.7,
+     "fair": 166.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401920127": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -11.5,
+     "model": -12.4,
+     "fair": -11.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 163.5,
+     "model": 158.2,
+     "fair": 162.7,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401917586": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 2.5,
+     "model": 1.6,
+     "fair": 2.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 144.5,
+     "model": 141.0,
+     "fair": 144.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401911529": {
+   "spread": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -15.5,
+     "model": -13.0,
+     "fair": -15.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 142.5,
+     "model": 139.3,
+     "fair": 142.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
