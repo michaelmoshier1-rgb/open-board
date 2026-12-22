@@ -1756,6 +1756,54 @@
     },
     "bet": null
    }
+  },
+  "401916295": {
+   "spread": {
+    "locked_at": "2026-12-21T23:45-05:00",
+    "late": false,
+    "snap": {
+     "line": -35.5,
+     "model": -27.6,
+     "fair": -34.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:45-05:00",
+    "late": false,
+    "snap": {
+     "line": 155.5,
+     "model": 151.4,
+     "fair": 154.9,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401921147": {
+   "spread": {
+    "locked_at": "2026-12-21T23:45-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": -4.8,
+     "fair": 0.6,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-21T23:45-05:00",
+    "late": false,
+    "snap": {
+     "line": 143.5,
+     "model": 147.3,
+     "fair": 144.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
   }
  },
  "rules": 3
