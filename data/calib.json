@@ -7073,7 +7073,7 @@
     "open": -3.5,
     "model": -0.5,
     "close": -4.5,
-    "final": false
+    "final": true
    },
    "401906813": {
     "open": -2.5,
@@ -12601,7 +12601,7 @@
     "open": 159.5,
     "model": 156.1,
     "close": 158.5,
-    "final": false
+    "final": true
    },
    "401906813": {
     "open": 147.5,
@@ -12624,13 +12624,13 @@
    "401921745": {
     "open": 160.5,
     "model": 158.9,
-    "close": 162.5,
+    "close": 161.5,
     "final": false
    },
    "401917585": {
     "open": 141.5,
     "model": 147.8,
-    "close": 140.5,
+    "close": 141.5,
     "final": false
    },
    "401926775": {
