@@ -28,5 +28,11 @@
   "profit": -1.0,
   "final": "UTSA 7 - AFA 31",
   "graded_at": "2026-12-23T20:45-05:00"
+ },
+ "ncaaf|401874414|sp": {
+  "result": "win",
+  "profit": 0.9804,
+  "final": "LIB 20 - UNM 34",
+  "graded_at": "2026-12-24T00:45-05:00"
  }
 }
