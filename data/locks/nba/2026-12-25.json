@@ -1,0 +1,128 @@
+{
+ "sport": "nba",
+ "date": "2026-12-25",
+ "games": {
+  "401909097": {
+   "spread": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 5.5,
+     "model": 4.0,
+     "fair": 5.3,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 213.5,
+     "model": 211.8,
+     "fair": 213.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909098": {
+   "spread": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -6.5,
+     "model": -8.0,
+     "fair": -6.7,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 226.5,
+     "model": 230.3,
+     "fair": 227.1,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909099": {
+   "spread": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": 1.0,
+     "fair": 1.4,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 219.5,
+     "model": 222.7,
+     "fair": 220.0,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909100": {
+   "spread": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -4.5,
+     "model": 0.3,
+     "fair": -3.8,
+     "w": 0.15
+    },
+    "bet": null,
+    "reason": "flag"
+   },
+   "total": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 223.5,
+     "model": 221.2,
+     "fair": 223.2,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  },
+  "401909101": {
+   "spread": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 4.5,
+     "model": 2.1,
+     "fair": 4.1,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-25T10:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 234.5,
+     "model": 227.8,
+     "fair": 233.5,
+     "w": 0.15
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
