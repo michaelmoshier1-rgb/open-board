@@ -13319,7 +13319,7 @@
     "open": -4.5,
     "model": -5.0,
     "close": -3.5,
-    "final": false
+    "final": true
    },
    "401873142": {
     "open": 3.0,
@@ -13687,7 +13687,7 @@
     "open": 47.5,
     "model": 49.8,
     "close": 47.5,
-    "final": false
+    "final": true
    },
    "401873142": {
     "open": 49.5,
