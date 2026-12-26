@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "players": {
   "3945274": {
    "name": "Luka Doncic",
@@ -13,34 +13,34 @@
   "5104157": {
    "name": "Victor Wembanyama",
    "team": "24",
-   "gp": 29,
-   "mpg": 31.8,
-   "gs": 27.6,
+   "gp": 30,
+   "mpg": 31.9,
+   "gs": 27.7,
    "value": 8.0
   },
   "4278073": {
    "name": "Shai Gilgeous-Alexander",
    "team": "25",
-   "gp": 29,
-   "mpg": 34.4,
-   "gs": 21.7,
-   "value": 6.27
+   "gp": 30,
+   "mpg": 34.5,
+   "gs": 22.1,
+   "value": 6.43
   },
   "4065648": {
    "name": "Jayson Tatum",
    "team": "2",
-   "gp": 27,
-   "mpg": 35.3,
-   "gs": 20.6,
-   "value": 5.83
+   "gp": 28,
+   "mpg": 35.1,
+   "gs": 20.9,
+   "value": 5.95
   },
   "3032977": {
    "name": "Giannis Antetokounmpo",
    "team": "14",
-   "gp": 28,
-   "mpg": 32.0,
-   "gs": 23.7,
-   "value": 7.1
+   "gp": 29,
+   "mpg": 31.8,
+   "gs": 23.4,
+   "value": 6.98
   },
   "5041939": {
    "name": "Cooper Flagg",
@@ -61,26 +61,26 @@
   "3936299": {
    "name": "Jamal Murray",
    "team": "7",
-   "gp": 27,
-   "mpg": 35.7,
-   "gs": 21.5,
-   "value": 6.18
+   "gp": 28,
+   "mpg": 35.8,
+   "gs": 21.4,
+   "value": 6.17
   },
   "3934672": {
    "name": "Jalen Brunson",
    "team": "18",
-   "gp": 29,
-   "mpg": 35.3,
-   "gs": 17.0,
-   "value": 4.42
+   "gp": 30,
+   "mpg": 35.4,
+   "gs": 17.2,
+   "value": 4.48
   },
   "4066457": {
    "name": "Austin Reaves",
    "team": "13",
-   "gp": 24,
-   "mpg": 36.0,
-   "gs": 18.0,
-   "value": 4.79
+   "gp": 25,
+   "mpg": 35.9,
+   "gs": 17.8,
+   "value": 4.73
   },
   "3908809": {
    "name": "Donovan Mitchell",
@@ -117,10 +117,10 @@
   "4431678": {
    "name": "Tyrese Maxey",
    "team": "20",
-   "gp": 29,
+   "gp": 30,
    "mpg": 35.0,
-   "gs": 18.4,
-   "value": 4.96
+   "gs": 18.5,
+   "value": 5.01
   },
   "4683021": {
    "name": "Deni Avdija",
@@ -133,10 +133,10 @@
   "3112335": {
    "name": "Nikola Jokic",
    "team": "7",
-   "gp": 28,
+   "gp": 29,
    "mpg": 35.9,
-   "gs": 21.8,
-   "value": 6.31
+   "gs": 22.0,
+   "value": 6.38
   },
   "4871144": {
    "name": "Alperen Sengun",
@@ -181,10 +181,10 @@
   "3136195": {
    "name": "Karl-Anthony Towns",
    "team": "18",
-   "gp": 28,
+   "gp": 29,
    "mpg": 33.1,
-   "gs": 19.1,
-   "value": 5.25
+   "gs": 18.9,
+   "value": 5.17
   },
   "4395725": {
    "name": "Tyler Herro",
@@ -234,14 +234,6 @@
    "gs": 15.6,
    "value": 3.84
   },
-  "4066261": {
-   "name": "Bam Adebayo",
-   "team": "14",
-   "gp": 30,
-   "mpg": 33.3,
-   "gs": 17.6,
-   "value": 4.65
-  },
   "4433287": {
    "name": "Brandon Miller",
    "team": "30",
@@ -257,14 +249,6 @@
    "mpg": 34.1,
    "gs": 13.4,
    "value": 2.98
-  },
-  "5037871": {
-   "name": "Dylan Harper",
-   "team": "24",
-   "gp": 25,
-   "mpg": 30.6,
-   "gs": 15.0,
-   "value": 3.62
   },
   "4278104": {
    "name": "Michael Porter Jr.",
@@ -290,21 +274,21 @@
    "gs": 15.7,
    "value": 3.88
   },
+  "4066261": {
+   "name": "Bam Adebayo",
+   "team": "14",
+   "gp": 31,
+   "mpg": 33.0,
+   "gs": 17.2,
+   "value": 4.47
+  },
   "4432816": {
    "name": "LaMelo Ball",
    "team": "16",
-   "gp": 24,
-   "mpg": 29.7,
-   "gs": 13.0,
-   "value": 2.82
-  },
-  "4251": {
-   "name": "Paul George",
-   "team": "2",
-   "gp": 24,
-   "mpg": 30.5,
-   "gs": 13.2,
-   "value": 2.89
+   "gp": 25,
+   "mpg": 29.9,
+   "gs": 13.1,
+   "value": 2.83
   },
   "4396907": {
    "name": "Darius Garland",
@@ -314,13 +298,29 @@
    "gs": 13.2,
    "value": 2.86
   },
+  "5037871": {
+   "name": "Dylan Harper",
+   "team": "24",
+   "gp": 26,
+   "mpg": 30.8,
+   "gs": 14.4,
+   "value": 3.37
+  },
+  "4251": {
+   "name": "Paul George",
+   "team": "2",
+   "gp": 25,
+   "mpg": 30.3,
+   "gs": 12.7,
+   "value": 2.7
+  },
   "5175737": {
    "name": "Yaxel Lendeborg",
    "team": "9",
-   "gp": 30,
-   "mpg": 32.0,
-   "gs": 13.2,
-   "value": 2.9
+   "gp": 31,
+   "mpg": 32.1,
+   "gs": 13.3,
+   "value": 2.93
   },
   "4395651": {
    "name": "Coby White",
@@ -330,10 +330,18 @@
    "gs": 11.7,
    "value": 2.27
   },
+  "1966": {
+   "name": "LeBron James",
+   "team": "20",
+   "gp": 24,
+   "mpg": 32.8,
+   "gs": 16.4,
+   "value": 4.14
+  },
   "4397002": {
    "name": "Ayo Dosunmu",
    "team": "16",
-   "gp": 31,
+   "gp": 32,
    "mpg": 33.2,
    "gs": 13.1,
    "value": 2.85
@@ -345,22 +353,6 @@
    "mpg": 29.5,
    "gs": 14.1,
    "value": 3.23
-  },
-  "4845367": {
-   "name": "Stephon Castle",
-   "team": "24",
-   "gp": 31,
-   "mpg": 31.5,
-   "gs": 14.4,
-   "value": 3.37
-  },
-  "1966": {
-   "name": "LeBron James",
-   "team": "20",
-   "gp": 23,
-   "mpg": 32.9,
-   "gs": 16.1,
-   "value": 4.02
   },
   "4395724": {
    "name": "Immanuel Quickley",
@@ -378,6 +370,14 @@
    "gs": 12.6,
    "value": 2.63
   },
+  "4845367": {
+   "name": "Stephon Castle",
+   "team": "24",
+   "gp": 32,
+   "mpg": 31.7,
+   "gs": 14.0,
+   "value": 3.19
+  },
   "3155526": {
    "name": "Dillon Brooks",
    "team": "21",
@@ -394,14 +394,6 @@
    "gs": 15.0,
    "value": 3.6
   },
-  "4709138": {
-   "name": "Brandin Podziemski",
-   "team": "9",
-   "gp": 28,
-   "mpg": 33.2,
-   "gs": 13.8,
-   "value": 3.1
-  },
   "4396971": {
    "name": "Naz Reid",
    "team": "30",
@@ -409,6 +401,22 @@
    "mpg": 33.3,
    "gs": 10.3,
    "value": 1.74
+  },
+  "4709138": {
+   "name": "Brandin Podziemski",
+   "team": "9",
+   "gp": 29,
+   "mpg": 33.2,
+   "gs": 13.8,
+   "value": 3.12
+  },
+  "4431671": {
+   "name": "Jaden McDaniels",
+   "team": "16",
+   "gp": 31,
+   "mpg": 34.5,
+   "gs": 13.6,
+   "value": 3.04
   },
   "4900671": {
    "name": "Ajay Mitchell",
@@ -426,14 +434,6 @@
    "gs": 11.7,
    "value": 2.26
   },
-  "4431671": {
-   "name": "Jaden McDaniels",
-   "team": "16",
-   "gp": 30,
-   "mpg": 34.4,
-   "gs": 13.5,
-   "value": 3.01
-  },
   "4684740": {
    "name": "Amen Thompson",
    "team": "10",
@@ -442,13 +442,21 @@
    "gs": 14.2,
    "value": 3.27
   },
+  "4683778": {
+   "name": "Jared McCain",
+   "team": "25",
+   "gp": 31,
+   "mpg": 29.0,
+   "gs": 10.2,
+   "value": 1.69
+  },
   "3934719": {
    "name": "OG Anunoby",
    "team": "18",
-   "gp": 24,
-   "mpg": 33.4,
-   "gs": 11.6,
-   "value": 2.24
+   "gp": 25,
+   "mpg": 33.5,
+   "gs": 11.3,
+   "value": 2.11
   },
   "4711294": {
    "name": "Matas Buzelis",
@@ -466,14 +474,6 @@
    "gs": 11.0,
    "value": 2.01
   },
-  "4683778": {
-   "name": "Jared McCain",
-   "team": "25",
-   "gp": 30,
-   "mpg": 28.9,
-   "gs": 9.8,
-   "value": 1.5
-  },
   "3157465": {
    "name": "Duncan Robinson",
    "team": "8",
@@ -481,14 +481,6 @@
    "mpg": 29.8,
    "gs": 10.9,
    "value": 1.98
-  },
-  "4278053": {
-   "name": "Davion Mitchell",
-   "team": "14",
-   "gp": 29,
-   "mpg": 35.1,
-   "gs": 14.1,
-   "value": 3.23
   },
   "5107199": {
    "name": "Daniss Jenkins",
@@ -521,6 +513,14 @@
    "mpg": 31.6,
    "gs": 12.0,
    "value": 2.42
+  },
+  "4278053": {
+   "name": "Davion Mitchell",
+   "team": "14",
+   "gp": 30,
+   "mpg": 34.6,
+   "gs": 13.6,
+   "value": 3.05
   },
   "4431680": {
    "name": "Onyeka Okongwu",
@@ -569,14 +569,6 @@
    "mpg": 32.3,
    "gs": 10.0,
    "value": 1.6
-  },
-  "6475": {
-   "name": "Klay Thompson",
-   "team": "14",
-   "gp": 29,
-   "mpg": 24.8,
-   "gs": 9.9,
-   "value": 1.56
   },
   "3155942": {
    "name": "Domantas Sabonis",
@@ -642,6 +634,30 @@
    "gs": 9.5,
    "value": 1.42
   },
+  "3078576": {
+   "name": "Derrick White",
+   "team": "2",
+   "gp": 29,
+   "mpg": 30.4,
+   "gs": 11.8,
+   "value": 2.31
+  },
+  "6475": {
+   "name": "Klay Thompson",
+   "team": "14",
+   "gp": 30,
+   "mpg": 24.6,
+   "gs": 9.5,
+   "value": 1.4
+  },
+  "4066354": {
+   "name": "Payton Pritchard",
+   "team": "2",
+   "gp": 28,
+   "mpg": 28.5,
+   "gs": 9.9,
+   "value": 1.56
+  },
   "4432847": {
    "name": "Terrence Shannon Jr.",
    "team": "16",
@@ -674,22 +690,6 @@
    "gs": 11.1,
    "value": 2.03
   },
-  "3078576": {
-   "name": "Derrick White",
-   "team": "2",
-   "gp": 28,
-   "mpg": 30.6,
-   "gs": 11.6,
-   "value": 2.23
-  },
-  "4066354": {
-   "name": "Payton Pritchard",
-   "team": "2",
-   "gp": 27,
-   "mpg": 28.6,
-   "gs": 9.7,
-   "value": 1.47
-  },
   "4396909": {
    "name": "Aaron Nesmith",
    "team": "11",
@@ -705,6 +705,14 @@
    "mpg": 28.8,
    "gs": 10.1,
    "value": 1.62
+  },
+  "5124612": {
+   "name": "VJ Edgecombe",
+   "team": "20",
+   "gp": 30,
+   "mpg": 34.1,
+   "gs": 11.6,
+   "value": 2.24
   },
   "4712849": {
    "name": "Anthony Black",
@@ -737,14 +745,6 @@
    "mpg": 32.5,
    "gs": 10.6,
    "value": 1.83
-  },
-  "5124612": {
-   "name": "VJ Edgecombe",
-   "team": "20",
-   "gp": 29,
-   "mpg": 34.2,
-   "gs": 11.2,
-   "value": 2.1
   },
   "3133603": {
    "name": "Kelly Oubre Jr.",
@@ -786,6 +786,14 @@
    "gs": 8.9,
    "value": 1.16
   },
+  "4397014": {
+   "name": "Quentin Grimes",
+   "team": "13",
+   "gp": 29,
+   "mpg": 29.1,
+   "gs": 9.4,
+   "value": 1.35
+  },
   "4592492": {
    "name": "Bones Hyland",
    "team": "16",
@@ -802,22 +810,6 @@
    "gs": 11.3,
    "value": 2.11
   },
-  "4433136": {
-   "name": "Walker Kessler",
-   "team": "13",
-   "gp": 29,
-   "mpg": 31.8,
-   "gs": 13.5,
-   "value": 3.01
-  },
-  "4397014": {
-   "name": "Quentin Grimes",
-   "team": "13",
-   "gp": 28,
-   "mpg": 29.0,
-   "gs": 9.3,
-   "value": 1.33
-  },
   "5082206": {
    "name": "Brayden Burries",
    "team": "15",
@@ -829,10 +821,10 @@
   "4431767": {
    "name": "Christian Braun",
    "team": "7",
-   "gp": 27,
-   "mpg": 32.0,
+   "gp": 28,
+   "mpg": 31.9,
    "gs": 10.2,
-   "value": 1.7
+   "value": 1.66
   },
   "2991230": {
    "name": "Fred VanVleet",
@@ -842,6 +834,22 @@
    "gs": 11.2,
    "value": 2.08
   },
+  "4433136": {
+   "name": "Walker Kessler",
+   "team": "13",
+   "gp": 30,
+   "mpg": 31.7,
+   "gs": 13.3,
+   "value": 2.94
+  },
+  "3138196": {
+   "name": "Cameron Johnson",
+   "team": "7",
+   "gp": 26,
+   "mpg": 27.7,
+   "gs": 9.5,
+   "value": 1.42
+  },
   "5105839": {
    "name": "Brice Sensabaugh",
    "team": "26",
@@ -850,21 +858,13 @@
    "gs": 8.4,
    "value": 0.98
   },
-  "3138196": {
-   "name": "Cameron Johnson",
-   "team": "7",
-   "gp": 25,
-   "mpg": 27.4,
-   "gs": 9.4,
-   "value": 1.36
-  },
   "4395630": {
    "name": "Devin Vassell",
    "team": "24",
-   "gp": 29,
-   "mpg": 31.4,
+   "gp": 30,
+   "mpg": 31.6,
    "gs": 10.5,
-   "value": 1.81
+   "value": 1.79
   },
   "4277847": {
    "name": "Wendell Carter Jr.",
@@ -890,21 +890,13 @@
    "gs": 9.1,
    "value": 1.26
   },
-  "3147657": {
-   "name": "Mikal Bridges",
-   "team": "18",
-   "gp": 30,
-   "mpg": 30.2,
-   "gs": 9.1,
-   "value": 1.25
-  },
   "5174983": {
    "name": "Aday Mara",
    "team": "25",
-   "gp": 25,
+   "gp": 26,
    "mpg": 24.2,
    "gs": 11.0,
-   "value": 2.0
+   "value": 2.02
   },
   "4683678": {
    "name": "Scoot Henderson",
@@ -929,6 +921,14 @@
    "mpg": 22.7,
    "gs": 6.7,
    "value": 0.27
+  },
+  "3147657": {
+   "name": "Mikal Bridges",
+   "team": "18",
+   "gp": 31,
+   "mpg": 30.5,
+   "gs": 8.7,
+   "value": 1.09
   },
   "5093267": {
    "name": "Collin Murray-Boyles",
@@ -994,13 +994,13 @@
    "gs": 9.4,
    "value": 1.34
   },
-  "4601025": {
-   "name": "Pelle Larsson",
-   "team": "14",
-   "gp": 26,
-   "mpg": 27.9,
-   "gs": 9.0,
-   "value": 1.19
+  "4397424": {
+   "name": "Neemias Queta",
+   "team": "2",
+   "gp": 28,
+   "mpg": 23.7,
+   "gs": 9.8,
+   "value": 1.51
   },
   "4684272": {
    "name": "Ja'Kobe Walter",
@@ -1018,14 +1018,6 @@
    "gs": 11.5,
    "value": 2.21
   },
-  "4397424": {
-   "name": "Neemias Queta",
-   "team": "2",
-   "gp": 27,
-   "mpg": 23.6,
-   "gs": 9.5,
-   "value": 1.41
-  },
   "4278562": {
    "name": "Paul Reed",
    "team": "8",
@@ -1034,21 +1026,29 @@
    "gs": 9.8,
    "value": 1.53
   },
+  "4601025": {
+   "name": "Pelle Larsson",
+   "team": "14",
+   "gp": 27,
+   "mpg": 27.6,
+   "gs": 8.7,
+   "value": 1.1
+  },
   "4397040": {
    "name": "Brandon Williams",
    "team": "9",
-   "gp": 23,
-   "mpg": 15.9,
+   "gp": 24,
+   "mpg": 16.0,
    "gs": 7.6,
-   "value": 0.63
+   "value": 0.65
   },
   "3936099": {
    "name": "Derrick Jones Jr.",
    "team": "7",
-   "gp": 27,
-   "mpg": 27.0,
-   "gs": 9.4,
-   "value": 1.35
+   "gp": 28,
+   "mpg": 27.2,
+   "gs": 9.3,
+   "value": 1.33
   },
   "4433192": {
    "name": "Tari Eason",
@@ -1057,14 +1057,6 @@
    "mpg": 24.2,
    "gs": 9.1,
    "value": 1.24
-  },
-  "4592479": {
-   "name": "Julian Champagnie",
-   "team": "24",
-   "gp": 32,
-   "mpg": 28.7,
-   "gs": 8.4,
-   "value": 0.97
   },
   "2990984": {
    "name": "Buddy Hield",
@@ -1081,6 +1073,14 @@
    "mpg": 26.0,
    "gs": 9.3,
    "value": 1.32
+  },
+  "4592479": {
+   "name": "Julian Champagnie",
+   "team": "24",
+   "gp": 33,
+   "mpg": 28.9,
+   "gs": 8.4,
+   "value": 0.94
   },
   "4278049": {
    "name": "Daniel Gafford",
@@ -1146,6 +1146,14 @@
    "gs": 7.9,
    "value": 0.75
   },
+  "4277811": {
+   "name": "Collin Sexton",
+   "team": "13",
+   "gp": 30,
+   "mpg": 17.3,
+   "gs": 6.3,
+   "value": 0.13
+  },
   "4431679": {
    "name": "Precious Achiuwa",
    "team": "23",
@@ -1169,14 +1177,6 @@
    "mpg": 25.2,
    "gs": 7.4,
    "value": 0.56
-  },
-  "4277811": {
-   "name": "Collin Sexton",
-   "team": "13",
-   "gp": 29,
-   "mpg": 17.2,
-   "gs": 6.2,
-   "value": 0.07
   },
   "4066436": {
    "name": "De'Anthony Melton",
@@ -1234,28 +1234,28 @@
    "gs": 7.0,
    "value": 0.39
   },
-  "4397886": {
-   "name": "Charles Bassey",
-   "team": "9",
-   "gp": 28,
-   "mpg": 18.5,
-   "gs": 8.6,
-   "value": 1.05
-  },
   "3032976": {
    "name": "Rudy Gobert",
    "team": "16",
+   "gp": 30,
+   "mpg": 30.9,
+   "gs": 9.4,
+   "value": 1.36
+  },
+  "4397886": {
+   "name": "Charles Bassey",
+   "team": "9",
    "gp": 29,
-   "mpg": 30.8,
-   "gs": 9.5,
-   "value": 1.4
+   "mpg": 18.1,
+   "gs": 8.3,
+   "value": 0.92
   },
   "4351851": {
    "name": "Anfernee Simons",
    "team": "20",
-   "gp": 30,
-   "mpg": 21.7,
-   "gs": 5.7,
+   "gp": 31,
+   "mpg": 21.6,
+   "gs": 5.8,
    "value": 0.0
   },
   "4592829": {
@@ -1290,14 +1290,6 @@
    "gs": 10.3,
    "value": 1.71
   },
-  "3133626": {
-   "name": "Kenrich Williams",
-   "team": "25",
-   "gp": 30,
-   "mpg": 23.2,
-   "gs": 7.4,
-   "value": 0.57
-  },
   "4711272": {
    "name": "Reed Sheppard",
    "team": "10",
@@ -1330,21 +1322,21 @@
    "gs": 7.2,
    "value": 0.47
   },
-  "4433137": {
-   "name": "Ziaire Williams",
-   "team": "13",
-   "gp": 27,
-   "mpg": 22.1,
-   "gs": 7.1,
-   "value": 0.44
+  "4997536": {
+   "name": "Gui Santos",
+   "team": "9",
+   "gp": 28,
+   "mpg": 21.1,
+   "gs": 6.9,
+   "value": 0.37
   },
-  "5241364": {
-   "name": "Bennett Stirtz",
+  "3133626": {
+   "name": "Kenrich Williams",
    "team": "25",
-   "gp": 30,
-   "mpg": 20.6,
-   "gs": 7.0,
-   "value": 0.39
+   "gp": 31,
+   "mpg": 23.4,
+   "gs": 7.2,
+   "value": 0.49
   },
   "3150844": {
    "name": "Moritz Wagner",
@@ -1354,13 +1346,37 @@
    "gs": 6.7,
    "value": 0.27
   },
+  "4433137": {
+   "name": "Ziaire Williams",
+   "team": "13",
+   "gp": 28,
+   "mpg": 22.0,
+   "gs": 6.8,
+   "value": 0.32
+  },
   "4222252": {
    "name": "Isaiah Hartenstein",
    "team": "25",
-   "gp": 28,
-   "mpg": 27.2,
+   "gp": 29,
+   "mpg": 27.4,
    "gs": 10.0,
-   "value": 1.59
+   "value": 1.58
+  },
+  "3062679": {
+   "name": "Josh Hart",
+   "team": "18",
+   "gp": 26,
+   "mpg": 31.9,
+   "gs": 8.3,
+   "value": 0.92
+  },
+  "5241364": {
+   "name": "Bennett Stirtz",
+   "team": "25",
+   "gp": 31,
+   "mpg": 20.5,
+   "gs": 6.7,
+   "value": 0.28
   },
   "4065778": {
    "name": "Max Strus",
@@ -1378,14 +1394,6 @@
    "gs": 7.2,
    "value": 0.47
   },
-  "4997536": {
-   "name": "Gui Santos",
-   "team": "9",
-   "gp": 27,
-   "mpg": 20.8,
-   "gs": 6.7,
-   "value": 0.27
-  },
   "4395723": {
    "name": "Keldon Johnson",
    "team": "24",
@@ -1397,26 +1405,10 @@
   "3059319": {
    "name": "Andrew Wiggins",
    "team": "14",
-   "gp": 28,
-   "mpg": 23.5,
+   "gp": 29,
+   "mpg": 23.6,
    "gs": 6.1,
-   "value": 0.04
-  },
-  "5107157": {
-   "name": "Ryan Conwell",
-   "team": "14",
-   "gp": 28,
-   "mpg": 19.8,
-   "gs": 5.3,
-   "value": 0.0
-  },
-  "3062679": {
-   "name": "Josh Hart",
-   "team": "18",
-   "gp": 25,
-   "mpg": 31.9,
-   "gs": 8.1,
-   "value": 0.85
+   "value": 0.05
   },
   "5238230": {
    "name": "Tre Johnson",
@@ -1426,21 +1418,13 @@
    "gs": 4.0,
    "value": 0.0
   },
-  "4065804": {
-   "name": "Sam Hauser",
-   "team": "2",
-   "gp": 30,
-   "mpg": 21.1,
-   "gs": 6.7,
-   "value": 0.26
-  },
-  "4278580": {
-   "name": "Sandro Mamukelashvili",
-   "team": "13",
-   "gp": 30,
-   "mpg": 20.2,
-   "gs": 6.3,
-   "value": 0.11
+  "5107157": {
+   "name": "Ryan Conwell",
+   "team": "14",
+   "gp": 29,
+   "mpg": 19.8,
+   "gs": 5.2,
+   "value": 0.0
   },
   "4432241": {
    "name": "Jamal Shead",
@@ -1458,6 +1442,14 @@
    "gs": 6.3,
    "value": 0.13
   },
+  "4278580": {
+   "name": "Sandro Mamukelashvili",
+   "team": "13",
+   "gp": 31,
+   "mpg": 20.0,
+   "gs": 6.2,
+   "value": 0.08
+  },
   "4684806": {
    "name": "Taylor Hendricks",
    "team": "29",
@@ -1465,6 +1457,14 @@
    "mpg": 17.4,
    "gs": 5.9,
    "value": 0.0
+  },
+  "4065804": {
+   "name": "Sam Hauser",
+   "team": "2",
+   "gp": 31,
+   "mpg": 20.9,
+   "gs": 6.5,
+   "value": 0.2
   },
   "4066262": {
    "name": "Malik Monk",
@@ -1538,6 +1538,14 @@
    "gs": 5.0,
    "value": 0.0
   },
+  "3136196": {
+   "name": "Trey Lyles",
+   "team": "16",
+   "gp": 32,
+   "mpg": 20.7,
+   "gs": 6.3,
+   "value": 0.11
+  },
   "4873153": {
    "name": "Morez Johnson Jr.",
    "team": "6",
@@ -1546,13 +1554,13 @@
    "gs": 5.6,
    "value": 0.0
   },
-  "3136196": {
-   "name": "Trey Lyles",
-   "team": "16",
+  "3064482": {
+   "name": "Bobby Portis",
+   "team": "14",
    "gp": 31,
-   "mpg": 20.5,
-   "gs": 6.2,
-   "value": 0.08
+   "mpg": 18.4,
+   "gs": 5.3,
+   "value": 0.0
   },
   "4896372": {
    "name": "Walter Clayton Jr.",
@@ -1560,14 +1568,6 @@
    "gp": 28,
    "mpg": 16.2,
    "gs": 5.5,
-   "value": 0.0
-  },
-  "3064482": {
-   "name": "Bobby Portis",
-   "team": "14",
-   "gp": 30,
-   "mpg": 18.4,
-   "gs": 5.3,
    "value": 0.0
   },
   "4432170": {
@@ -1586,6 +1586,14 @@
    "gs": 5.1,
    "value": 0.0
   },
+  "4593841": {
+   "name": "Baylor Scheierman",
+   "team": "2",
+   "gp": 30,
+   "mpg": 19.8,
+   "gs": 5.9,
+   "value": 0.0
+  },
   "5060701": {
    "name": "Christian Anderson",
    "team": "30",
@@ -1602,14 +1610,6 @@
    "gs": 5.0,
    "value": 0.0
   },
-  "4592691": {
-   "name": "Jake LaRavia",
-   "team": "13",
-   "gp": 29,
-   "mpg": 26.4,
-   "gs": 6.2,
-   "value": 0.07
-  },
   "5164559": {
    "name": "Nate Ament",
    "team": "15",
@@ -1618,13 +1618,13 @@
    "gs": 4.2,
    "value": 0.0
   },
-  "4593841": {
-   "name": "Baylor Scheierman",
-   "team": "2",
-   "gp": 29,
-   "mpg": 19.9,
-   "gs": 5.7,
-   "value": 0.0
+  "4592691": {
+   "name": "Jake LaRavia",
+   "team": "13",
+   "gp": 30,
+   "mpg": 26.5,
+   "gs": 6.0,
+   "value": 0.01
   },
   "3133602": {
    "name": "Svi Mykhailiuk",
@@ -1666,6 +1666,14 @@
    "gs": 5.3,
    "value": 0.0
   },
+  "3907498": {
+   "name": "Matisse Thybulle",
+   "team": "13",
+   "gp": 30,
+   "mpg": 23.4,
+   "gs": 6.5,
+   "value": 0.21
+  },
   "4431687": {
    "name": "Patrick Williams",
    "team": "4",
@@ -1698,19 +1706,11 @@
    "gs": 4.9,
    "value": 0.0
   },
-  "3907498": {
-   "name": "Matisse Thybulle",
-   "team": "13",
-   "gp": 29,
-   "mpg": 23.3,
-   "gs": 6.4,
-   "value": 0.14
-  },
   "2990969": {
    "name": "Georges Niang",
    "team": "9",
-   "gp": 30,
-   "mpg": 17.9,
+   "gp": 31,
+   "mpg": 17.7,
    "gs": 3.3,
    "value": 0.0
   },
@@ -1722,20 +1722,12 @@
    "gs": 4.5,
    "value": 0.0
   },
-  "2991139": {
-   "name": "Kris Dunn",
-   "team": "7",
-   "gp": 28,
-   "mpg": 23.1,
-   "gs": 7.2,
-   "value": 0.49
-  },
   "4277848": {
    "name": "Marvin Bagley III",
    "team": "7",
-   "gp": 28,
+   "gp": 29,
    "mpg": 12.9,
-   "gs": 5.0,
+   "gs": 5.1,
    "value": 0.0
   },
   "5106262": {
@@ -1770,13 +1762,13 @@
    "gs": 4.5,
    "value": 0.0
   },
-  "4897262": {
-   "name": "Will Richard",
-   "team": "9",
-   "gp": 27,
-   "mpg": 18.1,
-   "gs": 4.6,
-   "value": 0.0
+  "2991139": {
+   "name": "Kris Dunn",
+   "team": "7",
+   "gp": 29,
+   "mpg": 23.2,
+   "gs": 7.1,
+   "value": 0.42
   },
   "5242496": {
    "name": "Noa Essengue",
@@ -1786,28 +1778,44 @@
    "gs": 3.5,
    "value": 0.0
   },
-  "2581018": {
-   "name": "Kentavious Caldwell-Pope",
-   "team": "20",
-   "gp": 30,
-   "mpg": 23.7,
-   "gs": 5.1,
-   "value": 0.0
-  },
   "4277951": {
    "name": "Luka Garza",
    "team": "2",
-   "gp": 27,
-   "mpg": 13.3,
+   "gp": 28,
+   "mpg": 13.0,
+   "gs": 4.6,
+   "value": 0.0
+  },
+  "2581018": {
+   "name": "Kentavious Caldwell-Pope",
+   "team": "20",
+   "gp": 31,
+   "mpg": 23.5,
+   "gs": 5.0,
+   "value": 0.0
+  },
+  "4897262": {
+   "name": "Will Richard",
+   "team": "9",
+   "gp": 28,
+   "mpg": 17.9,
+   "gs": 4.5,
+   "value": 0.0
+  },
+  "4683689": {
+   "name": "Jordan Walsh",
+   "team": "2",
+   "gp": 29,
+   "mpg": 15.6,
    "gs": 4.4,
    "value": 0.0
   },
   "4997528": {
    "name": "Nikola Jovic",
    "team": "14",
-   "gp": 21,
-   "mpg": 15.0,
-   "gs": 5.0,
+   "gp": 22,
+   "mpg": 15.2,
+   "gs": 4.9,
    "value": 0.0
   },
   "4348700": {
@@ -1816,14 +1824,6 @@
    "gp": 25,
    "mpg": 18.9,
    "gs": 5.8,
-   "value": 0.0
-  },
-  "4432446": {
-   "name": "Jabari Walker",
-   "team": "20",
-   "gp": 25,
-   "mpg": 14.4,
-   "gs": 4.6,
    "value": 0.0
   },
   "5211176": {
@@ -1842,14 +1842,6 @@
    "gs": 2.7,
    "value": 0.0
   },
-  "4683689": {
-   "name": "Jordan Walsh",
-   "team": "2",
-   "gp": 28,
-   "mpg": 15.4,
-   "gs": 4.2,
-   "value": 0.0
-  },
   "4066211": {
    "name": "Robert Williams III",
    "team": "22",
@@ -1866,13 +1858,13 @@
    "gs": 5.6,
    "value": 0.0
   },
-  "4351852": {
-   "name": "Mitchell Robinson",
-   "team": "2",
-   "gp": 23,
-   "mpg": 19.3,
-   "gs": 6.3,
-   "value": 0.1
+  "4432446": {
+   "name": "Jabari Walker",
+   "team": "20",
+   "gp": 26,
+   "mpg": 14.0,
+   "gs": 4.4,
+   "value": 0.0
   },
   "5279133": {
    "name": "Joan Beringer",
@@ -1882,6 +1874,14 @@
    "gs": 6.5,
    "value": 0.21
   },
+  "4351852": {
+   "name": "Mitchell Robinson",
+   "team": "2",
+   "gp": 24,
+   "mpg": 19.0,
+   "gs": 6.0,
+   "value": 0.0
+  },
   "6478": {
    "name": "Nikola Vucevic",
    "team": "19",
@@ -1890,20 +1890,20 @@
    "gs": 4.6,
    "value": 0.0
   },
-  "3134903": {
-   "name": "Gary Payton II",
-   "team": "9",
-   "gp": 27,
-   "mpg": 14.4,
-   "gs": 3.9,
-   "value": 0.0
-  },
   "4702656": {
    "name": "Alijah Martin",
    "team": "28",
    "gp": 28,
    "mpg": 13.7,
    "gs": 3.7,
+   "value": 0.0
+  },
+  "3134903": {
+   "name": "Gary Payton II",
+   "team": "9",
+   "gp": 28,
+   "mpg": 14.5,
+   "gs": 3.8,
    "value": 0.0
   },
   "4576060": {
@@ -1938,6 +1938,14 @@
    "gs": 4.3,
    "value": 0.0
   },
+  "5061568": {
+   "name": "Carter Bryant",
+   "team": "24",
+   "gp": 32,
+   "mpg": 16.2,
+   "gs": 3.4,
+   "value": 0.0
+  },
   "5144126": {
    "name": "Will Riley",
    "team": "27",
@@ -1946,20 +1954,12 @@
    "gs": 3.4,
    "value": 0.0
   },
-  "5061568": {
-   "name": "Carter Bryant",
-   "team": "24",
-   "gp": 31,
-   "mpg": 16.2,
-   "gs": 3.4,
-   "value": 0.0
-  },
   "4277869": {
    "name": "Jose Alvarado",
    "team": "18",
-   "gp": 22,
-   "mpg": 12.3,
-   "gs": 3.3,
+   "gp": 23,
+   "mpg": 12.8,
+   "gs": 3.5,
    "value": 0.0
   },
   "2580365": {
@@ -1994,6 +1994,14 @@
    "gs": 3.2,
    "value": 0.0
   },
+  "3213": {
+   "name": "Al Horford",
+   "team": "9",
+   "gp": 27,
+   "mpg": 16.7,
+   "gs": 4.2,
+   "value": 0.0
+  },
   "4398207": {
    "name": "Jalen Slawson",
    "team": "11",
@@ -2026,14 +2034,6 @@
    "gs": 2.6,
    "value": 0.0
   },
-  "6589": {
-   "name": "Draymond Green",
-   "team": "9",
-   "gp": 22,
-   "mpg": 26.1,
-   "gs": 5.3,
-   "value": 0.0
-  },
   "4888725": {
    "name": "Ryan Dunn",
    "team": "21",
@@ -2042,20 +2042,12 @@
    "gs": 4.5,
    "value": 0.0
   },
-  "5175647": {
-   "name": "Hugo Gonzalez",
-   "team": "2",
-   "gp": 30,
-   "mpg": 14.4,
-   "gs": 3.0,
-   "value": 0.0
-  },
-  "4433225": {
-   "name": "Tyler Kolek",
-   "team": "18",
-   "gp": 25,
-   "mpg": 12.8,
-   "gs": 4.4,
+  "6589": {
+   "name": "Draymond Green",
+   "team": "9",
+   "gp": 23,
+   "mpg": 25.9,
+   "gs": 4.9,
    "value": 0.0
   },
   "4845374": {
@@ -2066,20 +2058,20 @@
    "gs": 3.0,
    "value": 0.0
   },
-  "3213": {
-   "name": "Al Horford",
-   "team": "9",
-   "gp": 26,
-   "mpg": 16.4,
-   "gs": 3.9,
+  "5175647": {
+   "name": "Hugo Gonzalez",
+   "team": "2",
+   "gp": 31,
+   "mpg": 14.3,
+   "gs": 2.9,
    "value": 0.0
   },
-  "4702384": {
-   "name": "Nique Clifford",
-   "team": "25",
-   "gp": 27,
-   "mpg": 12.8,
-   "gs": 2.6,
+  "4433225": {
+   "name": "Tyler Kolek",
+   "team": "18",
+   "gp": 26,
+   "mpg": 12.3,
+   "gs": 4.2,
    "value": 0.0
   },
   "4278572": {
@@ -2088,6 +2080,14 @@
    "gp": 22,
    "mpg": 11.6,
    "gs": 2.0,
+   "value": 0.0
+  },
+  "4702384": {
+   "name": "Nique Clifford",
+   "team": "25",
+   "gp": 28,
+   "mpg": 12.6,
+   "gs": 2.5,
    "value": 0.0
   },
   "4278129": {
@@ -2109,8 +2109,8 @@
   "3064560": {
    "name": "Luke Kornet",
    "team": "24",
-   "gp": 29,
-   "mpg": 14.6,
+   "gp": 30,
+   "mpg": 14.5,
    "gs": 4.1,
    "value": 0.0
   },
@@ -2130,12 +2130,12 @@
    "gs": 3.6,
    "value": 0.0
   },
-  "4873090": {
-   "name": "Labaron Philon Jr.",
-   "team": "20",
-   "gp": 21,
-   "mpg": 7.7,
-   "gs": 2.2,
+  "4431772": {
+   "name": "Myron Gardner",
+   "team": "14",
+   "gp": 22,
+   "mpg": 10.9,
+   "gs": 2.4,
    "value": 0.0
   },
   "6609": {
@@ -2146,20 +2146,20 @@
    "gs": 1.9,
    "value": 0.0
   },
-  "4431772": {
-   "name": "Myron Gardner",
-   "team": "14",
-   "gp": 21,
-   "mpg": 11.0,
-   "gs": 2.4,
+  "4873090": {
+   "name": "Labaron Philon Jr.",
+   "team": "20",
+   "gp": 22,
+   "mpg": 7.5,
+   "gs": 2.0,
    "value": 0.0
   },
   "5105637": {
    "name": "Adem Bona",
    "team": "20",
-   "gp": 22,
-   "mpg": 14.5,
-   "gs": 3.1,
+   "gp": 23,
+   "mpg": 14.7,
+   "gs": 3.2,
    "value": 0.0
   },
   "3134916": {
@@ -2181,8 +2181,8 @@
   "4278077": {
    "name": "Jarred Vanderbilt",
    "team": "13",
-   "gp": 22,
-   "mpg": 10.6,
+   "gp": 23,
+   "mpg": 10.8,
    "gs": 2.6,
    "value": 0.0
   },
@@ -2197,10 +2197,10 @@
   "3975": {
    "name": "Stephen Curry",
    "team": "9",
-   "gp": 17,
-   "mpg": 28.2,
-   "gs": 23.5,
-   "value": 7.02
+   "gp": 18,
+   "mpg": 28.3,
+   "gs": 22.9,
+   "value": 6.78
   },
   "4433134": {
    "name": "Scottie Barnes",
@@ -2253,10 +2253,10 @@
   "3917376": {
    "name": "Jaylen Brown",
    "team": "20",
-   "gp": 19,
-   "mpg": 32.6,
-   "gs": 14.6,
-   "value": 3.44
+   "gp": 20,
+   "mpg": 32.3,
+   "gs": 14.2,
+   "value": 3.27
   },
   "4396993": {
    "name": "Tyrese Haliburton",
@@ -2410,6 +2410,14 @@
    "gs": 11.8,
    "value": 2.32
   },
+  "4432181": {
+   "name": "Julian Strawther",
+   "team": "7",
+   "gp": 13,
+   "mpg": 18.3,
+   "gs": 7.5,
+   "value": 0.59
+  },
   "2991070": {
    "name": "Jerami Grant",
    "team": "29",
@@ -2434,14 +2442,6 @@
    "gs": 7.1,
    "value": 0.46
   },
-  "4432181": {
-   "name": "Julian Strawther",
-   "team": "7",
-   "gp": 12,
-   "mpg": 17.8,
-   "gs": 7.0,
-   "value": 0.39
-  },
   "4432174": {
    "name": "Cam Thomas",
    "team": "26",
@@ -2453,18 +2453,18 @@
   "6440": {
    "name": "Tobias Harris",
    "team": "24",
-   "gp": 5,
+   "gp": 6,
    "mpg": 22.0,
-   "gs": 8.1,
-   "value": 0.84
+   "gs": 8.4,
+   "value": 0.96
   },
   "2991350": {
    "name": "Alex Caruso",
    "team": "25",
-   "gp": 20,
-   "mpg": 21.5,
-   "gs": 8.5,
-   "value": 1.0
+   "gp": 21,
+   "mpg": 21.9,
+   "gs": 8.3,
+   "value": 0.9
   },
   "3032979": {
    "name": "Dennis Schroder",
@@ -2485,10 +2485,10 @@
   "4870562": {
    "name": "Dominick Barlow",
    "team": "20",
-   "gp": 12,
-   "mpg": 17.7,
+   "gp": 13,
+   "mpg": 18.1,
    "gs": 7.3,
-   "value": 0.53
+   "value": 0.54
   },
   "5214640": {
    "name": "Kasparas Jakucionis",
@@ -2698,14 +2698,6 @@
    "gs": 5.0,
    "value": 0.0
   },
-  "3195": {
-   "name": "Mike Conley",
-   "team": "2",
-   "gp": 12,
-   "mpg": 11.8,
-   "gs": 6.4,
-   "value": 0.0
-  },
   "4397233": {
    "name": "Pete Nance",
    "team": "15",
@@ -2746,12 +2738,28 @@
    "gs": 2.9,
    "value": 0.0
   },
+  "3195": {
+   "name": "Mike Conley",
+   "team": "2",
+   "gp": 13,
+   "mpg": 11.4,
+   "gs": 6.0,
+   "value": 0.0
+  },
   "2528210": {
    "name": "Tim Hardaway Jr.",
    "team": "14",
-   "gp": 16,
-   "mpg": 14.0,
+   "gp": 17,
+   "mpg": 13.8,
    "gs": 2.5,
+   "value": 0.0
+  },
+  "4592979": {
+   "name": "Zyon Pullin",
+   "team": "16",
+   "gp": 17,
+   "mpg": 11.8,
+   "gs": 5.0,
    "value": 0.0
   },
   "4683634": {
@@ -2760,14 +2768,6 @@
    "gp": 13,
    "mpg": 14.5,
    "gs": 2.6,
-   "value": 0.0
-  },
-  "4592979": {
-   "name": "Zyon Pullin",
-   "team": "16",
-   "gp": 16,
-   "mpg": 11.0,
-   "gs": 5.0,
    "value": 0.0
   },
   "2583632": {
@@ -2781,9 +2781,9 @@
   "2528426": {
    "name": "Jordan Clarkson",
    "team": "18",
-   "gp": 13,
-   "mpg": 9.6,
-   "gs": 2.9,
+   "gp": 14,
+   "mpg": 9.9,
+   "gs": 2.7,
    "value": 0.0
   },
   "4595400": {
@@ -2805,9 +2805,9 @@
   "3912848": {
    "name": "Dean Wade",
    "team": "20",
-   "gp": 18,
-   "mpg": 25.9,
-   "gs": 5.7,
+   "gp": 19,
+   "mpg": 25.7,
+   "gs": 5.8,
    "value": 0.0
   },
   "4432586": {
@@ -2834,12 +2834,12 @@
    "gs": 3.1,
    "value": 0.0
   },
-  "4565698": {
-   "name": "Bryce Hopkins",
-   "team": "7",
-   "gp": 9,
-   "mpg": 13.3,
-   "gs": 2.7,
+  "5159925": {
+   "name": "Nikola Topic",
+   "team": "25",
+   "gp": 11,
+   "mpg": 12.8,
+   "gs": 2.5,
    "value": 0.0
   },
   "4432811": {
@@ -2848,6 +2848,14 @@
    "gp": 20,
    "mpg": 19.9,
    "gs": 2.9,
+   "value": 0.0
+  },
+  "4565698": {
+   "name": "Bryce Hopkins",
+   "team": "7",
+   "gp": 10,
+   "mpg": 12.9,
+   "gs": 2.7,
    "value": 0.0
   },
   "4684793": {
@@ -2874,14 +2882,6 @@
    "gs": 3.1,
    "value": 0.0
   },
-  "5159925": {
-   "name": "Nikola Topic",
-   "team": "25",
-   "gp": 10,
-   "mpg": 12.9,
-   "gs": 2.0,
-   "value": 0.0
-  },
   "3137259": {
    "name": "Gabe Vincent",
    "team": "23",
@@ -2893,8 +2893,8 @@
   "4432247": {
    "name": "Jaylen Clark",
    "team": "16",
-   "gp": 16,
-   "mpg": 13.6,
+   "gp": 17,
+   "mpg": 13.8,
    "gs": 3.3,
    "value": 0.0
   },
@@ -2946,14 +2946,6 @@
    "gs": 3.7,
    "value": 0.0
   },
-  "3899664": {
-   "name": "Simone Fontecchio",
-   "team": "14",
-   "gp": 15,
-   "mpg": 8.9,
-   "gs": 2.4,
-   "value": 0.0
-  },
   "4700852": {
    "name": "Chaz Lanier",
    "team": "8",
@@ -2973,7 +2965,7 @@
   "5211983": {
    "name": "Pacome Dadiet",
    "team": "18",
-   "gp": 15,
+   "gp": 16,
    "mpg": 9.6,
    "gs": 2.3,
    "value": 0.0
@@ -3002,12 +2994,12 @@
    "gs": 2.4,
    "value": 0.0
   },
-  "5113969": {
-   "name": "Cameron Carr",
-   "team": "13",
-   "gp": 10,
-   "mpg": 6.7,
-   "gs": 1.5,
+  "3899664": {
+   "name": "Simone Fontecchio",
+   "team": "14",
+   "gp": 16,
+   "mpg": 8.5,
+   "gs": 2.2,
    "value": 0.0
   },
   "4593016": {
@@ -3016,14 +3008,6 @@
    "gp": 17,
    "mpg": 9.8,
    "gs": 1.8,
-   "value": 0.0
-  },
-  "4432808": {
-   "name": "James Wiseman",
-   "team": "18",
-   "gp": 19,
-   "mpg": 10.1,
-   "gs": 2.8,
    "value": 0.0
   },
   "5174655": {
@@ -3056,6 +3040,22 @@
    "gp": 19,
    "mpg": 12.6,
    "gs": 3.1,
+   "value": 0.0
+  },
+  "5113969": {
+   "name": "Cameron Carr",
+   "team": "13",
+   "gp": 11,
+   "mpg": 6.5,
+   "gs": 1.5,
+   "value": 0.0
+  },
+  "4432808": {
+   "name": "James Wiseman",
+   "team": "18",
+   "gp": 20,
+   "mpg": 10.1,
+   "gs": 2.7,
    "value": 0.0
   },
   "3442": {
@@ -3098,20 +3098,20 @@
    "gs": 3.0,
    "value": 0.0
   },
-  "4397251": {
-   "name": "Ron Harper Jr.",
-   "team": "2",
-   "gp": 18,
-   "mpg": 9.2,
-   "gs": 2.1,
-   "value": 0.0
-  },
   "4398390": {
    "name": "Jalen Pickett",
    "team": "12",
    "gp": 9,
    "mpg": 8.8,
    "gs": 2.5,
+   "value": 0.0
+  },
+  "4432185": {
+   "name": "Micah Peavy",
+   "team": "25",
+   "gp": 20,
+   "mpg": 16.3,
+   "gs": 2.4,
    "value": 0.0
   },
   "5289900": {
@@ -3130,20 +3130,20 @@
    "gs": 2.9,
    "value": 0.0
   },
+  "4397251": {
+   "name": "Ron Harper Jr.",
+   "team": "2",
+   "gp": 19,
+   "mpg": 9.1,
+   "gs": 1.9,
+   "value": 0.0
+  },
   "4279143": {
    "name": "Tyreke Key",
    "team": "28",
    "gp": 1,
    "mpg": 18.0,
    "gs": 2.1,
-   "value": 0.0
-  },
-  "4432185": {
-   "name": "Micah Peavy",
-   "team": "25",
-   "gp": 19,
-   "mpg": 16.3,
-   "gs": 2.2,
    "value": 0.0
   },
   "4433076": {
@@ -3168,14 +3168,6 @@
    "gp": 14,
    "mpg": 15.5,
    "gs": 4.4,
-   "value": 0.0
-  },
-  "4711297": {
-   "name": "Justin Edwards",
-   "team": "20",
-   "gp": 15,
-   "mpg": 7.5,
-   "gs": 1.9,
    "value": 0.0
   },
   "4870564": {
@@ -3266,6 +3258,22 @@
    "gs": 1.7,
    "value": 0.0
   },
+  "5107968": {
+   "name": "Ja'Kobi Gillespie",
+   "team": "24",
+   "gp": 13,
+   "mpg": 9.2,
+   "gs": 2.4,
+   "value": 0.0
+  },
+  "4711297": {
+   "name": "Justin Edwards",
+   "team": "20",
+   "gp": 16,
+   "mpg": 7.3,
+   "gs": 1.6,
+   "value": 0.0
+  },
   "4683935": {
    "name": "Blake Wesley",
    "team": "11",
@@ -3306,14 +3314,6 @@
    "gs": 1.9,
    "value": 0.0
   },
-  "5107968": {
-   "name": "Ja'Kobi Gillespie",
-   "team": "24",
-   "gp": 12,
-   "mpg": 9.1,
-   "gs": 2.3,
-   "value": 0.0
-  },
   "5041953": {
    "name": "Koa Peat",
    "team": "21",
@@ -3336,14 +3336,6 @@
    "gp": 11,
    "mpg": 8.4,
    "gs": 2.6,
-   "value": 0.0
-  },
-  "5142621": {
-   "name": "Chris Cenac Jr.",
-   "team": "2",
-   "gp": 10,
-   "mpg": 8.1,
-   "gs": 1.5,
    "value": 0.0
   },
   "4432827": {
@@ -3370,6 +3362,14 @@
    "gs": 3.3,
    "value": 0.0
   },
+  "5142621": {
+   "name": "Chris Cenac Jr.",
+   "team": "2",
+   "gp": 11,
+   "mpg": 7.8,
+   "gs": 1.4,
+   "value": 0.0
+  },
   "5239590": {
    "name": "Liam McNeeley",
    "team": "30",
@@ -3384,14 +3384,6 @@
    "gp": 13,
    "mpg": 11.4,
    "gs": 3.7,
-   "value": 0.0
-  },
-  "5060631": {
-   "name": "Adou Thiero",
-   "team": "13",
-   "gp": 13,
-   "mpg": 9.5,
-   "gs": 2.7,
    "value": 0.0
   },
   "4397204": {
@@ -3434,6 +3426,22 @@
    "gs": 1.5,
    "value": 0.0
   },
+  "5060631": {
+   "name": "Adou Thiero",
+   "team": "13",
+   "gp": 14,
+   "mpg": 9.4,
+   "gs": 2.4,
+   "value": 0.0
+  },
+  "4066993": {
+   "name": "Dru Smith",
+   "team": "14",
+   "gp": 15,
+   "mpg": 11.5,
+   "gs": 2.2,
+   "value": 0.0
+  },
   "4431734": {
    "name": "Tristan Enaruna",
    "team": "5",
@@ -3455,6 +3463,14 @@
    "team": "24",
    "gp": 21,
    "mpg": 8.4,
+   "gs": 1.7,
+   "value": 0.0
+  },
+  "3904625": {
+   "name": "Tacko Fall",
+   "team": "20",
+   "gp": 13,
+   "mpg": 6.0,
    "gs": 1.7,
    "value": 0.0
   },
@@ -3514,14 +3530,6 @@
    "gs": 1.8,
    "value": 0.0
   },
-  "4066993": {
-   "name": "Dru Smith",
-   "team": "14",
-   "gp": 14,
-   "mpg": 10.6,
-   "gs": 1.8,
-   "value": 0.0
-  },
   "4397689": {
    "name": "Drew Peterson",
    "team": "4",
@@ -3562,28 +3570,12 @@
    "gs": 0.4,
    "value": 0.0
   },
-  "4868423": {
-   "name": "Jaden Hardy",
-   "team": "13",
-   "gp": 9,
-   "mpg": 3.7,
-   "gs": 1.2,
-   "value": 0.0
-  },
   "5105806": {
    "name": "Jett Howard",
    "team": "6",
    "gp": 8,
    "mpg": 3.6,
    "gs": 0.9,
-   "value": 0.0
-  },
-  "3904625": {
-   "name": "Tacko Fall",
-   "team": "20",
-   "gp": 12,
-   "mpg": 6.2,
-   "gs": 1.4,
    "value": 0.0
   },
   "3155535": {
@@ -3602,12 +3594,20 @@
    "gs": 1.3,
    "value": 0.0
   },
-  "4278076": {
-   "name": "Nick Richards",
-   "team": "14",
-   "gp": 11,
-   "mpg": 3.0,
-   "gs": 1.2,
+  "4868423": {
+   "name": "Jaden Hardy",
+   "team": "13",
+   "gp": 10,
+   "mpg": 3.9,
+   "gs": 1.1,
+   "value": 0.0
+  },
+  "4683774": {
+   "name": "Bronny James",
+   "team": "13",
+   "gp": 9,
+   "mpg": 3.7,
+   "gs": 0.9,
    "value": 0.0
   },
   "4065813": {
@@ -3634,6 +3634,14 @@
    "gs": 1.4,
    "value": 0.0
   },
+  "4278076": {
+   "name": "Nick Richards",
+   "team": "14",
+   "gp": 12,
+   "mpg": 3.1,
+   "gs": 1.1,
+   "value": 0.0
+  },
   "4277922": {
    "name": "Jericho Sims",
    "team": "15",
@@ -3658,6 +3666,14 @@
    "gs": 1.6,
    "value": 0.0
   },
+  "4433569": {
+   "name": "Johni Broome",
+   "team": "16",
+   "gp": 8,
+   "mpg": 6.4,
+   "gs": 0.6,
+   "value": 0.0
+  },
   "5106040": {
    "name": "Tobi Lawal",
    "team": "6",
@@ -3680,14 +3696,6 @@
    "gp": 9,
    "mpg": 3.9,
    "gs": 1.3,
-   "value": 0.0
-  },
-  "4433569": {
-   "name": "Johni Broome",
-   "team": "16",
-   "gp": 7,
-   "mpg": 6.0,
-   "gs": 0.1,
    "value": 0.0
   },
   "5231919": {
@@ -3802,28 +3810,12 @@
    "gs": 0.8,
    "value": 0.0
   },
-  "4683774": {
-   "name": "Bronny James",
-   "team": "13",
-   "gp": 8,
-   "mpg": 3.4,
-   "gs": 0.2,
-   "value": 0.0
-  },
   "4702972": {
    "name": "Chris Manon",
    "team": "13",
    "gp": 2,
    "mpg": 3.5,
    "gs": 0.1,
-   "value": 0.0
-  },
-  "5106283": {
-   "name": "Dillon Mitchell",
-   "team": "2",
-   "gp": 2,
-   "mpg": 4.5,
-   "gs": 1.2,
    "value": 0.0
   },
   "5170947": {
@@ -3880,6 +3872,14 @@
    "gp": 10,
    "mpg": 8.8,
    "gs": -0.2,
+   "value": 0.0
+  },
+  "5106283": {
+   "name": "Dillon Mitchell",
+   "team": "2",
+   "gp": 3,
+   "mpg": 5.0,
+   "gs": 1.8,
    "value": 0.0
   },
   "4837356": {
@@ -4036,20 +4036,20 @@
   }
  },
  "team_gp": {
-  "13": 30,
-  "24": 32,
-  "25": 30,
-  "2": 30,
-  "14": 30,
+  "13": 31,
+  "24": 33,
+  "25": 31,
+  "2": 31,
+  "14": 31,
   "6": 29,
   "21": 30,
-  "7": 28,
-  "18": 30,
+  "7": 29,
+  "18": 31,
   "5": 30,
   "19": 28,
   "23": 29,
   "27": 31,
-  "20": 30,
+  "20": 31,
   "22": 30,
   "10": 30,
   "3": 32,
@@ -4060,9 +4060,9 @@
   "26": 31,
   "30": 29,
   "28": 30,
-  "16": 31,
+  "16": 32,
   "12": 29,
-  "9": 30,
+  "9": 31,
   "29": 32,
   "4": 30,
   "8": 30
