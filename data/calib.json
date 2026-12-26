@@ -1932,7 +1932,7 @@
    "401910190": {
     "open": 225.5,
     "model": 230.8,
-    "close": 223.5,
+    "close": 222.5,
     "final": false
    },
    "401910191": {
@@ -14081,7 +14081,7 @@
     "open": 3.5,
     "model": -3.1,
     "close": 7.0,
-    "final": false
+    "final": true
    },
    "401874422": {
     "open": -3.0,
@@ -14311,7 +14311,7 @@
     "open": 47.5,
     "model": 44.2,
     "close": 42.5,
-    "final": false
+    "final": true
    },
    "401874422": {
     "open": 41.5,
