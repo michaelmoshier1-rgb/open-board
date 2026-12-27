@@ -1,0 +1,102 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-30",
+ "games": {
+  "401874427": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.5,
+     "model": 1.5,
+     "fair": -4.4,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874427|sp",
+     "sport": "ncaaf",
+     "game": "401874427",
+     "date": "2026-12-30",
+     "start_et": "2026-12-30T11:30:00-05:00",
+     "matchup": "LOU @ AUB",
+     "kind": "spread",
+     "side": "away",
+     "team": "LOU",
+     "team_name": "Louisville Cardinals",
+     "opp": "AUB",
+     "line": 7.5,
+     "price": -110,
+     "p_model": 0.5827,
+     "edge": 0.0589,
+     "w": 0.35,
+     "model_line": -1.5,
+     "fair_line": 4.4,
+     "units": 1.0,
+     "locked_at": "2026-12-27T15:00:25.816901-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 50.5,
+     "model": 57.1,
+     "fair": 52.8,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874428": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -1.7,
+     "fair": -2.9,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 45.5,
+     "model": 50.6,
+     "fair": 47.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874299": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 1.5,
+     "model": -0.3,
+     "fair": 0.9,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 59.5,
+     "model": 65.7,
+     "fair": 61.7,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

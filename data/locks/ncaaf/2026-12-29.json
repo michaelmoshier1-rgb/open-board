@@ -1,0 +1,148 @@
+{
+ "sport": "ncaaf",
+ "date": "2026-12-29",
+ "games": {
+  "401874424": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -14.5,
+     "model": -24.4,
+     "fair": -18.0,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874424|sp",
+     "sport": "ncaaf",
+     "game": "401874424",
+     "date": "2026-12-29",
+     "start_et": "2026-12-29T14:00:00-05:00",
+     "matchup": "ECU @ SC",
+     "kind": "spread",
+     "side": "home",
+     "team": "SC",
+     "team_name": "South Carolina Gamecocks",
+     "opp": "ECU",
+     "line": -14.5,
+     "price": -108,
+     "p_model": 0.5917,
+     "edge": 0.0725,
+     "w": 0.35,
+     "model_line": -24.4,
+     "fair_line": -18.0,
+     "units": 1.0,
+     "locked_at": "2026-12-27T15:00:25.816901-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 46.5,
+     "model": 48.7,
+     "fair": 47.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874425": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -2.5,
+     "model": 8.6,
+     "fair": 1.4,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874425|sp",
+     "sport": "ncaaf",
+     "game": "401874425",
+     "date": "2026-12-29",
+     "start_et": "2026-12-29T17:30:00-05:00",
+     "matchup": "OKST @ CLEM",
+     "kind": "spread",
+     "side": "away",
+     "team": "OKST",
+     "team_name": "Oklahoma State Cowboys",
+     "opp": "CLEM",
+     "line": 2.5,
+     "price": -112,
+     "p_model": 0.602,
+     "edge": 0.0737,
+     "w": 0.35,
+     "model_line": -8.6,
+     "fair_line": -1.4,
+     "units": 1.0,
+     "locked_at": "2026-12-27T15:00:25.816901-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 51.5,
+     "model": 56.6,
+     "fair": 53.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874426": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -3.5,
+     "model": -10.4,
+     "fair": -5.9,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874426|sp",
+     "sport": "ncaaf",
+     "game": "401874426",
+     "date": "2026-12-29",
+     "start_et": "2026-12-29T21:00:00-05:00",
+     "matchup": "HOU @ ORE",
+     "kind": "spread",
+     "side": "home",
+     "team": "ORE",
+     "team_name": "Oregon Ducks",
+     "opp": "HOU",
+     "line": -3.5,
+     "price": -102,
+     "p_model": 0.5636,
+     "edge": 0.0586,
+     "w": 0.35,
+     "model_line": -10.4,
+     "fair_line": -5.9,
+     "units": 1.0,
+     "locked_at": "2026-12-27T15:00:25.816901-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 59.5,
+     "model": 55.5,
+     "fair": 58.1,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}

@@ -1,0 +1,149 @@
+{
+ "sport": "ncaaf",
+ "date": "2027-01-02",
+ "games": {
+  "401874432": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 3.0,
+     "model": 1.4,
+     "fair": 2.4,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 37.5,
+     "model": 37.3,
+     "fair": 37.4,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874433": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 9.5,
+     "model": -1.0,
+     "fair": 5.8,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874433|sp",
+     "sport": "ncaaf",
+     "game": "401874433",
+     "date": "2027-01-02",
+     "start_et": "2027-01-02T15:30:00-05:00",
+     "matchup": "MEM @ LT",
+     "kind": "spread",
+     "side": "home",
+     "team": "LT",
+     "team_name": "Louisiana Tech Bulldogs",
+     "opp": "MEM",
+     "line": 9.5,
+     "price": -112,
+     "p_model": 0.5968,
+     "edge": 0.0685,
+     "w": 0.35,
+     "model_line": -1.0,
+     "fair_line": 5.8,
+     "units": 1.0,
+     "locked_at": "2026-12-27T15:00:25.816901-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 55.5,
+     "model": 67.3,
+     "fair": 59.6,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401923399": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -10.0,
+     "model": -10.4,
+     "fair": -10.1,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 44.5,
+     "model": 50.6,
+     "fair": 46.6,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401874395": {
+   "spread": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.0,
+     "model": -15.6,
+     "fair": -10.0,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874395|sp",
+     "sport": "ncaaf",
+     "game": "401874395",
+     "date": "2027-01-02",
+     "start_et": "2027-01-02T19:30:00-05:00",
+     "matchup": "ISU @ LSU",
+     "kind": "spread",
+     "side": "home",
+     "team": "LSU",
+     "team_name": "LSU Tigers",
+     "opp": "ISU",
+     "line": -7.0,
+     "price": -110,
+     "p_model": 0.5793,
+     "edge": 0.0555,
+     "w": 0.35,
+     "model_line": -15.6,
+     "fair_line": -10.0,
+     "units": 1.0,
+     "locked_at": "2026-12-27T15:00:25.816901-05:00",
+     "late": false,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2026-12-27T15:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 52.5,
+     "model": 55.7,
+     "fair": 53.6,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
