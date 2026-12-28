@@ -1,0 +1,55 @@
+{
+ "sport": "nfl",
+ "date": "2027-01-02",
+ "games": {
+  "401873160": {
+   "spread": {
+    "locked_at": "2026-12-27T21:00-05:00",
+    "late": false,
+    "snap": {
+     "line": -7.5,
+     "model": -8.5,
+     "fair": -7.8,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-27T21:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 46.5,
+     "model": 43.2,
+     "fair": 45.3,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  },
+  "401873158": {
+   "spread": {
+    "locked_at": "2026-12-27T21:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 7.5,
+     "model": 7.6,
+     "fair": 7.5,
+     "w": 0.35
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2026-12-27T21:00-05:00",
+    "late": false,
+    "snap": {
+     "line": 45.5,
+     "model": 40.3,
+     "fair": 43.7,
+     "w": 0.35
+    },
+    "bet": null
+   }
+  }
+ },
+ "rules": 3
+}
