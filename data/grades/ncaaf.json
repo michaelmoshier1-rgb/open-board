@@ -40,5 +40,11 @@
   "profit": -1.0,
   "final": "MRSH 41 - CMU 24",
   "graded_at": "2026-12-26T21:00-05:00"
+ },
+ "ncaaf|401874424|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ECU 27 - SC 35",
+  "graded_at": "2026-12-29T18:00-05:00"
  }
 }
