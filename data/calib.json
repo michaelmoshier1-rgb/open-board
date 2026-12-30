@@ -1127,7 +1127,7 @@
     "open": 3.5,
     "model": 2.3,
     "close": 1.5,
-    "final": false
+    "final": true
    }
   },
   "total": {
@@ -2257,7 +2257,7 @@
     "open": 226.5,
     "model": 227.5,
     "close": 225.5,
-    "final": false
+    "final": true
    }
   }
  },
