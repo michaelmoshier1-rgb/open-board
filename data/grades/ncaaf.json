@@ -46,5 +46,11 @@
   "profit": -1.0,
   "final": "ECU 27 - SC 35",
   "graded_at": "2026-12-29T18:00-05:00"
+ },
+ "ncaaf|401874425|sp": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "OKST 44 - CLEM 21",
+  "graded_at": "2026-12-29T21:15-05:00"
  }
 }
