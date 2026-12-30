@@ -58,5 +58,11 @@
   "profit": 0.9804,
   "final": "HOU 16 - ORE 38",
   "graded_at": "2026-12-30T00:45-05:00"
+ },
+ "ncaaf|401874427|sp": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LOU 17 - AUB 61",
+  "graded_at": "2026-12-30T15:00-05:00"
  }
 }
