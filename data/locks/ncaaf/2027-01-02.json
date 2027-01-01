@@ -143,6 +143,53 @@
     },
     "bet": null
    }
+  },
+  "401874321": {
+   "spread": {
+    "locked_at": "2027-01-01T14:00-05:00",
+    "late": true,
+    "snap": {
+     "line": 3.0,
+     "model": -1.8,
+     "fair": 1.3,
+     "w": 0.35
+    },
+    "bet": {
+     "id": "ncaaf|401874321|sp",
+     "sport": "ncaaf",
+     "game": "401874321",
+     "date": "2027-01-02",
+     "start_et": "2027-01-02T16:00:00-05:00",
+     "matchup": "TEX @ WAKE",
+     "kind": "spread",
+     "side": "home",
+     "team": "WAKE",
+     "team_name": "Wake Forest Demon Deacons",
+     "opp": "TEX",
+     "line": 3.0,
+     "price": -105,
+     "p_model": 0.5442,
+     "edge": 0.032,
+     "w": 0.35,
+     "model_line": -1.8,
+     "fair_line": 1.3,
+     "units": 1.0,
+     "locked_at": "2027-01-01T14:00:23.353481-05:00",
+     "late": true,
+     "opener": false
+    }
+   },
+   "total": {
+    "locked_at": "2027-01-01T14:00-05:00",
+    "late": true,
+    "snap": {
+     "line": 45.5,
+     "model": 51.3,
+     "fair": 47.5,
+     "w": 0.35
+    },
+    "bet": null
+   }
   }
  },
  "rules": 3
