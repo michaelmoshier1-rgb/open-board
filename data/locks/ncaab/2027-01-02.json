@@ -3269,6 +3269,30 @@
     },
     "bet": null
    }
+  },
+  "401917912": {
+   "spread": {
+    "locked_at": "2027-01-02T08:00-05:00",
+    "late": true,
+    "snap": {
+     "line": -3.5,
+     "model": -6.0,
+     "fair": -3.9,
+     "w": 0.15
+    },
+    "bet": null
+   },
+   "total": {
+    "locked_at": "2027-01-02T08:00-05:00",
+    "late": true,
+    "snap": {
+     "line": 144.5,
+     "model": 146.5,
+     "fair": 144.8,
+     "w": 0.15
+    },
+    "bet": null
+   }
   }
  },
  "rules": 3
